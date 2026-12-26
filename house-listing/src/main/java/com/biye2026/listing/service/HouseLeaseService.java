@@ -31,7 +31,7 @@ public class HouseLeaseService extends ServiceImpl<HouseLeaseMapper, HouseLease>
     @Autowired
     private HouseImageService imageService;
 
-    /** 当前用户是否为员工（管理员或经纪人） */
+    /** 当前用户是否为员工（管理员或经纪人）：房源全量视角 */
     private boolean isStaff() {
         LoginUser lu = SecurityUtils.getLoginUser();
         if (lu == null) {
@@ -39,6 +39,25 @@ public class HouseLeaseService extends ServiceImpl<HouseLeaseMapper, HouseLease>
         }
         return Boolean.TRUE.equals(lu.getAdmin())
                 || (lu.getRoles() != null && lu.getRoles().contains("AGENT"));
+    }
+
+    /** 当前用户是否为房主（非管理员）：房源管理仅限本人发布 */
+    private boolean isOwner() {
+        LoginUser lu = SecurityUtils.getLoginUser();
+        return lu != null && !Boolean.TRUE.equals(lu.getAdmin())
+                && lu.getRoles() != null && lu.getRoles().contains("OWNER");
+    }
+
+    /** 房源写操作归属校验：员工不受限；房主/其他角色只能操作自己发布的房源 */
+    private void checkManageable(Long sellerId) {
+        if (isStaff()) {
+            return;
+        }
+        LoginUser lu = SecurityUtils.getLoginUser();
+        if (lu != null && lu.getUserId().equals(sellerId)) {
+            return;
+        }
+        throw new BusinessException("只能管理自己发布的房源");
     }
 
     private LambdaQueryWrapper<HouseLease> buildWrapper(HouseLeaseQuery query) {
@@ -75,6 +94,14 @@ public class HouseLeaseService extends ServiceImpl<HouseLeaseMapper, HouseLease>
                 if (query.getStatus() != null) {
                     qw.eq(HouseLease::getStatus, query.getStatus());
                 }
+            } else if (isOwner()) {
+                // 房主：自有房源（任意状态）+ 全网已上架房源（浏览市场）
+                Long selfId = SecurityUtils.getUserId();
+                qw.and(w -> w.eq(HouseLease::getSellerId, selfId)
+                        .or(x -> x.eq(HouseLease::getStatus, 1)));
+                if (query.getStatus() != null) {
+                    qw.eq(HouseLease::getStatus, query.getStatus());
+                }
             } else {
                 // 会员只能看已上架
                 qw.eq(HouseLease::getStatus, 1);
@@ -99,7 +126,11 @@ public class HouseLeaseService extends ServiceImpl<HouseLeaseMapper, HouseLease>
         if (house == null) {
             throw new BusinessException("房源不存在");
         }
-        if (!isStaff() && !Integer.valueOf(1).equals(house.getStatus())) {
+        // 员工看全部；房主看自己发布的；会员仅可见已上架
+        boolean visible = isStaff()
+                || SecurityUtils.getUserId().equals(house.getSellerId())
+                || Integer.valueOf(1).equals(house.getStatus());
+        if (!visible) {
             throw new BusinessException("房源未上架");
         }
         house.setImageUrls(imageService.listByHouse(id, "lease")
@@ -129,6 +160,7 @@ public class HouseLeaseService extends ServiceImpl<HouseLeaseMapper, HouseLease>
         if (existing == null) {
             throw new BusinessException("房源不存在");
         }
+        checkManageable(existing.getSellerId());
         return baseMapper.updateById(house);
     }
 
@@ -141,6 +173,7 @@ public class HouseLeaseService extends ServiceImpl<HouseLeaseMapper, HouseLease>
         if (house == null) {
             throw new BusinessException("房源不存在");
         }
+        checkManageable(house.getSellerId());
         if (!Integer.valueOf(1).equals(house.getStatus()) && !Integer.valueOf(3).equals(house.getStatus())) {
             throw new BusinessException("当前状态不支持上下架操作");
         }
@@ -157,9 +190,11 @@ public class HouseLeaseService extends ServiceImpl<HouseLeaseMapper, HouseLease>
     @Transactional(rollbackFor = Exception.class)
     public int deleteHouseByIds(Long[] ids) {
         for (Long id : ids) {
-            if (this.getById(id) == null) {
+            HouseLease house = this.getById(id);
+            if (house == null) {
                 continue;
             }
+            checkManageable(house.getSellerId());
             imageService.deleteByHouse(id, "lease");
             baseMapper.deleteById(id);
         }

@@ -43,10 +43,23 @@ public class HouseLeaseOrderService extends ServiceImpl<HouseLeaseOrderMapper, H
     @Autowired
     private PayRecordService payRecordService;
 
+    /** 卖方侧员工：管理员/经纪人/房主（数据范围 = 名下房源产生的订单） */
     private boolean isStaff() {
         LoginUser lu = SecurityUtils.getLoginUser();
         return lu != null && (Boolean.TRUE.equals(lu.getAdmin())
-                || (lu.getRoles() != null && lu.getRoles().contains("AGENT")));
+                || (lu.getRoles() != null
+                    && (lu.getRoles().contains("AGENT") || lu.getRoles().contains("OWNER"))));
+    }
+
+    /** 卖方侧校验：非管理员只能审核/完成自己房源的订单 */
+    private void checkSellerSide(Long sellerId) {
+        if (isAdmin()) {
+            return;
+        }
+        LoginUser lu = SecurityUtils.getLoginUser();
+        if (lu == null || !lu.getUserId().equals(sellerId)) {
+            throw new BusinessException("只能审核/完成自己房源的订单");
+        }
     }
 
     private boolean isAdmin() {
@@ -187,6 +200,7 @@ public class HouseLeaseOrderService extends ServiceImpl<HouseLeaseOrderMapper, H
         if (order == null) {
             throw new BusinessException("订单不存在");
         }
+        checkSellerSide(order.getSellerId());
         if (!Integer.valueOf(0).equals(order.getStatus())) {
             throw new BusinessException("仅待审核订单可审核");
         }
@@ -276,6 +290,7 @@ public class HouseLeaseOrderService extends ServiceImpl<HouseLeaseOrderMapper, H
         if (order == null) {
             throw new BusinessException("订单不存在");
         }
+        checkSellerSide(order.getSellerId());
         if (!Integer.valueOf(3).equals(order.getStatus())) {
             throw new BusinessException("仅已支付订单可完成");
         }

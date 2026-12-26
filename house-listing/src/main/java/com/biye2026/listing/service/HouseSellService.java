@@ -32,6 +32,7 @@ public class HouseSellService extends ServiceImpl<HouseSellMapper, HouseSell> {
     @Autowired
     private HouseImageService imageService;
 
+    /** 员工（管理员/经纪人）：房源全量视角 */
     private boolean isStaff() {
         LoginUser lu = SecurityUtils.getLoginUser();
         if (lu == null) {
@@ -39,6 +40,25 @@ public class HouseSellService extends ServiceImpl<HouseSellMapper, HouseSell> {
         }
         return Boolean.TRUE.equals(lu.getAdmin())
                 || (lu.getRoles() != null && lu.getRoles().contains("AGENT"));
+    }
+
+    /** 房主（非管理员）：房源管理仅限本人发布 */
+    private boolean isOwner() {
+        LoginUser lu = SecurityUtils.getLoginUser();
+        return lu != null && !Boolean.TRUE.equals(lu.getAdmin())
+                && lu.getRoles() != null && lu.getRoles().contains("OWNER");
+    }
+
+    /** 房源写操作归属校验：员工不受限；房主/其他角色只能操作自己发布的房源 */
+    private void checkManageable(Long sellerId) {
+        if (isStaff()) {
+            return;
+        }
+        LoginUser lu = SecurityUtils.getLoginUser();
+        if (lu != null && lu.getUserId().equals(sellerId)) {
+            return;
+        }
+        throw new BusinessException("只能管理自己发布的房源");
     }
 
     private LambdaQueryWrapper<HouseSell> buildWrapper(HouseSellQuery query) {
@@ -75,6 +95,14 @@ public class HouseSellService extends ServiceImpl<HouseSellMapper, HouseSell> {
                 if (query.getStatus() != null) {
                     qw.eq(HouseSell::getStatus, query.getStatus());
                 }
+            } else if (isOwner()) {
+                // 房主：自有房源（任意状态）+ 全网已上架房源
+                Long selfId = SecurityUtils.getUserId();
+                qw.and(w -> w.eq(HouseSell::getSellerId, selfId)
+                        .or(x -> x.eq(HouseSell::getStatus, 1)));
+                if (query.getStatus() != null) {
+                    qw.eq(HouseSell::getStatus, query.getStatus());
+                }
             } else {
                 qw.eq(HouseSell::getStatus, 1);
             }
@@ -97,7 +125,11 @@ public class HouseSellService extends ServiceImpl<HouseSellMapper, HouseSell> {
         if (house == null) {
             throw new BusinessException("房源不存在");
         }
-        if (!isStaff() && !Integer.valueOf(1).equals(house.getStatus())) {
+        // 员工看全部；房主看自己发布的；会员仅可见已上架
+        boolean visible = isStaff()
+                || SecurityUtils.getUserId().equals(house.getSellerId())
+                || Integer.valueOf(1).equals(house.getStatus());
+        if (!visible) {
             throw new BusinessException("房源未上架");
         }
         house.setImageUrls(imageService.listByHouse(id, "sell")
@@ -126,15 +158,18 @@ public class HouseSellService extends ServiceImpl<HouseSellMapper, HouseSell> {
         if (existing == null) {
             throw new BusinessException("房源不存在");
         }
+        checkManageable(existing.getSellerId());
         return baseMapper.updateById(house);
     }
 
     @Transactional(rollbackFor = Exception.class)
     public int deleteHouseByIds(Long[] ids) {
         for (Long id : ids) {
-            if (this.getById(id) == null) {
+            HouseSell house = this.getById(id);
+            if (house == null) {
                 continue;
             }
+            checkManageable(house.getSellerId());
             imageService.deleteByHouse(id, "sell");
             baseMapper.deleteById(id);
         }

@@ -41,9 +41,11 @@ public class AppointmentService extends ServiceImpl<AppointmentMapper, Appointme
         return lu != null && Boolean.TRUE.equals(lu.getAdmin());
     }
 
-    private boolean isAgent() {
+    /** 卖方侧员工：经纪人/房主（预约跟进范围 = 自己房源的预约） */
+    private boolean isSellerSide() {
         LoginUser lu = SecurityUtils.getLoginUser();
-        return lu != null && lu.getRoles() != null && lu.getRoles().contains("AGENT");
+        return lu != null && lu.getRoles() != null
+                && (lu.getRoles().contains("AGENT") || lu.getRoles().contains("OWNER"));
     }
 
     /** 会员创建预约：房源须已上架；跟进经纪人自动取房源 seller_id */
@@ -118,7 +120,7 @@ public class AppointmentService extends ServiceImpl<AppointmentMapper, Appointme
             if (lu == null) {
                 throw new BusinessException("未登录");
             }
-            if (isAgent()) {
+            if (isSellerSide()) {
                 qw.eq(Appointment::getAgentId, lu.getUserId());
             } else {
                 qw.eq(Appointment::getUserId, lu.getUserId());
@@ -146,7 +148,7 @@ public class AppointmentService extends ServiceImpl<AppointmentMapper, Appointme
                 throw new BusinessException("未登录");
             }
             boolean mine = lu.getUserId().equals(ap.getUserId())
-                    || (isAgent() && lu.getUserId().equals(ap.getAgentId()));
+                    || (isSellerSide() && lu.getUserId().equals(ap.getAgentId()));
             if (!mine) {
                 throw new BusinessException("无权查看该预约");
             }
@@ -166,6 +168,13 @@ public class AppointmentService extends ServiceImpl<AppointmentMapper, Appointme
         Appointment ap = this.getById(id);
         if (ap == null) {
             throw new BusinessException("预约不存在");
+        }
+        // 归属校验：非管理员只能处理自己房源（agent_id）的预约
+        if (!isAdmin()) {
+            LoginUser lu = SecurityUtils.getLoginUser();
+            if (lu == null || !lu.getUserId().equals(ap.getAgentId())) {
+                throw new BusinessException("只能处理自己房源的预约");
+            }
         }
         Integer cur = ap.getStatus();
         boolean allowed = (cur != null && cur == 0 && (targetStatus == 1 || targetStatus == 3))

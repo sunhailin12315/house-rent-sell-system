@@ -48,6 +48,7 @@ export const USER_STATUS = {
 export const USER_TYPE = {
   ADMIN: { text: '管理员', color: 'red' },
   AGENT: { text: '经纪人', color: 'blue' },
+  OWNER: { text: '房主', color: 'purple' },
   MEMBER: { text: '会员', color: 'green' }
 }
 
