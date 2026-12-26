@@ -1,0 +1,79 @@
+server:
+  port: 8080
+  servlet:
+    encoding:
+      charset: UTF-8
+      force: true
+
+spring:
+  application:
+    name: house-admin
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    # 远程实验环境 MySQL（10.10.10.15）；凭据经用户级环境变量 MYSQL_USER / MYSQL_PASSWORD 注入
+    url: "jdbc:mysql://10.10.10.15:3306/house_rebuild?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai&useSSL=false&allowPublicKeyRetrieval=true&rewriteBatchedStatements=true"
+    username: ${MYSQL_USER:root}
+    password: ${MYSQL_PASSWORD:}
+    hikari:
+      maximum-pool-size: 10
+      minimum-idle: 2
+      connection-timeout: 30000
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 20MB
+  # 远程 Redis（10.10.10.15）；密码经环境变量 REDIS_PASSWORD 注入
+  # 注意：当前缓存提供方为 caffeine（house.cache.provider），Redis 连通验证通过后切换为 redis 即生效
+  data:
+    redis:
+      host: 10.10.10.15
+      port: 6379
+      password: ${REDIS_PASSWORD:}
+      database: 0
+      timeout: 5s
+      lettuce:
+        pool:
+          max-active: 10
+          max-idle: 5
+          min-idle: 1
+
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
+    # SQL 日志走 slf4j（开发期把 com.biye2026 设为 debug 可见；避免 StdOutImpl 刷屏）
+  global-config:
+    banner: false
+    db-config:
+      id-type: auto
+      logic-delete-field: delFlag
+      logic-delete-value: 1
+      logic-not-delete-value: 0
+
+# 业务自定义配置
+house:
+  jwt:
+    # 生产环境务必修改为随机 32+ 字节密钥，并通过环境变量注入
+    secret: ${JWT_SECRET:house-rebuild-jwt-secret-key-2026-please-change-in-production-32bytes}
+    expire: 720          # 令牌有效期（分钟）
+    header: Authorization
+    prefix: "Bearer "
+    issuer: house
+  cache:
+    # 缓存实现开关：caffeine=本地内存 | redis=远程 Redis（10.10.10.15，已验证连通）
+    provider: redis
+    expire-days: 7       # 缓存过期天数（需 >= 令牌有效期）
+    max-size: 20000
+  upload:
+    path: ./upload       # 本地上传目录（房源图片/头像）
+    prefix: /profile     # 静态访问前缀
+
+# 接口文档
+springdoc:
+  api-docs:
+    path: /v3/api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+
+logging:
+  level:
+    com.biye2026: debug
