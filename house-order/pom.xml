@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <parent>
+        <groupId>com.biye2026</groupId>
+        <artifactId>house-parent</artifactId>
+        <version>1.0.0</version>
+    </parent>
+
+    <artifactId>house-order</artifactId>
+    <packaging>jar</packaging>
+    <name>house-order</name>
+    <description>订单模块：租房订单、售房订单、支付流水、预约看房与订单状态机</description>
+
+    <dependencies>
+        <dependency>
+            <groupId>com.biye2026</groupId>
+            <artifactId>house-listing</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.biye2026</groupId>
+            <artifactId>house-security</artifactId>
+        </dependency>
+        <!-- 订单 Excel 导出 -->
+        <dependency>
+            <groupId>com.alibaba</groupId>
+            <artifactId>easyexcel</artifactId>
+        </dependency>
+    </dependencies>
+</project>

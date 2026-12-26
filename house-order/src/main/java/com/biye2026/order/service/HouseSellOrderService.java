@@ -1,0 +1,310 @@
+package com.biye2026.order.service;
+
+import cn.hutool.core.util.StrUtil;
+import com.baomidou.mybatisplus.core.conditions.query.LambdaQueryWrapper;
+import com.baomidou.mybatisplus.core.metadata.IPage;
+import com.baomidou.mybatisplus.extension.service.impl.ServiceImpl;
+import com.biye2026.common.exception.BusinessException;
+import com.biye2026.common.utils.PageUtil;
+import com.biye2026.order.domain.HouseSellOrder;
+import com.biye2026.order.domain.PayRecord;
+import com.biye2026.order.domain.dto.HouseSellOrderQuery;
+import com.biye2026.order.domain.dto.SellOrderCreateDto;
+import com.biye2026.order.domain.dto.SellOrderExcel;
+import com.biye2026.order.mapper.HouseSellOrderMapper;
+import com.biye2026.order.utils.OrderNoUtil;
+import com.biye2026.listing.domain.HouseSell;
+import com.biye2026.listing.service.HouseSellService;
+import com.biye2026.security.domain.LoginUser;
+import com.biye2026.security.utils.SecurityUtils;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
+import org.springframework.transaction.annotation.Transactional;
+
+import java.math.BigDecimal;
+import java.time.LocalDateTime;
+import java.time.format.DateTimeFormatter;
+import java.util.ArrayList;
+import java.util.List;
+
+/**
+ * 售房订单服务：下单（房源快照）、审核、支付（模拟 + 流水 + 标记已售）、取消、完成、删除、导出。
+ * 状态机同租房订单；支付成功后房源条件更新为已售（house_sell.type=1）。
+ * 数据范围：会员只看本人；经纪人只看名下房源订单；管理员全部。
+ */
+@Service
+public class HouseSellOrderService extends ServiceImpl<HouseSellOrderMapper, HouseSellOrder> {
+
+    private static final DateTimeFormatter DT = DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm:ss");
+
+    @Autowired
+    private HouseSellService sellService;
+    @Autowired
+    private PayRecordService payRecordService;
+
+    private boolean isStaff() {
+        LoginUser lu = SecurityUtils.getLoginUser();
+        return lu != null && (Boolean.TRUE.equals(lu.getAdmin())
+                || (lu.getRoles() != null && lu.getRoles().contains("AGENT")));
+    }
+
+    private boolean isAdmin() {
+        LoginUser lu = SecurityUtils.getLoginUser();
+        return lu != null && Boolean.TRUE.equals(lu.getAdmin());
+    }
+
+    private void applyScope(LambdaQueryWrapper<HouseSellOrder> qw) {
+        if (isAdmin()) {
+            return;
+        }
+        LoginUser lu = SecurityUtils.getLoginUser();
+        if (lu == null) {
+            throw new BusinessException("未登录");
+        }
+        if (isStaff()) {
+            qw.eq(HouseSellOrder::getSellerId, lu.getUserId());
+        } else {
+            qw.eq(HouseSellOrder::getUserId, lu.getUserId());
+        }
+    }
+
+    private LambdaQueryWrapper<HouseSellOrder> buildWrapper(HouseSellOrderQuery query) {
+        LambdaQueryWrapper<HouseSellOrder> qw = new LambdaQueryWrapper<>();
+        if (query != null) {
+            if (StrUtil.isNotBlank(query.getOrderNo())) {
+                qw.like(HouseSellOrder::getOrderNo, query.getOrderNo());
+            }
+            if (query.getHouseId() != null) {
+                qw.eq(HouseSellOrder::getHouseId, query.getHouseId());
+            }
+            if (query.getStatus() != null) {
+                qw.eq(HouseSellOrder::getStatus, query.getStatus());
+            }
+            if (query.getPayStatus() != null) {
+                qw.eq(HouseSellOrder::getPayStatus, query.getPayStatus());
+            }
+            if (StrUtil.isNotBlank(query.getUserName())) {
+                qw.like(HouseSellOrder::getUserName, query.getUserName());
+            }
+            if (StrUtil.isNotBlank(query.getBeginTime())) {
+                qw.ge(HouseSellOrder::getCreateTime, query.getBeginTime());
+            }
+            if (StrUtil.isNotBlank(query.getEndTime())) {
+                qw.le(HouseSellOrder::getCreateTime, query.getEndTime());
+            }
+        }
+        applyScope(qw);
+        qw.orderByDesc(HouseSellOrder::getCreateTime).orderByDesc(HouseSellOrder::getId);
+        return qw;
+    }
+
+    public IPage<HouseSellOrder> selectOrderPage(HouseSellOrderQuery query) {
+        return this.page(PageUtil.initMpPage(query), buildWrapper(query));
+    }
+
+    public HouseSellOrder selectOrderById(Long id) {
+        HouseSellOrder order = this.getById(id);
+        if (order == null) {
+            throw new BusinessException("订单不存在");
+        }
+        checkVisible(order.getUserId(), order.getSellerId());
+        return order;
+    }
+
+    private void checkVisible(Long userId, Long sellerId) {
+        if (isAdmin()) {
+            return;
+        }
+        LoginUser lu = SecurityUtils.getLoginUser();
+        if (lu == null) {
+            throw new BusinessException("未登录");
+        }
+        if (isStaff()) {
+            if (!lu.getUserId().equals(sellerId)) {
+                throw new BusinessException("无权查看该订单");
+            }
+        } else if (!lu.getUserId().equals(userId)) {
+            throw new BusinessException("无权查看该订单");
+        }
+    }
+
+    @Transactional(rollbackFor = Exception.class)
+    public HouseSellOrder createOrder(SellOrderCreateDto dto) {
+        HouseSell house = sellService.getById(dto.getHouseId());
+        if (house == null) {
+            throw new BusinessException("房源不存在");
+        }
+        if (!Integer.valueOf(1).equals(house.getStatus())) {
+            throw new BusinessException("房源未上架，无法下单");
+        }
+        if (!Integer.valueOf(0).equals(house.getType())) {
+            throw new BusinessException("该房源已售出");
+        }
+        Long pending = baseMapper.selectCount(new LambdaQueryWrapper<HouseSellOrder>()
+                .eq(HouseSellOrder::getHouseId, dto.getHouseId())
+                .eq(HouseSellOrder::getUserId, SecurityUtils.getUserId())
+                .in(HouseSellOrder::getStatus, 0, 1));
+        if (pending != null && pending > 0) {
+            throw new BusinessException("您对该房源已有待处理订单");
+        }
+        LoginUser lu = SecurityUtils.getLoginUser();
+        HouseSellOrder order = new HouseSellOrder();
+        order.setOrderNo(OrderNoUtil.next(OrderNoUtil.PREFIX_SELL));
+        order.setHouseId(house.getId());
+        order.setCommunityId(house.getCommunityId());
+        order.setAddress(house.getAddress());
+        order.setHouseMoney(house.getHouseMoney());
+        order.setHouseSize(house.getHouseSize());
+        order.setHouseType(house.getHouseType());
+        order.setHouseOwner(house.getHouseOwner());
+        order.setSellerId(house.getSellerId());
+        order.setUserId(lu.getUserId());
+        order.setUserName(StrUtil.blankToDefault(dto.getUserName(), lu.getNickname()));
+        order.setUserMobile(dto.getUserMobile());
+        order.setUserMoney(dto.getUserMoney() != null ? dto.getUserMoney() : house.getHouseMoney());
+        order.setUserRemark(dto.getUserRemark());
+        order.setStatus(0);
+        order.setPayStatus(0);
+        baseMapper.insert(order);
+        return order;
+    }
+
+    @Transactional(rollbackFor = Exception.class)
+    public void auditOrder(Long id, boolean pass, String auditRemark) {
+        HouseSellOrder order = this.getById(id);
+        if (order == null) {
+            throw new BusinessException("订单不存在");
+        }
+        if (!Integer.valueOf(0).equals(order.getStatus())) {
+            throw new BusinessException("仅待审核订单可审核");
+        }
+        HouseSellOrder update = new HouseSellOrder();
+        update.setStatus(pass ? 1 : 2);
+        update.setAuditRemark(auditRemark);
+        update.setAuditorId(SecurityUtils.getUserId());
+        int rows = baseMapper.update(update, new LambdaQueryWrapper<HouseSellOrder>()
+                .eq(HouseSellOrder::getId, id)
+                .eq(HouseSellOrder::getStatus, 0));
+        if (rows == 0) {
+            throw new BusinessException("订单状态已变更，请刷新后重试");
+        }
+    }
+
+    @Transactional(rollbackFor = Exception.class)
+    public void payOrder(Long id) {
+        HouseSellOrder order = this.getById(id);
+        if (order == null) {
+            throw new BusinessException("订单不存在");
+        }
+        if (!isAdmin()) {
+            LoginUser lu = SecurityUtils.getLoginUser();
+            if (lu == null || !lu.getUserId().equals(order.getUserId())) {
+                throw new BusinessException("只能支付本人的订单");
+            }
+        }
+        if (!Integer.valueOf(1).equals(order.getStatus())) {
+            throw new BusinessException("订单当前状态不允许支付（需审核通过）");
+        }
+        HouseSellOrder update = new HouseSellOrder();
+        update.setStatus(3);
+        update.setPayStatus(1);
+        update.setPayTime(LocalDateTime.now());
+        int rows = baseMapper.update(update, new LambdaQueryWrapper<HouseSellOrder>()
+                .eq(HouseSellOrder::getId, id)
+                .eq(HouseSellOrder::getStatus, 1));
+        if (rows == 0) {
+            throw new BusinessException("订单状态已变更（可能已支付），请刷新");
+        }
+        PayRecord record = new PayRecord();
+        record.setOrderNo(order.getOrderNo());
+        record.setOrderKind("sell");
+        record.setAmount(order.getUserMoney() != null ? order.getUserMoney() : BigDecimal.ZERO);
+        record.setChannel("MOCK");
+        record.setTradeNo("MOCK" + order.getOrderNo() + System.currentTimeMillis());
+        record.setStatus(1);
+        record.setPayTime(LocalDateTime.now());
+        payRecordService.save(record);
+        // 房源标记已售（条件更新 type 0→1）
+        sellService.markSold(order.getHouseId());
+    }
+
+    @Transactional(rollbackFor = Exception.class)
+    public void cancelOrder(Long id) {
+        HouseSellOrder order = this.getById(id);
+        if (order == null) {
+            throw new BusinessException("订单不存在");
+        }
+        if (!isAdmin()) {
+            LoginUser lu = SecurityUtils.getLoginUser();
+            if (lu == null || !lu.getUserId().equals(order.getUserId())) {
+                throw new BusinessException("只能取消本人的订单");
+            }
+        }
+        if (!Integer.valueOf(0).equals(order.getStatus()) && !Integer.valueOf(1).equals(order.getStatus())) {
+            throw new BusinessException("当前状态不可取消");
+        }
+        HouseSellOrder update = new HouseSellOrder();
+        update.setStatus(5);
+        int rows = baseMapper.update(update, new LambdaQueryWrapper<HouseSellOrder>()
+                .eq(HouseSellOrder::getId, id)
+                .in(HouseSellOrder::getStatus, 0, 1));
+        if (rows == 0) {
+            throw new BusinessException("订单状态已变更，请刷新");
+        }
+    }
+
+    @Transactional(rollbackFor = Exception.class)
+    public void completeOrder(Long id) {
+        HouseSellOrder order = this.getById(id);
+        if (order == null) {
+            throw new BusinessException("订单不存在");
+        }
+        if (!Integer.valueOf(3).equals(order.getStatus())) {
+            throw new BusinessException("仅已支付订单可完成");
+        }
+        HouseSellOrder update = new HouseSellOrder();
+        update.setStatus(4);
+        int rows = baseMapper.update(update, new LambdaQueryWrapper<HouseSellOrder>()
+                .eq(HouseSellOrder::getId, id)
+                .eq(HouseSellOrder::getStatus, 3));
+        if (rows == 0) {
+            throw new BusinessException("订单状态已变更，请刷新");
+        }
+    }
+
+    @Transactional(rollbackFor = Exception.class)
+    public int deleteOrderByIds(Long[] ids) {
+        for (Long id : ids) {
+            HouseSellOrder order = this.getById(id);
+            if (order == null) {
+                continue;
+            }
+            Integer st = order.getStatus();
+            if (st == null || !(st == 0 || st == 2 || st == 5)) {
+                throw new BusinessException("订单 " + order.getOrderNo() + " 已支付或已完成，不允许删除");
+            }
+            baseMapper.deleteById(id);
+        }
+        return ids.length;
+    }
+
+    public List<SellOrderExcel> exportList(HouseSellOrderQuery query) {
+        List<HouseSellOrder> orders = this.list(buildWrapper(query));
+        List<SellOrderExcel> result = new ArrayList<>();
+        for (HouseSellOrder o : orders) {
+            SellOrderExcel e = new SellOrderExcel();
+            e.setOrderNo(o.getOrderNo());
+            e.setAddress(o.getAddress());
+            e.setHouseMoney(o.getHouseMoney());
+            e.setHouseSize(o.getHouseSize());
+            e.setUserName(o.getUserName());
+            e.setUserMobile(o.getUserMobile());
+            e.setUserMoney(o.getUserMoney());
+            e.setStatusText(HouseLeaseOrderService.statusText(o.getStatus()));
+            e.setPayStatusText(Integer.valueOf(1).equals(o.getPayStatus()) ? "已支付" : "未支付");
+            e.setCreateTime(o.getCreateTime() != null ? o.getCreateTime().format(DT) : "");
+            result.add(e);
+        }
+        return result;
+    }
+}
