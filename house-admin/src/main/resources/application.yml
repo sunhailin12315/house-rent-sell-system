@@ -66,6 +66,8 @@ house:
   upload:
     path: ./upload       # 本地上传目录（房源图片/头像）
     prefix: /profile     # 静态访问前缀
+  chat:
+    recall-window-minutes: 2  # 消息撤回时间窗口（分钟）
 
 # 接口文档
 springdoc:

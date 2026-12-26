@@ -6,9 +6,10 @@ import {
 import {
   PlusOutlined, SearchOutlined, ReloadOutlined, EditOutlined, DeleteOutlined,
   UploadOutlined, DownloadOutlined, PictureOutlined, EyeOutlined, ShoppingCartOutlined,
-  CalendarOutlined, ArrowUpOutlined, ArrowDownOutlined
+  CalendarOutlined, ArrowUpOutlined, ArrowDownOutlined, MessageOutlined
 } from '@ant-design/icons'
 import dayjs from 'dayjs'
+import { useNavigate } from 'react-router-dom'
 import { leaseApi, communityApi, leaseOrderApi, appointmentApi, uploadFile } from '../../../api'
 import { useAuth } from '../../../context/AuthContext'
 import PermButton from '../../../components/PermButton'
@@ -20,7 +21,8 @@ import { LISTING_STATUS, LEASE_TYPE, HOUSE_TYPES, DECORATIONS, ORIENTATIONS, tag
  * - 会员：浏览已上架房源、下单（order:lease:add）、预约看房（order:appointment:add）
  */
 export default function LeasePage() {
-  const { hasPerm, user: me } = useAuth()
+  const { hasPerm, roles, user: me } = useAuth()
+  const navigate = useNavigate()
   const [data, setData] = useState([])
   const [total, setTotal] = useState(0)
   const [query, setQuery] = useState({ pageNum: 1, pageSize: 10 })
@@ -250,6 +252,10 @@ export default function LeasePage() {
           )}
           {record.status === 1 && hasPerm('order:appointment:add') && (
             <PermButton perm="order:appointment:add" type="link" size="small" icon={<CalendarOutlined />} onClick={() => openAppt(record)}>预约</PermButton>
+          )}
+          {record.status === 1 && record.sellerId && roles.includes('MEMBER') && hasPerm('chat:conversation:add') && (
+            <Button type="link" size="small" icon={<MessageOutlined />}
+              onClick={() => navigate(`/chat?target=${record.sellerId}&houseId=${record.id}&houseKind=lease`)}>联系卖家</Button>
           )}
           {record.status === 1 && (
             <Popconfirm title="确定下架该房源？" onConfirm={() => onChangeStatus(record, 3)} okText="下架" cancelText="取消">

@@ -80,7 +80,10 @@ public class SysMenuService extends ServiceImpl<SysMenuMapper, SysMenu> {
     public List<RouterVo> buildRouters(LoginUser loginUser) {
         List<SysMenu> menus;
         if (Boolean.TRUE.equals(loginUser.getAdmin())) {
-            menus = baseMapper.selectMenuTreeAll();
+            // 超管路由树默认全量菜单；在线聊天（450）按功能约定仅面向会员/卖方，管理员只保留聊天监管
+            menus = baseMapper.selectMenuTreeAll().stream()
+                    .filter(m -> !Long.valueOf(450L).equals(m.getId()))
+                    .toList();
         } else {
             menus = baseMapper.selectMenuTreeByUserId(loginUser.getUserId());
         }

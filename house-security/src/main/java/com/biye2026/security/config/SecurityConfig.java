@@ -62,7 +62,15 @@ public class SecurityConfig {
                                 "/login", "/register", "/captchaImage",
                                 "/v3/api-docs/**", "/swagger-ui/**", "/swagger-ui.html",
                                 "/doc.html", "/webjars/**", "/favicon.ico", "/error",
-                                "/profile/**"
+                                "/profile/**",
+                                // C 端门户公开只读接口（docs/portal-design.md §4.2）；
+                                // contact 为三段路径不在放行范围，天然需登录
+                                "/portal/houses", "/portal/houses/*/*",
+                                "/portal/communities", "/portal/communities/*",
+                                "/portal/stats",
+                                // WebSocket 握手是 HTTP GET，无 Authorization 头；
+                                // 放行后由 ChatHandshakeInterceptor 校验查询参数 token
+                                "/ws/**"
                         ).permitAll()
                         .requestMatchers(HttpMethod.OPTIONS, "/**").permitAll()
                         .anyRequest().authenticated())

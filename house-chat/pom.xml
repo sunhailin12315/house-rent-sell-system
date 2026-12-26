@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <parent>
+        <groupId>com.biye2026</groupId>
+        <artifactId>house-parent</artifactId>
+        <version>1.0.0</version>
+    </parent>
+
+    <artifactId>house-chat</artifactId>
+    <packaging>jar</packaging>
+    <name>house-chat</name>
+    <description>在线聊天与消息通知：STOMP over WebSocket、会话/消息/通知持久化与业务事件监听</description>
+
+    <dependencies>
+        <dependency>
+            <groupId>com.biye2026</groupId>
+            <artifactId>house-security</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-websocket</artifactId>
+        </dependency>
+    </dependencies>
+</project>

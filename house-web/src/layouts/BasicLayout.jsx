@@ -1,15 +1,17 @@
 import { useEffect, useMemo, useState } from 'react'
-import { Layout, Menu, Dropdown, Avatar, Breadcrumb, Spin, Button } from 'antd'
+import { Layout, Menu, Dropdown, Avatar, Breadcrumb, Spin, Button, Badge, Empty, Divider } from 'antd'
 import {
   UserOutlined, LogoutOutlined, MenuFoldOutlined, MenuUnfoldOutlined,
   SettingOutlined, HomeOutlined, BankOutlined, UnorderedListOutlined, BarChartOutlined,
   ToolOutlined, TeamOutlined, ApartmentOutlined, FileTextOutlined, BuildOutlined,
   KeyOutlined, TagOutlined, FileDoneOutlined, PayCircleOutlined, ClockCircleOutlined,
-  CalculatorOutlined, AppstoreOutlined
+  CalculatorOutlined, AppstoreOutlined, BellOutlined, MessageOutlined, EyeOutlined,
+  CheckOutlined
 } from '@ant-design/icons'
 import { Outlet, useLocation, useNavigate, Navigate } from 'react-router-dom'
 import { useAuth } from '../context/AuthContext'
-import { authApi } from '../api'
+import { useChat } from '../context/ChatContext'
+import { authApi, noticeApi } from '../api'
 
 const { Sider, Header, Content } = Layout
 
@@ -20,7 +22,8 @@ const ICON_MAP = {
   user: UserOutlined, peoples: TeamOutlined, tree: ApartmentOutlined,
   log: FileTextOutlined, building: BuildOutlined, rent: KeyOutlined,
   sell: TagOutlined, order: FileDoneOutlined, money: PayCircleOutlined,
-  time: ClockCircleOutlined, calculator: CalculatorOutlined
+  time: ClockCircleOutlined, calculator: CalculatorOutlined,
+  chat: MessageOutlined, monitor: EyeOutlined
 }
 
 function MenuIcon({ name }) {
@@ -34,22 +37,33 @@ function joinPath(prefix, path) {
   return `${prefix}/${path}`.replace(/\/{2,}/g, '/')
 }
 
-// 后端路由树 → antd Menu items（跳过 hidden）
-function buildItems(routers, prefix) {
+// 后端路由树 → antd Menu items（跳过 hidden；在线聊天菜单带会话未读徽标）
+function buildItems(routers, prefix, unread = 0) {
   const items = []
   for (const r of routers || []) {
     if (r.hidden) continue
     const full = joinPath(prefix, r.path)
     const hasChildren = r.children && r.children.length > 0
+    const title = r.meta?.title || r.name
     if (hasChildren) {
       items.push({
         key: full,
         icon: <MenuIcon name={r.meta?.icon} />,
-        label: r.meta?.title || r.name,
-        children: buildItems(r.children, full)
+        label: title,
+        children: buildItems(r.children, full, unread)
       })
     } else {
-      items.push({ key: full, icon: <MenuIcon name={r.meta?.icon} />, label: r.meta?.title || r.name })
+      const isChatMenu = /\/chat$/.test(full)
+      items.push({
+        key: full,
+        icon: <MenuIcon name={r.meta?.icon} />,
+        label: isChatMenu ? (
+          <span style={{ display: 'inline-flex', alignItems: 'center', gap: 6 }}>
+            {title}
+            <Badge count={unread} size="small" overflowCount={99} style={{ backgroundColor: '#ff4d4f' }} />
+          </span>
+        ) : title
+      })
     }
   }
   return items
@@ -66,17 +80,19 @@ function buildTitleMap(routers, prefix, map = {}) {
 }
 
 /**
- * 主布局：深色侧边栏（路由驱动）+ 顶栏（折叠/面包屑/用户菜单）+ 内容区。
+ * 主布局：深色侧边栏（路由驱动）+ 顶栏（折叠/面包屑/通知铃铛/用户菜单）+ 内容区。
  * 未加载完显示 Spin；无登录态重定向 /login。
  */
 export default function BasicLayout() {
   const { user, routers, loaded, clear } = useAuth()
+  const { conversationUnread, noticeUnread, notices, refreshNotice } = useChat()
   const navigate = useNavigate()
   const location = useLocation()
   const [collapsed, setCollapsed] = useState(false)
   const [openKeys, setOpenKeys] = useState([])
+  const [noticeOpen, setNoticeOpen] = useState(false)
 
-  const menuItems = useMemo(() => buildItems(routers, ''), [routers])
+  const menuItems = useMemo(() => buildItems(routers, '', conversationUnread), [routers, conversationUnread])
   const titleMap = useMemo(() => buildTitleMap(routers, ''), [routers])
 
   useEffect(() => {
@@ -125,6 +141,59 @@ export default function BasicLayout() {
     }
   }
 
+  const onReadAll = async () => {
+    await noticeApi.readAll()
+    refreshNotice()
+  }
+
+  const onOpenNotice = async (n) => {
+    setNoticeOpen(false)
+    if (n.readFlag === 0) {
+      noticeApi.read(n.id).then(refreshNotice).catch(() => {})
+    }
+    // 按 biz_type / 内容跳转对应订单或预约页面（biz_type 仅区分业务类别，租房/售房由通知文案区分）
+    if (n.bizType === 'appointment_new' || n.bizType === 'appointment_processed') {
+      navigate('/order/appointment')
+    } else if ((n.content || '').includes('售房')) {
+      navigate('/order/sellOrder')
+    } else {
+      navigate('/order/leaseOrder')
+    }
+  }
+
+  const noticePanel = (
+    <div style={{ width: 320, background: '#fff', borderRadius: 8, boxShadow: '0 3px 12px rgba(0,0,0,0.12)' }}>
+      <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: '10px 14px' }}>
+        <b>消息通知</b>
+        {noticeUnread > 0 && (
+          <Button type="link" size="small" icon={<CheckOutlined />} onClick={onReadAll}>全部已读</Button>
+        )}
+      </div>
+      <Divider style={{ margin: 0 }} />
+      <div style={{ maxHeight: 360, overflowY: 'auto' }}>
+        {notices.length === 0 ? (
+          <Empty description="暂无通知" image={Empty.PRESENTED_IMAGE_SIMPLE} style={{ margin: '24px 0' }} />
+        ) : notices.map((n) => (
+          <div
+            key={n.id}
+            onClick={() => onOpenNotice(n)}
+            style={{
+              padding: '10px 14px', cursor: 'pointer', borderBottom: '1px solid #f0f0f0',
+              background: n.readFlag === 0 ? '#f0f7ff' : '#fff'
+            }}
+          >
+            <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 8 }}>
+              <span style={{ fontWeight: n.readFlag === 0 ? 600 : 400 }}>{n.title}</span>
+              {n.readFlag === 0 && <Badge status="processing" />}
+            </div>
+            <div style={{ color: '#555', fontSize: 12, marginTop: 4 }}>{n.content}</div>
+            <div style={{ color: '#999', fontSize: 11, marginTop: 4 }}>{n.createTime}</div>
+          </div>
+        ))}
+      </div>
+    </div>
+  )
+
   return (
     <Layout style={{ minHeight: '100vh' }}>
       <Sider trigger={null} collapsible collapsed={collapsed} width={220} theme="dark">
@@ -162,12 +231,28 @@ export default function BasicLayout() {
             />
             <Breadcrumb items={breadcrumbItems} />
           </div>
-          <Dropdown menu={userMenu}>
-            <div style={{ cursor: 'pointer', display: 'flex', alignItems: 'center', gap: 8 }}>
-              <Avatar src={user.avatar || undefined} icon={<UserOutlined />} />
-              <span>{user.nickname || user.username}</span>
-            </div>
-          </Dropdown>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 18 }}>
+            <Dropdown
+              open={noticeOpen}
+              onOpenChange={(open) => {
+                setNoticeOpen(open)
+                if (open) refreshNotice()
+              }}
+              dropdownRender={() => noticePanel}
+              trigger={['click']}
+              placement="bottomRight"
+            >
+              <Badge count={noticeUnread} size="small" offset={[-2, 2]}>
+                <Button type="text" icon={<BellOutlined style={{ fontSize: 18 }} />} aria-label="消息通知" />
+              </Badge>
+            </Dropdown>
+            <Dropdown menu={userMenu}>
+              <div style={{ cursor: 'pointer', display: 'flex', alignItems: 'center', gap: 8 }}>
+                <Avatar src={user.avatar || undefined} icon={<UserOutlined />} />
+                <span>{user.nickname || user.username}</span>
+              </div>
+            </Dropdown>
+          </div>
         </Header>
         <Content style={{ margin: 16, overflow: 'auto' }}>
           <div style={{ background: '#fff', padding: 16, minHeight: 'calc(100vh - 88px)', borderRadius: 8 }}>

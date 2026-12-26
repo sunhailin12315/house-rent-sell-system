@@ -4,6 +4,8 @@ import cn.hutool.core.util.StrUtil;
 import com.baomidou.mybatisplus.core.conditions.query.LambdaQueryWrapper;
 import com.baomidou.mybatisplus.core.metadata.IPage;
 import com.baomidou.mybatisplus.extension.service.impl.ServiceImpl;
+import com.biye2026.common.event.OrderAuditedEvent;
+import com.biye2026.common.event.OrderPaidEvent;
 import com.biye2026.common.exception.BusinessException;
 import com.biye2026.common.utils.PageUtil;
 import com.biye2026.order.domain.HouseLeaseOrder;
@@ -18,6 +20,7 @@ import com.biye2026.listing.service.HouseLeaseService;
 import com.biye2026.security.domain.LoginUser;
 import com.biye2026.security.utils.SecurityUtils;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.context.ApplicationEventPublisher;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
@@ -42,6 +45,8 @@ public class HouseLeaseOrderService extends ServiceImpl<HouseLeaseOrderMapper, H
     private HouseLeaseService leaseService;
     @Autowired
     private PayRecordService payRecordService;
+    @Autowired
+    private ApplicationEventPublisher eventPublisher;
 
     /** 卖方侧员工：管理员/经纪人/房主（数据范围 = 名下房源产生的订单） */
     private boolean isStaff() {
@@ -214,6 +219,8 @@ public class HouseLeaseOrderService extends ServiceImpl<HouseLeaseOrderMapper, H
         if (rows == 0) {
             throw new BusinessException("订单状态已变更，请刷新后重试");
         }
+        eventPublisher.publishEvent(new OrderAuditedEvent(
+                "lease", id, order.getUserId(), order.getSellerId(), pass, auditRemark));
     }
 
     /** 支付（模拟）：本人订单、状态=1 才可支付；落支付流水 + 订单置已支付 + 房源条件更新为已租 */
@@ -255,6 +262,9 @@ public class HouseLeaseOrderService extends ServiceImpl<HouseLeaseOrderMapper, H
         payRecordService.save(record);
         // 房源标记已租（条件更新 type 0→1；返回 0 说明已被并发标记，忽略）
         leaseService.markRented(order.getHouseId());
+        eventPublisher.publishEvent(new OrderPaidEvent(
+                "lease", id, order.getUserId(), order.getSellerId(),
+                order.getUserMoney() != null ? order.getUserMoney() : BigDecimal.ZERO));
     }
 
     /** 取消：本人（或管理员），状态 0/1 → 5 */

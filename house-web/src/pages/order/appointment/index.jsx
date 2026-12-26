@@ -4,8 +4,9 @@ import {
   Popconfirm, DatePicker, Result, Radio
 } from 'antd'
 import {
-  SearchOutlined, ReloadOutlined, DeleteOutlined, CheckOutlined, CloseOutlined
+  SearchOutlined, ReloadOutlined, DeleteOutlined, CheckOutlined, CloseOutlined, MessageOutlined
 } from '@ant-design/icons'
+import { useNavigate } from 'react-router-dom'
 import { appointmentApi } from '../../../api'
 import { useAuth } from '../../../context/AuthContext'
 import PermButton from '../../../components/PermButton'
@@ -23,7 +24,8 @@ const KIND_TAG = {
  * 数据范围后端控制（会员=本人 / 经纪人=跟进单 / 管理员=全部）。
  */
 export default function AppointmentPage() {
-  const { hasPerm, user: me } = useAuth()
+  const { hasPerm, roles, user: me } = useAuth()
+  const navigate = useNavigate()
   const [data, setData] = useState([])
   const [total, setTotal] = useState(0)
   const [query, setQuery] = useState({ pageNum: 1, pageSize: 10 })
@@ -120,6 +122,10 @@ export default function AppointmentPage() {
         const mine = me && record.userId === me.id
         return (
           <Space size={2} wrap>
+            {!mine && record.userId && hasPerm('chat:conversation:add') && !roles.includes('MEMBER') && (
+              <Button type="link" size="small" icon={<MessageOutlined />}
+                onClick={() => navigate(`/chat?target=${record.userId}`)}>联系会员</Button>
+            )}
             {(record.status === 0 || record.status === 1) && (
               <PermButton perm="order:appointment:process" type="link" size="small" icon={<CheckOutlined />} onClick={() => openProcess(record)}>处理</PermButton>
             )}

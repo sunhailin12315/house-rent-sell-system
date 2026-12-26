@@ -19,6 +19,8 @@ release.properties
 node_modules/
 house-web/dist/
 house-web/.vite/
+house-portal/dist/
+house-portal/.vite/
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*

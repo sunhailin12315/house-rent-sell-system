@@ -33,6 +33,7 @@
 - 🏠 **房源管理**：租房/售房双线、多图管理（上传+排序+删除）、多条件检索、上下架、**Excel 批量导入导出**（整表校验）
 - 📋 **订单管理**：订单状态机（待审核 → 审核通过待支付 → 已支付 → 已完成，含拒绝/取消分支）、**房源快照**、模拟支付 + 支付流水、并发防护
 - 📅 **预约看房**：会员发起预约 → 经纪人确认/完成/取消（毕业设计展望功能的落地实现）
+- 💬 **在线聊天与消息通知**：STOMP over WebSocket 实时通讯、文本/图片/房源卡片消息、2 分钟撤回窗口、已读回执、会话隐藏、管理员只读监管、业务通知推送（订单审核/支付、预约新建/处理）
 - 📊 **统计报表**：总览卡片、月度订单量/成交额趋势、小区维度房源分布（ECharts 图表）、统计导出
 - 🧮 **房贷计算器**：等额本息 / 等额本金、完整分期表（纯前端实现）
 
@@ -42,24 +43,26 @@
 | --- | --- |
 | 后端 | Java 17 · Spring Boot 3.2.5 · Spring Security 6 · MyBatis-Plus 3.5.5 |
 | 认证 | JWT（jjwt 0.12.5，HS256）· Redis 令牌缓存（可一键切换 Caffeine 本地缓存） |
-| 数据库 | MySQL 8.0（15 张表，utf8mb4，逻辑删除） |
+| 实时通讯 | STOMP over WebSocket（@stomp/stompjs v7）· Spring WebSocket 消息代理 |
+| 数据库 | MySQL 8.0（19 张表，utf8mb4，逻辑删除） |
 | 办公 | EasyExcel 3.3.4（导入/导出）· Hutool 5.8 |
 | 接口文档 | springdoc-openapi（Swagger UI，Bearer 调试） |
 | 前端 | React 18 · Ant Design 5 · Vite 5 · axios · ECharts 5 · react-router-dom 6 |
-| 构建 | Maven 多模块（9 个）· npm（依赖分包构建） |
+| 构建 | Maven 多模块（10 个）· npm（依赖分包构建） |
 
 ## 🏗️ 系统架构
 
-**模块化单体**：按业务域拆分 9 个 Maven 模块，`house-admin` 聚合启动。相比微服务，单体部署运维简单；相比大泥球，模块边界清晰、依赖单向。
+**模块化单体**：按业务域拆分 10 个 Maven 模块，`house-admin` 聚合启动。相比微服务，单体部署运维简单；相比大泥球，模块边界清晰、依赖单向。
 
 ```mermaid
 graph BT
-    common["house-common<br/>统一响应 / 异常 / 缓存抽象 / 分页 / 审计基类"]
+    common["house-common<br/>统一响应 / 异常 / 缓存抽象 / 分页 / 审计基类 / 业务事件"]
     security["house-security<br/>JWT 过滤器 / TokenService / 权限服务 / 401·403"]
     system["house-system<br/>登录注册 / 用户 / 角色 / 菜单 / 操作日志"]
     community["house-community<br/>小区 / 楼栋"]
     listing["house-listing<br/>租 / 售房源 / 图片 / Excel"]
     order["house-order<br/>租 / 售订单 / 支付流水 / 预约"]
+    chat["house-chat<br/>STOMP WebSocket / 会话 / 消息 / 通知 / 监管"]
     stat["house-stat<br/>统计聚合（只读 SQL）"]
     admin["house-admin<br/>启动主类 / 配置 / 上传 / Swagger / 数据初始化"]
 
@@ -73,29 +76,33 @@ graph BT
     admin --> community
     admin --> listing
     admin --> order
+    admin --> chat
     admin --> stat
 ```
 
 **模块间协作约定**：
 
 - Java 依赖仅一条业务链：`house-order → house-listing`（支付成功后需要条件更新房源状态）
+- 聊天模块通过 Spring 事件与订单/预约模块解耦：`house-order` 发布业务事件，`house-chat` 监听并落库通知
 - 统计模块**零业务依赖**：全部走独立只读 SQL 聚合
-- 跨模块数据回显（如房源列表带小区名）用只读 SQL，不引入 Java 耦合
-- 公共能力（Result/异常/缓存接口/分页/审计字段）全部下沉 `house-common`
+- 跨模块数据回显（如房源列表带小区名、聊天中的房源信息）用只读 SQL，不引入 Java 耦合
+- 公共能力（Result/异常/缓存接口/分页/审计字段/业务事件）全部下沉 `house-common`
 
 ## 📁 目录结构
 
 ```
-├── sql/                     # schema.sql（15 表 DDL）· data.sql（角色/菜单/授权/示例数据）
-├── house-common/            # 基座：Result · 全局异常 · CacheService 抽象 · PageQuery/PageResult · BaseEntity
+├── sql/                     # schema.sql（19 表 DDL）· data.sql（角色/菜单/授权/示例数据）· upgrade-chat.sql（增量迁移）
+├── house-common/            # 基座：Result · 全局异常 · CacheService 抽象 · PageQuery/PageResult · BaseEntity · 业务事件
 ├── house-security/          # 安全：JWT 过滤器 · TokenService · @ss 权限服务 · 401/403 统一 JSON
 ├── house-system/            # 系统：登录/注册 · 用户/角色/菜单 · 操作日志 + LogAspect 切面
 ├── house-community/         # 小区：小区/楼栋 CRUD · 删除保护
 ├── house-listing/           # 房源：租/售房源 · 多图 · Excel 导入导出 · 会员可见性控制
 ├── house-order/             # 订单：租/售订单状态机 · 支付流水 · 预约看房 · 数据范围
+├── house-chat/              # 聊天：STOMP WebSocket · 会话/消息/通知 · 业务事件监听 · 管理员监管
 ├── house-stat/              # 统计：总览/月度趋势/小区分布（只读聚合）
 ├── house-admin/             # 启动：主类 · MP/Jackson/Swagger/Redis 配置 · 上传 · DataInitializer
-└── house-web/               # 前端：React + Ant Design（17 个页面，权限驱动 UI）
+├── house-web/               # B 端管理后台：React + Ant Design（19 个页面，权限驱动 UI）
+└── house-portal/            # C 端门户：React + Tailwind（藏青设计系，设计文档 docs/portal-design.md）
 ```
 
 ## 🚀 快速开始
@@ -146,7 +153,18 @@ npm run dev        # http://localhost:3000（/api 代理到 8080）
 npm run build      # 生产构建（vendor 分包）
 ```
 
-### 5️⃣ 默认账号
+### 5️⃣ 启动 C 端门户
+
+```bash
+cd house-portal
+npm install
+npm run dev         # http://localhost:3001（/api 与 /profile 代理到 8080）
+npm run build       # 生产构建
+```
+
+门户是面向会员的 C 端界面：匿名浏览房源/小区、下单支付、预约看房、收藏、在线咨询（STOMP 长连接）、房贷计算器。设计体系为藏青/钢蓝/焦糖价格，完整设计文档见 `docs/portal-design.md`。体验门户用会员账号（member1 或门户自助注册），管理后台用 admin/agent1——后端为单会话设计，同账号双端登录会互踢。
+
+### 6️⃣ 默认账号
 
 | 账号 | 密码 | 角色 | 体验重点 |
 | --- | --- | --- | --- |
@@ -234,6 +252,18 @@ EasyExcel 读全部行 → 逐行校验（必填、小区存在性、文件内�
 - `GlobalExceptionHandler`：业务异常→业务码、参数校验→400、兜底→500（不暴露堆栈）
 - 认证/授权异常由 security 模块处理（401/403 JSON），common 不反向依赖 spring-security
 
+### 10. 实时通讯与令牌失效强制（在线聊天）
+
+聊天提供 **REST 与 STOMP 双通道**，二者共用 `ChatService` 同一套校验与落库逻辑（成员校验、房源卡片权限、2 分钟撤回窗口、推送对方），行为一致：
+
+- **发送/撤回不依赖长连接**：前端走 REST（`POST /chat/message/send`、`PUT /chat/message/recall`），实时连接中断时仍可收发消息，恢复后自动补齐。STOMP（`/app/chat.send`、`/app/chat.recall`）保留为实时通道。
+- **「令牌失效后不可再发送」是服务端强制，不依赖客户端**：
+  - REST 通道走 Spring Security，令牌失效自然 **401**；
+  - STOMP 通道在发送/撤回前对握手令牌做**服务端重校验**（经 `TokenService` 确认缓存中仍是该令牌，未命中或不一致即拒绝），堵住「被顶替者经旧 STOMP 连接继续发消息」的缺口。
+- **失效/顶替/登出的断连信号**：`TokenService.deleteLoginUser` 发布 `UserInvalidatedEvent`，`ChatSessionRegistry` 向该用户推送 `/user/queue/force-disconnect` 消息帧；配合型前端收到即时提示「账号已下线」并清登录态跳转登录页（前端同时兼容 WS close 4001 兜底）。
+
+> **已知限制（框架层面，如实说明）**：Spring 公共 STOMP API 不支持服务端直接关闭底层 socket（`SimpSession` 不暴露原生 `WebSocketSession`，持有原始 session 的 handler 由框架内部实例化、无扩展点）。因此**非配合型客户端**在被顶替/登出后、连接自然断开前，仍可能收到推送给**其本人**的消息；`force-disconnect` 消息帧对配合型前端即时生效，而**发送侧的失效拒绝（REST 401 + STOMP 重校验）始终由服务端强制**，与客户端是否配合无关。
+
 ## ❓ FAQ
 
 <details>
@@ -270,7 +300,6 @@ EasyExcel 读全部行 → 逐行校验（必填、小区存在性、文件内�
 
 - 真实支付渠道接入（`pay_record.channel` 已预留 ALIPAY/WECHAT 位）
 - 房源地图找房（`community.longitude/latitude` 字段已备）
-- 消息通知（订单审核/预约确认推送）
 - 操作日志定时清理任务（接口已有：`DELETE /system/operlog/clean`）
 - 前后分离部署的 Nginx 配置样例
 

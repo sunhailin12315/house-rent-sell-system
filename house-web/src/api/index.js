@@ -170,3 +170,34 @@ export const statApi = {
   community: () => request.get('/stat/dashboard/community'),
   exportExcel: () => download('/stat/dashboard/export', {}, '小区房源统计.xlsx')
 }
+
+// ---------------- 在线聊天（实时消息走 STOMP，REST 负责会话/历史/已读） ----------------
+export const chatApi = {
+  startConversation: (data) => request.post('/chat/conversation', data),
+  conversationList: () => request.get('/chat/conversation/list'),
+  messageList: (conversationId, params = {}) =>
+    request.get('/chat/message/list', { params: { conversationId, ...params } }),
+  // 发送/撤回走 REST（不依赖 WebSocket 实时连接；令牌失效自然 401，服务端强制）
+  send: (data) => request.post('/chat/message/send', data),
+  recall: (data) => request.put('/chat/message/recall', data),
+  hideConversation: (id) => request.put(`/chat/conversation/hide/${id}`),
+  markRead: (conversationId) => request.put('/chat/message/read', { conversationId }),
+  sellerHouses: (houseKind) => request.get('/chat/house/list', { params: { houseKind } }),
+  houseStatus: (houseKind, houseId) =>
+    request.get('/chat/house/status', { params: { houseKind, houseId } })
+}
+
+// ---------------- 聊天监管（管理员只读） ----------------
+export const monitorApi = {
+  conversations: (params) => request.get('/chat/monitor/conversations', { params }),
+  messages: (conversationId, params = {}) =>
+    request.get('/chat/monitor/messages', { params: { conversationId, ...params } })
+}
+
+// ---------------- 消息通知（登录态即可，离线由列表补齐） ----------------
+export const noticeApi = {
+  list: (params) => request.get('/notice/list', { params }),
+  unreadCount: () => request.get('/notice/unreadCount'),
+  read: (id) => request.put(`/notice/read/${id}`),
+  readAll: () => request.put('/notice/readAll')
+}

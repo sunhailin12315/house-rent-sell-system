@@ -51,6 +51,8 @@ public class SysLoginService {
         if (!passwordEncoder.matches(body.getPassword(), loginUser.getPassword())) {
             throw new BusinessException("用户名或密码错误");
         }
+        // 登录顶替：先失效旧令牌（发布 UserInvalidatedEvent，关闭该账号既有 WebSocket 连接），再签发新令牌
+        tokenService.deleteLoginUser(loginUser.getUsername());
         return tokenService.createToken(loginUser);
     }
 

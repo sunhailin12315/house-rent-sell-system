@@ -4,6 +4,8 @@ import cn.hutool.core.util.StrUtil;
 import com.baomidou.mybatisplus.core.conditions.query.LambdaQueryWrapper;
 import com.baomidou.mybatisplus.core.metadata.IPage;
 import com.baomidou.mybatisplus.extension.service.impl.ServiceImpl;
+import com.biye2026.common.event.AppointmentCreatedEvent;
+import com.biye2026.common.event.AppointmentProcessedEvent;
 import com.biye2026.common.exception.BusinessException;
 import com.biye2026.common.utils.PageUtil;
 import com.biye2026.listing.domain.HouseLease;
@@ -17,6 +19,7 @@ import com.biye2026.order.mapper.AppointmentMapper;
 import com.biye2026.security.domain.LoginUser;
 import com.biye2026.security.utils.SecurityUtils;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.context.ApplicationEventPublisher;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
@@ -35,6 +38,8 @@ public class AppointmentService extends ServiceImpl<AppointmentMapper, Appointme
     private HouseLeaseService leaseService;
     @Autowired
     private HouseSellService sellService;
+    @Autowired
+    private ApplicationEventPublisher eventPublisher;
 
     private boolean isAdmin() {
         LoginUser lu = SecurityUtils.getLoginUser();
@@ -89,6 +94,9 @@ public class AppointmentService extends ServiceImpl<AppointmentMapper, Appointme
         ap.setContactMobile(dto.getContactMobile());
         ap.setRemark(dto.getRemark());
         baseMapper.insert(ap);
+        eventPublisher.publishEvent(new AppointmentCreatedEvent(
+                ap.getId(), ap.getUserId(), ap.getAgentId(),
+                ap.getHouseId(), ap.getHouseKind(), ap.getAppointTime()));
         return ap;
     }
 
@@ -186,6 +194,8 @@ public class AppointmentService extends ServiceImpl<AppointmentMapper, Appointme
         update.setId(id);
         update.setStatus(targetStatus);
         baseMapper.updateById(update);
+        eventPublisher.publishEvent(new AppointmentProcessedEvent(
+                id, ap.getUserId(), ap.getAgentId(), targetStatus));
     }
 
     /** 会员取消本人预约：0/1 → 3 */

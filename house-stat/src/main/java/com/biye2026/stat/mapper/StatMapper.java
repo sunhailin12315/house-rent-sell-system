@@ -43,6 +43,11 @@ public interface StatMapper {
     @Select("SELECT COUNT(*) FROM house_sell_order WHERE del_flag = 0 AND status = 0")
     Long countPendingSellOrders();
 
+    /** C 端门户数据条：累计成交单数（租+售已支付） */
+    @Select("SELECT (SELECT COUNT(*) FROM house_lease_order WHERE del_flag = 0 AND pay_status = 1) "
+            + "+ (SELECT COUNT(*) FROM house_sell_order WHERE del_flag = 0 AND pay_status = 1)")
+    Long countPaidOrders();
+
     // ---------------- 成交金额（已支付订单实付合计） ----------------
 
     @Select("SELECT COALESCE(SUM(user_money), 0) FROM house_lease_order WHERE del_flag = 0 AND pay_status = 1")

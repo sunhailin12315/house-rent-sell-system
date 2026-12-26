@@ -1,6 +1,7 @@
 package com.biye2026.stat.service;
 
 import com.biye2026.stat.domain.vo.CommunityStatVo;
+import com.biye2026.stat.domain.vo.PortalStatVo;
 import com.biye2026.stat.domain.vo.StatOverviewVo;
 import com.biye2026.stat.domain.vo.StatTrendVo;
 import com.biye2026.stat.mapper.StatMapper;
@@ -38,6 +39,16 @@ public class StatService {
         vo.setPendingSellOrders(statMapper.countPendingSellOrders());
         vo.setLeasePaidAmount(statMapper.sumLeasePaidAmount());
         vo.setSellPaidAmount(statMapper.sumSellPaidAmount());
+        return vo;
+    }
+
+    /** C 端门户数据条：在售/在租/小区数/累计成交（公开只读） */
+    public PortalStatVo portalOverview() {
+        PortalStatVo vo = new PortalStatVo();
+        vo.setSellAvailable(statMapper.countSellAvailable());
+        vo.setLeaseAvailable(statMapper.countLeaseAvailable());
+        vo.setCommunityCount(statMapper.countCommunity());
+        vo.setPaidOrderCount(statMapper.countPaidOrders());
         return vo;
     }
 

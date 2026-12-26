@@ -3,9 +3,11 @@ package com.biye2026.security.token;
 import cn.hutool.core.util.StrUtil;
 import com.biye2026.common.cache.CacheService;
 import com.biye2026.common.constant.Constants;
+import com.biye2026.common.event.UserInvalidatedEvent;
 import com.biye2026.security.config.JwtProperties;
 import com.biye2026.security.domain.LoginUser;
 import jakarta.servlet.http.HttpServletRequest;
+import org.springframework.context.ApplicationEventPublisher;
 import org.springframework.stereotype.Component;
 
 import java.util.concurrent.TimeUnit;
@@ -21,13 +23,16 @@ public class TokenService {
     private final JwtTokenProvider jwtTokenProvider;
     private final CacheService cacheService;
     private final JwtProperties jwtProperties;
+    private final ApplicationEventPublisher eventPublisher;
 
     public TokenService(JwtTokenProvider jwtTokenProvider,
                         CacheService cacheService,
-                        JwtProperties jwtProperties) {
+                        JwtProperties jwtProperties,
+                        ApplicationEventPublisher eventPublisher) {
         this.jwtTokenProvider = jwtTokenProvider;
         this.cacheService = cacheService;
         this.jwtProperties = jwtProperties;
+        this.eventPublisher = eventPublisher;
     }
 
     private String cacheKey(String username) {
@@ -46,7 +51,11 @@ public class TokenService {
 
     /** 从请求解析 LoginUser；令牌无效或缓存未命中（已登出/已失效）返回 null */
     public LoginUser getLoginUser(HttpServletRequest request) {
-        String token = resolveToken(request);
+        return getLoginUser(resolveToken(request));
+    }
+
+    /** 从令牌解析 LoginUser（供 WebSocket 握手拦截器使用；令牌无效或缓存未命中返回 null） */
+    public LoginUser getLoginUser(String token) {
         if (StrUtil.isBlank(token)) {
             return null;
         }
@@ -69,10 +78,11 @@ public class TokenService {
         return null;
     }
 
-    /** 登出 / 改密：删除缓存使其失效 */
+    /** 登出 / 改密：删除缓存使其失效，并发布事件关闭该用户全部 WebSocket 连接 */
     public void deleteLoginUser(String username) {
         if (StrUtil.isNotBlank(username)) {
             cacheService.delete(cacheKey(username));
+            eventPublisher.publishEvent(new UserInvalidatedEvent(username));
         }
     }
 

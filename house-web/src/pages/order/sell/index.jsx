@@ -5,8 +5,9 @@ import {
 } from 'antd'
 import {
   SearchOutlined, ReloadOutlined, DownloadOutlined, EyeOutlined,
-  CheckOutlined, WalletOutlined, StopOutlined, FlagOutlined, DeleteOutlined
+  CheckOutlined, WalletOutlined, StopOutlined, FlagOutlined, DeleteOutlined, MessageOutlined
 } from '@ant-design/icons'
+import { useNavigate } from 'react-router-dom'
 import { sellOrderApi } from '../../../api'
 import { useAuth } from '../../../context/AuthContext'
 import PermButton from '../../../components/PermButton'
@@ -19,7 +20,8 @@ const { RangePicker } = DatePicker
  * 支付成功后房源自动标记"已售"。状态机同租房订单。
  */
 export default function SellOrderPage() {
-  const { hasPerm, user: me } = useAuth()
+  const { hasPerm, roles, user: me } = useAuth()
+  const navigate = useNavigate()
   const [data, setData] = useState([])
   const [total, setTotal] = useState(0)
   const [query, setQuery] = useState({ pageNum: 1, pageSize: 10 })
@@ -139,6 +141,10 @@ export default function SellOrderPage() {
         return (
           <Space size={2} wrap>
             <Button type="link" size="small" icon={<EyeOutlined />} onClick={() => openDetail(record)}>详情</Button>
+            {!mine && record.userId && hasPerm('chat:conversation:add') && !roles.includes('MEMBER') && (
+              <Button type="link" size="small" icon={<MessageOutlined />}
+                onClick={() => navigate(`/chat?target=${record.userId}`)}>联系会员</Button>
+            )}
             {record.status === 0 && (
               <PermButton perm="order:sell:audit" type="link" size="small" icon={<CheckOutlined />} onClick={() => openAudit(record)}>审核</PermButton>
             )}

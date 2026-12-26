@@ -122,11 +122,16 @@ INSERT INTO `sys_menu` (`id`, `menu_name`, `parent_id`, `order_num`, `path`, `co
 
 -- 工具
 (600, '房贷计算器', 6, 1, 'mortgage', 'tool/mortgage/index', 'C', '0', '0', 'tool:mortgage:view', 'calculator', 'system', NOW()),
-(6001,'计算使用',   600, 1, '', NULL, 'F', '0', '0', 'tool:mortgage:calc', NULL, 'system', NOW());
+(6001,'计算使用',   600, 1, '', NULL, 'F', '0', '0', 'tool:mortgage:calc', NULL, 'system', NOW()),
+
+-- 在线聊天与监管（管理员不给「在线聊天」，只给「聊天监管」）
+(450, '在线聊天',   0, 7, 'chat',        'chat/index',          'C', '0', '0', 'chat:conversation:list',  'chat',    'system', NOW()),
+(4501,'发起会话',   450, 1, '', NULL, 'F', '0', '0', 'chat:conversation:add',    NULL, 'system', NOW()),
+(460, '聊天监管',   0, 8, 'chat/monitor', 'chat/monitor/index', 'C', '0', '0', 'chat:monitor:list',       'monitor', 'system', NOW());
 
 -- ---------------- 角色-菜单授权 ----------------
--- 管理员：拥有全部菜单
-INSERT INTO `sys_role_menu` (`role_id`, `menu_id`) SELECT 1, `id` FROM `sys_menu`;
+-- 管理员：拥有除「在线聊天」以外的全部菜单（仅保留聊天监管）
+INSERT INTO `sys_role_menu` (`role_id`, `menu_id`) SELECT 1, `id` FROM `sys_menu` WHERE `id` NOT IN (450, 4501);
 
 -- 经纪人：小区(查看)、房源(全管理)、订单(查看/审核/支付/导出)、预约(查看/处理)、统计、工具
 INSERT INTO `sys_role_menu` (`role_id`, `menu_id`) VALUES
@@ -137,18 +142,20 @@ INSERT INTO `sys_role_menu` (`role_id`, `menu_id`) VALUES
 (2,410),(2,4101),(2,4102),(2,4103),(2,4105),(2,4106),
 (2,430),(2,4301),(2,4302),
 (2,5),(2,500),(2,5001),
-(2,6),(2,600),(2,6001);
+(2,6),(2,600),(2,6001),
+(2,450),(2,4501);
 
--- 会员：小区(查看)、房源(浏览)、订单(我的：查看/下单/支付)、预约(查看/新增)、房贷计算器
+-- 会员：小区(查看)、房源(浏览)、订单(我的：查看/下单/支付)、预约(查看/新增)、房贷计算器、在线聊天
 INSERT INTO `sys_role_menu` (`role_id`, `menu_id`) VALUES
 (3,2),(3,200),(3,2001),
 (3,3),(3,300),(3,3001),(3,310),(3,3101),
 (3,4),(3,400),(3,4001),(3,4004),(3,4005),
 (3,410),(3,4101),(3,4104),(3,4105),
 (3,430),(3,4301),(3,4303),
-(3,6),(3,600),(3,6001);
+(3,6),(3,600),(3,6001),
+(3,450),(3,4501);
 
--- 房主：小区(查看)、自有房源全管理(含导入导出)、名下房源订单(查看/审核)、预约(查看/处理)、房贷计算器
+-- 房主：小区(查看)、自有房源全管理(含导入导出)、名下房源订单(查看/审核)、预约(查看/处理)、房贷计算器、在线聊天
 -- 注意：房主不给订单删除/导出/支付、不给统计与支付流水；数据范围由服务层按 seller_id 强校验
 INSERT INTO `sys_role_menu` (`role_id`, `menu_id`) VALUES
 (4,2),(4,200),(4,2001),
@@ -157,7 +164,8 @@ INSERT INTO `sys_role_menu` (`role_id`, `menu_id`) VALUES
 (4,4),(4,400),(4,4001),(4,4002),
 (4,410),(4,4101),(4,4102),
 (4,430),(4,4301),(4,4302),
-(4,6),(4,600),(4,6001);
+(4,6),(4,600),(4,6001),
+(4,450),(4,4501);
 
 -- ---------------- 示例：小区 ----------------
 INSERT INTO `community` (`id`, `name`, `address`, `region`, `longitude`, `latitude`, `total_buildings`, `total_households`, `property_company`, `pm_contact`, `facility`, `build_year`, `description`, `create_by`, `create_time`) VALUES
