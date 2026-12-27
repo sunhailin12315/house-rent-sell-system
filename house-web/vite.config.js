@@ -13,6 +13,11 @@ export default defineConfig({
         changeOrigin: true,
         rewrite: (path) => path.replace(/^\/api/, '')
       },
+      // 上传文件静态资源（/profile/** → 后端 ./upload 映射）；缺了它上传的图片在 dev 下必坏
+      '/profile': {
+        target: 'http://localhost:8080',
+        changeOrigin: true
+      },
       // 原生 WebSocket（STOMP over WS，无 SockJS）
       '/ws': {
         target: 'http://localhost:8080',
