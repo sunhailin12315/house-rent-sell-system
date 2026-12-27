@@ -38,5 +38,9 @@ application-local.yml
 # 运行时上传文件（本地存储，不入库）
 upload/
 
+# Python
+__pycache__/
+*.pyc
+
 # 工具工作区
 .openchamber/

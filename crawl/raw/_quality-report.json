@@ -1,0 +1,125 @@
+{
+ "communities_total": 50,
+ "community_field_coverage": {
+  "name": 50,
+  "district": 50,
+  "biz_circle": 50,
+  "address": 50,
+  "avg_price": 50,
+  "mom": 50,
+  "yoy": 50,
+  "biz_avg_price": 50,
+  "district_avg_price": 50,
+  "开发公司": 41,
+  "建筑类别": 48,
+  "物业公司": 48,
+  "产权结构": 43
+ },
+ "communities_with_sales": 44,
+ "sale_listings_total": 170,
+ "sale_listings_complete(price+size)": 169,
+ "community_districts": {
+  "于洪": 5,
+  "和平": 6,
+  "大东": 8,
+  "沈北新区": 4,
+  "苏家屯": 4,
+  "沈河": 6,
+  "浑南": 2,
+  "皇姑": 7,
+  "铁西": 8
+ },
+ "lease_cards_all": 231,
+ "lease_cards_kept": 27,
+ "lease_details": 27,
+ "unique_communities_in_lease_cards": 173,
+ "lease_card_communities_in_selected": 10,
+ "detail_field_coverage": {
+  "rent": 25,
+  "pay_mode": 25,
+  "出租方式": 25,
+  "户型": 25,
+  "建筑面积": 25,
+  "朝向": 25,
+  "floor_level": 25,
+  "total_floor": 25,
+  "装修": 25,
+  "community_建筑年代": 22,
+  "community_物业费": 25,
+  "community_总楼栋数": 23,
+  "community_总户数": 23,
+  "community_address": 25
+ },
+ "sample_community": {
+  "name": "城建明居园",
+  "house_type": "住宅",
+  "district": "于洪",
+  "biz_circle": "怒江北",
+  "address": "黑山路12-5号",
+  "avg_price": 4849.0,
+  "mom": "1.10%",
+  "yoy": "13.61%",
+  "biz_avg_price": 6833.0,
+  "district_avg_price": 7008.0,
+  "开发公司": "沈阳市城建房地产开发有限公司",
+  "建筑类别": "板楼",
+  "物业公司": "沈阳城建物业",
+  "产权结构": "70年产权",
+  "sale_listings": [
+   {
+    "title": "精装修,南北通透,视野开阔,采光充足,配套齐全",
+    "price_wan": 39.8,
+    "layout": "2室2厅",
+    "size": 68.19,
+    "image": "https://img1n.soufunimg.com/agents1/2011_09/10/14/16/25/shengyang/houseinfo/403793600000.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1019171665.htm"
+   },
+   {
+    "title": "城建明居园2室1厅南",
+    "price_wan": 35.0,
+    "layout": "2室1厅",
+    "size": 92.91,
+    "image": "https://img1n.soufunimg.com/agents1/2011_05/27/11/19/12/shengyang/houseinfo/406679012000.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1019940276.htm"
+   },
+   {
+    "title": "城建明居园2室2厅南北",
+    "price_wan": 40.0,
+    "layout": "2室2厅",
+    "size": 66.57,
+    "image": "https://img1n.soufunimg.com/agents2/2011_05/27/11/77/95/shengyang/houseinfo/406681385400.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1018779159.htm"
+   },
+   {
+    "title": "城建明居园2室1厅南东北",
+    "price_wan": 38.5,
+    "layout": "2室1厅",
+    "size": 64.11,
+    "image": "https://img1n.soufunimg.com/agents2/2011_05/27/11/77/95/shengyang/houseinfo/406681385400.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1002119955.htm"
+   }
+  ],
+  "id": "1617696471"
+ },
+ "sample_sale": {
+  "title": "精装修,南北通透,视野开阔,采光充足,配套齐全",
+  "price_wan": 39.8,
+  "layout": "2室2厅",
+  "size": 68.19,
+  "image": "https://img1n.soufunimg.com/agents1/2011_09/10/14/16/25/shengyang/houseinfo/403793600000.jpg",
+  "url": "https://sy.esf.fang.com/chushou/8_1019171665.htm"
+ },
+ "sample_lease_card": {
+  "house_id": "512962558",
+  "title": "保利大都会 2室1厅 95.83平米",
+  "info": " 整租|2室1厅|95㎡|朝北 ",
+  "tags": [],
+  "district": "皇姑",
+  "biz_circle": "公安厅地区",
+  "community_id": "1617790109",
+  "community_name": "保利大都会",
+  "rent": 3700,
+  "image": "https://cdnsfb.soufunimg.com/viewimage/sfb/houseverfiy/2026_7/18/M10/16/90ae4b94-5e5b-4aee-8689-34b910d396d8/510x510.jpg?t=1",
+  "url": "https://zu.fang.com/sy/chuzu/3_512962558_1.htm"
+ }
+}

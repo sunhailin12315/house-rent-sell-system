@@ -1,0 +1,3088 @@
+[
+ {
+  "name": "城建明居园",
+  "house_type": "住宅",
+  "district": "于洪",
+  "biz_circle": "怒江北",
+  "address": "黑山路12-5号",
+  "avg_price": 4849.0,
+  "mom": "1.10%",
+  "yoy": "13.61%",
+  "biz_avg_price": 6833.0,
+  "district_avg_price": 7008.0,
+  "开发公司": "沈阳市城建房地产开发有限公司",
+  "建筑类别": "板楼",
+  "物业公司": "沈阳城建物业",
+  "产权结构": "70年产权",
+  "sale_listings": [
+   {
+    "title": "精装修,南北通透,视野开阔,采光充足,配套齐全",
+    "price_wan": 39.8,
+    "layout": "2室2厅",
+    "size": 68.19,
+    "image": "https://img1n.soufunimg.com/agents1/2011_09/10/14/16/25/shengyang/houseinfo/403793600000.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1019171665.htm"
+   },
+   {
+    "title": "城建明居园2室1厅南",
+    "price_wan": 35.0,
+    "layout": "2室1厅",
+    "size": 92.91,
+    "image": "https://img1n.soufunimg.com/agents1/2011_05/27/11/19/12/shengyang/houseinfo/406679012000.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1019940276.htm"
+   },
+   {
+    "title": "城建明居园2室2厅南北",
+    "price_wan": 40.0,
+    "layout": "2室2厅",
+    "size": 66.57,
+    "image": "https://img1n.soufunimg.com/agents2/2011_05/27/11/77/95/shengyang/houseinfo/406681385400.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1018779159.htm"
+   },
+   {
+    "title": "城建明居园2室1厅南东北",
+    "price_wan": 38.5,
+    "layout": "2室1厅",
+    "size": 64.11,
+    "image": "https://img1n.soufunimg.com/agents2/2011_05/27/11/77/95/shengyang/houseinfo/406681385400.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1002119955.htm"
+   }
+  ],
+  "id": "1617696471"
+ },
+ {
+  "name": "沈铁民族佳园",
+  "house_type": "住宅",
+  "district": "和平",
+  "biz_circle": "中山广场",
+  "address": "北五马路7号",
+  "avg_price": 9995.0,
+  "mom": "0.01%",
+  "yoy": "1.40%",
+  "biz_avg_price": 9013.0,
+  "district_avg_price": 10538.0,
+  "开发公司": null,
+  "建筑类别": "板楼",
+  "物业公司": "太原街街道民族社区",
+  "产权结构": null,
+  "sale_listings": [
+   {
+    "title": "沈铁民族佳园 南北通透 好楼层 不挡光",
+    "price_wan": 120.0,
+    "layout": "2室2厅",
+    "size": 116.21,
+    "image": "https://cdnsfb.soufunimg.com/sfb/houseverfiy/2025_6/30/M9/45/248972bf-600e-45bb-93c3-7b8d41714de9.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_297596668.htm"
+   },
+   {
+    "title": "西塔 铁路局 太原北街 民族社区 北五马路",
+    "price_wan": 112.0,
+    "layout": "2室1厅",
+    "size": 116.21,
+    "image": "https://cdnsfb.soufunimg.com/sfb/houseverfiy/2025_6/30/M9/44/d39e706c-cace-41f9-8046-e0577f40be7b.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_297596667.htm"
+   },
+   {
+    "title": "沈铁民族佳园2室1厅南",
+    "price_wan": 76.0,
+    "layout": "2室1厅",
+    "size": 77.9,
+    "image": "https://imgwcs2.soufunimg.com/house/2020_04/08/561bb2b4-a5b7-4a93-ab3d-7f7100c53905.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1018400228.htm"
+   },
+   {
+    "title": "沈铁民族佳园南北通透视野好精装修",
+    "price_wan": 88.0,
+    "layout": "2室1厅",
+    "size": 116.21,
+    "image": "https://imgwcs2.soufunimg.com/house/2020_04/08/561bb2b4-a5b7-4a93-ab3d-7f7100c53905.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1001923592.htm"
+   }
+  ],
+  "id": "1617155537"
+ },
+ {
+  "name": "洮昌公务员",
+  "house_type": "住宅",
+  "district": "大东",
+  "biz_circle": "洮昌",
+  "address": "大东区联合路96号(联合路与机校街交口处)",
+  "avg_price": 6109.0,
+  "mom": "2.57%",
+  "yoy": "4.23%",
+  "biz_avg_price": 6562.0,
+  "district_avg_price": 7057.0,
+  "开发公司": null,
+  "建筑类别": "板楼",
+  "物业公司": "沈阳鑫泽博庆物业有限公司",
+  "产权结构": "70年",
+  "sale_listings": [
+   {
+    "title": "洮昌地铁公务员小区6楼三室108米55万",
+    "price_wan": 54.5,
+    "layout": "3室1厅",
+    "size": 108.0,
+    "image": "https://img1n.soufunimg.com/agents/2011_05/08/76/24/shengyang/houseinfo/404595494200.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1015797472.htm"
+   },
+   {
+    "title": "一环洮昌地铁步梯南北两室价位可议",
+    "price_wan": 55.0,
+    "layout": "2室2厅",
+    "size": 85.0,
+    "image": "https://img10.soufunimg.com/m/2016_05/07/M06/00/EC/wKgHFFctd2KIHvFCAAdZXrHYI0oAABcXAD8ONcAB1l2422.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1021982932.htm"
+   },
+   {
+    "title": "公务员小区5楼南北套间88米84万房主诚心卖",
+    "price_wan": 51.0,
+    "layout": "2室1厅",
+    "size": 88.0,
+    "image": "https://imgs.soufunimg.com/house/2013_04/17/shenyang/1366177665722_000.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1017777057.htm"
+   },
+   {
+    "title": "公务员1楼带花园南北通透的房主房主非常诚心卖",
+    "price_wan": 62.0,
+    "layout": "2室2厅",
+    "size": 85.67,
+    "image": "https://imgs.soufunimg.com/house/2013_04/17/shenyang/1366177662606_000.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1024282692.htm"
+   }
+  ],
+  "id": "1617673579"
+ },
+ {
+  "name": "中国铁建梧桐苑",
+  "house_type": "住宅",
+  "district": "沈北新区",
+  "biz_circle": "大学城",
+  "address": "蒲新路9号(盛京大街与沈北路交汇处)",
+  "avg_price": 7225.0,
+  "mom": "0.42%",
+  "yoy": "2.88%",
+  "biz_avg_price": 6399.0,
+  "district_avg_price": 5829.0,
+  "开发公司": "中铁十九局集团(沈阳)房地产开发公司",
+  "建筑类别": "板楼",
+  "物业公司": "沈阳诚大新生活物业服务有限公司",
+  "产权结构": "中国铁建梧桐苑普通住宅产权为70年,洋房产权为70年,大平层产权为70年,联排产权为70年",
+  "sale_listings": [],
+  "id": "1617752085"
+ },
+ {
+  "name": "奥园国际城别墅",
+  "house_type": "别墅",
+  "district": "苏家屯",
+  "biz_circle": "苏家屯站",
+  "address": "南京南街1188号(体育学院对面)",
+  "avg_price": 7113.0,
+  "mom": "1.84%",
+  "yoy": "4.36%",
+  "biz_avg_price": 4622.0,
+  "district_avg_price": 4910.0,
+  "开发公司": "沈阳奥园新城置业有限公司",
+  "建筑类别": "联排",
+  "物业公司": "沈阳奥园物业服务有限公司",
+  "产权结构": null,
+  "sale_listings": [
+   {
+    "title": "长白南奥园领墅山联排中间户下沉式花园带地下室",
+    "price_wan": 135.0,
+    "layout": "5室3厅",
+    "size": 264.32,
+    "image": "https://imgwcs3.soufunimg.com/news/2021_12/16/99cb9c4d-7c2f-45d4-8708-3e0612cf6207.png",
+    "url": "https://sy.esf.fang.com/chushou/8_1001928178.htm"
+   },
+   {
+    "title": "奥园岭墅山,精装,边户大花园,看房需要提前约",
+    "price_wan": 390.0,
+    "layout": "8室2厅",
+    "size": 244.6,
+    "image": "https://imgwcs3.soufunimg.com/news/2021_12/16/99cb9c4d-7c2f-45d4-8708-3e0612cf6207.png",
+    "url": "https://sy.esf.fang.com/chushou/8_1022321981.htm"
+   },
+   {
+    "title": "长白南奥园领墅山联排别墅中间户土建已做地上三层",
+    "price_wan": 210.0,
+    "layout": "5室3厅",
+    "size": 263.22,
+    "image": "https://imgwcs3.soufunimg.com/news/2021_12/16/99cb9c4d-7c2f-45d4-8708-3e0612cf6207.png",
+    "url": "https://sy.esf.fang.com/chushou/8_1001928169.htm"
+   },
+   {
+    "title": "奥园别墅带车库毛坯房想怎么装怎么装随时看房",
+    "price_wan": 150.0,
+    "layout": "5室2厅",
+    "size": 263.8,
+    "image": "https://imgwcs3.soufunimg.com/news/2021_12/16/99cb9c4d-7c2f-45d4-8708-3e0612cf6207.png",
+    "url": "https://sy.esf.fang.com/chushou/8_1001928173.htm"
+   }
+  ],
+  "id": "1617155633"
+ },
+ {
+  "name": "金穗世纪花园",
+  "house_type": "住宅",
+  "district": "于洪",
+  "biz_circle": "于洪新城",
+  "address": "沈辽路33号",
+  "avg_price": 5042.0,
+  "mom": "0.49%",
+  "yoy": "4.34%",
+  "biz_avg_price": 7893.0,
+  "district_avg_price": 7008.0,
+  "开发公司": "沈阳市山川房地产开发有限公司",
+  "建筑类别": "板楼",
+  "物业公司": "辽宁金穗物业发展有限公司",
+  "产权结构": "70年",
+  "sale_listings": [
+   {
+    "title": "沈辽路南北通透两室看房方便门口多个公交车",
+    "price_wan": 45.0,
+    "layout": "2室2厅",
+    "size": 93.11,
+    "image": "https://img1n.soufunimg.com/agents/2011_05/05/64/60/shengyang/houseinfo/406077897000.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1025930173.htm"
+   },
+   {
+    "title": "金穗世纪花园2室1厅南",
+    "price_wan": 22.0,
+    "layout": "2室1厅",
+    "size": 68.0,
+    "image": "https://imgwcs2.soufunimg.com/house/2020_01/13/779ab550-1f19-425e-8318-d76a892ff760.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1014394204.htm"
+   },
+   {
+    "title": "金穗世纪花园南北通透交通便利诚心出售",
+    "price_wan": 52.0,
+    "layout": "2室2厅",
+    "size": 111.0,
+    "image": "https://img.soufunimg.com/house/2011_07/21/shenyang/1311227874429_000.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1026610847.htm"
+   },
+   {
+    "title": "金穗世纪花园多层一楼南北通透便宜出售",
+    "price_wan": 25.8,
+    "layout": "1室1厅",
+    "size": 67.81,
+    "image": "https://imgwcs2.soufunimg.com/house/2020_01/13/ddaef5c0-0899-40b7-a5ab-f49987d30493.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1025375097.htm"
+   }
+  ],
+  "id": "1617699669"
+ },
+ {
+  "name": "沈铁金街佳园",
+  "house_type": "住宅",
+  "district": "和平",
+  "biz_circle": "太原街",
+  "address": "胜利南街16号",
+  "avg_price": 6999.0,
+  "mom": "1.67%",
+  "yoy": "10.66%",
+  "biz_avg_price": 8573.0,
+  "district_avg_price": 10538.0,
+  "开发公司": "沈阳沈铁房地产开发集团有限责任公司",
+  "建筑类别": "板楼",
+  "物业公司": "自主物业",
+  "产权结构": null,
+  "sale_listings": [
+   {
+    "title": "沈铁金街佳园 配套齐全,太原街,地铁一号线",
+    "price_wan": 65.0,
+    "layout": "2室1厅",
+    "size": 93.19,
+    "image": "https://cdnsfb.soufunimg.com/sfb/houseverfiy/2026_10/23/M15/48/4caee687-f4da-4ea5-b053-f0db6ac1fdc5.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_512528571.htm"
+   },
+   {
+    "title": "封闭园区太原街格局好出租精装修视野宽阔",
+    "price_wan": 60.0,
+    "layout": "2室2厅",
+    "size": 95.31,
+    "image": "https://cdnsfb.soufunimg.com/sfb/houseverfiy/2026_9/27/M10/42/696e4792-a41f-4f94-83d3-723df85bb41b.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_512151392.htm"
+   },
+   {
+    "title": "沈铁金街佳园 产权清晰 随时过户",
+    "price_wan": 65.0,
+    "layout": "2室1厅",
+    "size": 93.12,
+    "image": "https://cdnsfb.soufunimg.com/sfb/houseverfiy/2026_10/23/M15/46/15e3f01e-7809-4342-9967-660076a7e39a.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_512528556.htm"
+   },
+   {
+    "title": "楼层好 视野宽阔 不挡光满五住房 精装修 诚心卖",
+    "price_wan": 48.0,
+    "layout": "2室1厅",
+    "size": 84.92,
+    "image": "https://cdnsfb.soufunimg.com/sfb/houseverfiy/2026_7/19/M9/34/90551a06-3231-44e2-b516-a12af124cc0f.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_511066974.htm"
+   }
+  ],
+  "id": "1617829413"
+ },
+ {
+  "name": "铁道兵家园",
+  "house_type": "住宅",
+  "district": "大东",
+  "biz_circle": "骨科",
+  "address": "东北大马路325号",
+  "avg_price": 5527.0,
+  "mom": "1.96%",
+  "yoy": "3.10%",
+  "biz_avg_price": 6526.0,
+  "district_avg_price": 7057.0,
+  "开发公司": "辽宁鼎泰房地产发展有限公司",
+  "建筑类别": "板楼",
+  "物业公司": "沈阳鼎泰物业管理有限公司",
+  "产权结构": "70年",
+  "sale_listings": [
+   {
+    "title": "铁道兵家园2室1厅南北",
+    "price_wan": 29.0,
+    "layout": "2室1厅",
+    "size": 55.99,
+    "image": "https://imgs.soufunimg.com/house/2013_01/29/1359445451736_000.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1019238911.htm"
+   },
+   {
+    "title": "铁道兵电梯14楼户型南北通透屋内所见即所得",
+    "price_wan": 66.8,
+    "layout": "2室2厅",
+    "size": 97.96,
+    "image": "https://imgs.soufunimg.com/house/2013_04/22/shenyang/1366611596025_000.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1026610152.htm"
+   },
+   {
+    "title": "铁道兵顶楼三阳户型房主急售价格可议",
+    "price_wan": 20.0,
+    "layout": "2室1厅",
+    "size": 55.69,
+    "image": "https://imgs.soufunimg.com/house/2013_04/22/shenyang/1366611600221_000.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1002044620.htm"
+   },
+   {
+    "title": "唯一一栋小高,举架3米,采光视野俱佳。小区口有市场",
+    "price_wan": 60.0,
+    "layout": "2室2厅",
+    "size": 111.61,
+    "image": "https://imgs.soufunimg.com/house/2013_04/22/shenyang/1366611598036_000.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1002044612.htm"
+   }
+  ],
+  "id": "1617662619"
+ },
+ {
+  "name": "源增大厦",
+  "house_type": "住宅",
+  "district": "沈河",
+  "biz_circle": "彩电塔",
+  "address": "南三经街99号",
+  "avg_price": 6776.0,
+  "mom": "0.01%",
+  "yoy": "13.19%",
+  "biz_avg_price": 10680.0,
+  "district_avg_price": 8208.0,
+  "开发公司": null,
+  "建筑类别": null,
+  "物业公司": "沈阳富太物业管理有限公司",
+  "产权结构": null,
+  "sale_listings": [
+   {
+    "title": "源增大厦1室1厅南",
+    "price_wan": 50.0,
+    "layout": "1室1厅",
+    "size": 71.97,
+    "image": "https://imgwcs3.soufunimg.com/news/2021_12/16/99cb9c4d-7c2f-45d4-8708-3e0612cf6207.png",
+    "url": "https://sy.esf.fang.com/chushou/8_1020924386.htm"
+   },
+   {
+    "title": "彩电塔、鲁美公园附近,大厦大开间一室65平",
+    "price_wan": 35.0,
+    "layout": "1室0厅",
+    "size": 64.15,
+    "image": "https://imgwcs3.soufunimg.com/news/2021_12/16/99cb9c4d-7c2f-45d4-8708-3e0612cf6207.png",
+    "url": "https://sy.esf.fang.com/chushou/8_1018155969.htm"
+   },
+   {
+    "title": "源增大厦1室1厅西",
+    "price_wan": 32.0,
+    "layout": "1室1厅",
+    "size": 64.15,
+    "image": "https://imgwcs3.soufunimg.com/news/2021_12/16/99cb9c4d-7c2f-45d4-8708-3e0612cf6207.png",
+    "url": "https://sy.esf.fang.com/chushou/8_1023270647.htm"
+   },
+   {
+    "title": "源增大厦1室0厅西",
+    "price_wan": 46.0,
+    "layout": "1室0厅",
+    "size": 64.15,
+    "image": "https://imgwcs3.soufunimg.com/news/2021_12/16/99cb9c4d-7c2f-45d4-8708-3e0612cf6207.png",
+    "url": "https://sy.esf.fang.com/chushou/8_1001957777.htm"
+   }
+  ],
+  "id": "1617167705"
+ },
+ {
+  "name": "积水裕沁听月轩",
+  "house_type": "住宅",
+  "district": "浑南",
+  "biz_circle": "新市府",
+  "address": "全运五路105号(全运南路南侧)",
+  "avg_price": 10838.0,
+  "mom": "0.57%",
+  "yoy": "8.57%",
+  "biz_avg_price": 11490.0,
+  "district_avg_price": 8289.0,
+  "开发公司": "积水好施置业(沈阳)有限公司",
+  "建筑类别": "板楼",
+  "物业公司": "第一太平戴维斯物业管理有限公司",
+  "产权结构": "积水住宅·裕沁听月轩联排产权为70年,大平层产权为70年,普通住宅产权为70年",
+  "sale_listings": [
+   {
+    "title": "南区清水房源,好位置,全天采光,",
+    "price_wan": 108.0,
+    "layout": "3室1厅",
+    "size": 142.75,
+    "image": "https://imgwcs2.soufunimg.com/house/2021_06/16/b6ba14cb-e3ea-42d0-8dc1-276abc5eafd6.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1014847433.htm"
+   },
+   {
+    "title": "视野好,客厅直接看莫子山公园,南区中间楼层",
+    "price_wan": 158.0,
+    "layout": "3室1厅",
+    "size": 139.92,
+    "image": "https://imgwcs2.soufunimg.com/house/2021_06/16/bc7ec411-b051-4eef-88f8-167bba6f661c.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1014138931.htm"
+   },
+   {
+    "title": "采光好,户型方正,开发商清水交付,业主诚心出售",
+    "price_wan": 110.0,
+    "layout": "2室1厅",
+    "size": 124.84,
+    "image": "https://imgwcs2.soufunimg.com/house/2021_06/16/b5bb0cc6-676c-4405-8139-e31852982de4.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1012791490.htm"
+   },
+   {
+    "title": "积水裕沁听月轩3室2厅南北",
+    "price_wan": 150.0,
+    "layout": "3室2厅",
+    "size": 155.0,
+    "image": "https://imgwcs2.soufunimg.com/house/2021_06/16/a3c08a94-8217-428c-b116-46b901da04b6.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1017136650.htm"
+   }
+  ],
+  "id": "1617729555"
+ },
+ {
+  "name": "金钻铭邸",
+  "house_type": "住宅",
+  "district": "皇姑",
+  "biz_circle": "北陵",
+  "address": "黄河南大街61号",
+  "avg_price": 9671.0,
+  "mom": "4.84%",
+  "yoy": "10.08%",
+  "biz_avg_price": 8725.0,
+  "district_avg_price": 7995.0,
+  "开发公司": "辽宁帝云房地产开发有限责任公司",
+  "建筑类别": "板楼",
+  "物业公司": "沈阳金正物业有限公司",
+  "产权结构": "50年产权",
+  "sale_listings": [],
+  "id": "1617373987"
+ },
+ {
+  "name": "阳光嘉园二期",
+  "house_type": "住宅",
+  "district": "铁西",
+  "biz_circle": "保工北街",
+  "address": "齐贤北街22号",
+  "avg_price": 7369.0,
+  "mom": "1.23%",
+  "yoy": "9.33%",
+  "biz_avg_price": 8634.0,
+  "district_avg_price": 7327.0,
+  "开发公司": "辽宁丰大房屋开发有限公司",
+  "建筑类别": "板楼",
+  "物业公司": "沈阳兴戈物业管理有限公司",
+  "产权结构": "70年",
+  "sale_listings": [],
+  "id": "1617152109"
+ },
+ {
+  "name": "玉麟花园",
+  "house_type": "住宅",
+  "district": "和平",
+  "biz_circle": "新华广场",
+  "address": "南十马路3号",
+  "avg_price": 11775.0,
+  "mom": "0.69%",
+  "yoy": "14.13%",
+  "biz_avg_price": 9533.0,
+  "district_avg_price": 10538.0,
+  "开发公司": "辽宁玉麟房屋开发有限公司",
+  "建筑类别": "板楼",
+  "物业公司": "沈阳新合物业有限责任公司",
+  "产权结构": "50年产权",
+  "sale_listings": [
+   {
+    "title": "封闭园区 玉麟花园 小高层134 铁五",
+    "price_wan": 103.0,
+    "layout": "2室2厅",
+    "size": 115.46,
+    "image": "https://cdnsfb.soufunimg.com/sfb/houseverfiy/2026_12/7/M11/52/beecf1fe-e86f-496d-93ab-38ff8e2ad764.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_513190554.htm"
+   },
+   {
+    "title": "玉麟花园 铁五134 物业园区 下楼进校门",
+    "price_wan": 99.0,
+    "layout": "2室1厅",
+    "size": 121.09,
+    "image": "https://cdnsfb.soufunimg.com/sfb/houseverfiy/2026_12/7/M11/53/05f72b97-adf3-499f-a5f2-8b41e6b663f8.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_513190566.htm"
+   },
+   {
+    "title": "和平 玉麟花园 2室2厅 106.00㎡ 80万",
+    "price_wan": 80.0,
+    "layout": "2室2厅",
+    "size": 106.0,
+    "image": "https://yzwthouse.soufunimg.com/fangapp-android/2026_12/23/M14/36/448e2d07-81ee-4322-831e-74905f98050b.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_5509141.htm"
+   },
+   {
+    "title": "南十社区 玉麟花园 铁五 134 品质封闭园区 离校近",
+    "price_wan": 135.0,
+    "layout": "2室1厅",
+    "size": 111.36,
+    "image": "https://cdnsfb.soufunimg.com/sfb/houseverfiy/2025_6/29/M8/36/a28a6edc-8bc6-4f23-864a-4772c7470ff5.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_297595489.htm"
+   }
+  ],
+  "id": "1617189823"
+ },
+ {
+  "name": "浅草绿阁五期水墨林溪",
+  "house_type": "住宅",
+  "district": "大东",
+  "biz_circle": "北大营",
+  "address": "合作街老瓜堡西路10号",
+  "avg_price": 7943.0,
+  "mom": "0.84%",
+  "yoy": "4.39%",
+  "biz_avg_price": 6708.0,
+  "district_avg_price": 7057.0,
+  "开发公司": "沈阳浅草绿阁房屋开发有限公司",
+  "建筑类别": "板楼",
+  "物业公司": "沈阳浅草绿阁物业管理有限公司",
+  "产权结构": "产权70年",
+  "sale_listings": [
+   {
+    "title": "浅草绿阁水墨林溪1室1厅南",
+    "price_wan": 38.0,
+    "layout": "1室1厅",
+    "size": 48.0,
+    "image": "https://img.soufunimg.com/house/2006_12/28/1167279672796.jpeg",
+    "url": "https://sy.esf.fang.com/chushou/8_1024861712.htm"
+   },
+   {
+    "title": "浅草绿阁水墨林溪2室2厅南北",
+    "price_wan": 63.8,
+    "layout": "2室2厅",
+    "size": 81.91,
+    "image": "https://img8.soufunimg.com/m/2016_03/22/M03/08/07/wKgEQFbw2p6IH9JNAAcU31m53SwAATj0gFg7hwABxT3873.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1011213368.htm"
+   },
+   {
+    "title": "浅草绿阁水墨林溪3室2厅南北",
+    "price_wan": 135.0,
+    "layout": "3室2厅",
+    "size": 129.1,
+    "image": "https://imgs.soufunimg.com/house/2015_12/11/shenyang/1449802421912_000.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1022711462.htm"
+   },
+   {
+    "title": "大东一环双地铁花园品质物业南北三室步梯带阁楼",
+    "price_wan": 90.0,
+    "layout": "3室2厅",
+    "size": 121.55,
+    "image": "https://img.soufunimg.com/house/2006_12/28/1167279683516.jpeg",
+    "url": "https://sy.esf.fang.com/chushou/8_1013044348.htm"
+   }
+  ],
+  "id": "1617179105"
+ },
+ {
+  "name": "中金澜庭",
+  "house_type": "住宅",
+  "district": "沈北新区",
+  "biz_circle": "大学城",
+  "address": "沈北路60号",
+  "avg_price": 7402.0,
+  "mom": "2.26%",
+  "yoy": "3.57%",
+  "biz_avg_price": 6399.0,
+  "district_avg_price": 5829.0,
+  "开发公司": "辽宁东方创展置业有限公司",
+  "建筑类别": "板楼",
+  "物业公司": "辽宁中金物业集团有限公司",
+  "产权结构": "中金澜庭普通住宅产权为50年,住宅底商产权为40年",
+  "sale_listings": [
+   {
+    "title": "中金朗悦精装修的两居南北通透连包入住看房方便",
+    "price_wan": 62.0,
+    "layout": "2室2厅",
+    "size": 81.47,
+    "image": "https://img11.soufunimg.com/house/2018_10/19/M0C/10/0C/ChCE4FvJnI-IGI8xAAK5RvhdyP8ABGn4AIzt14AArle183.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1026405213.htm"
+   },
+   {
+    "title": "中金樾府3室2厅南北",
+    "price_wan": 78.0,
+    "layout": "3室2厅",
+    "size": 96.75,
+    "image": "https://img11.soufunimg.com/house/2018_10/19/M0C/10/0C/ChCE4FvJnI-IGI8xAAK5RvhdyP8ABGn4AIzt14AArle183.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1026346113.htm"
+   },
+   {
+    "title": "樾府宽厅大洋房楼层好采光好智能园区",
+    "price_wan": 106.0,
+    "layout": "3室2厅",
+    "size": 124.45,
+    "image": "https://img11.soufunimg.com/house/2018_10/19/M0C/10/0C/ChCE4FvJnI-IGI8xAAK5RvhdyP8ABGn4AIzt14AArle183.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1018416399.htm"
+   },
+   {
+    "title": "两室电梯洋房位置好看房方便带车位",
+    "price_wan": 58.0,
+    "layout": "2室1厅",
+    "size": 79.23,
+    "image": "https://img11.soufunimg.com/house/2018_10/19/M0C/10/0C/ChCE4FvJnI-IGI8xAAK5RvhdyP8ABGn4AIzt14AArle183.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1017771729.htm"
+   }
+  ],
+  "id": "1617155641"
+ },
+ {
+  "name": "华明小区",
+  "house_type": "住宅",
+  "district": "沈河",
+  "biz_circle": "房地产大厦",
+  "address": "广昌路81-2号",
+  "avg_price": 7185.0,
+  "mom": "1.19%",
+  "yoy": "13.30%",
+  "biz_avg_price": 8005.0,
+  "district_avg_price": 8208.0,
+  "开发公司": null,
+  "建筑类别": "板楼",
+  "物业公司": "小区自主物业",
+  "产权结构": "70年",
+  "sale_listings": [
+   {
+    "title": "沈河 华明小区 3室1厅",
+    "price_wan": 72.0,
+    "layout": "3室1厅",
+    "size": 70.94,
+    "image": "https://yzwthouse.soufunimg.com/fangapp-android/2024_10/24/M15/17/4a4df535-8886-4856-801a-c1946efb1223.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_5365895.htm"
+   },
+   {
+    "title": "满五唯一不是顶南北通透采光好配套齐看房方便",
+    "price_wan": 29.0,
+    "layout": "2室1厅",
+    "size": 56.7,
+    "image": "https://imgs.soufunimg.com/house/2014_06/18/shenyang/1403087746689_000.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1022348600.htm"
+   },
+   {
+    "title": "华明小区九楼顶随时看房五爱市场全部",
+    "price_wan": 15.0,
+    "layout": "1室1厅",
+    "size": 37.52,
+    "image": "https://imgs.soufunimg.com/house/2013_04/17/shenyang/1366184201477_000.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1015599504.htm"
+   },
+   {
+    "title": "华明小区6楼南北通透中等装修交通便利",
+    "price_wan": 48.5,
+    "layout": "3室1厅",
+    "size": 70.94,
+    "image": "https://img.soufunimg.com/house/2011_07/18/shenyang/1310969057441_000.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1015752228.htm"
+   }
+  ],
+  "id": "1617620471"
+ },
+ {
+  "name": "华润昆仑御",
+  "house_type": "住宅",
+  "district": "皇姑",
+  "biz_circle": "三台子地区",
+  "address": "黄河北大街与松山路交汇处",
+  "avg_price": 13679.0,
+  "mom": "1.11%",
+  "yoy": "1.75%",
+  "biz_avg_price": 6822.0,
+  "district_avg_price": 7995.0,
+  "开发公司": "沈阳华润置地紫云府房地产有限公司",
+  "建筑类别": "板塔结合",
+  "物业公司": "华润万象生活有限公司",
+  "产权结构": "华润置地·崑崙御住宅型公寓产权为70年",
+  "sale_listings": [
+   {
+    "title": "华润昆仑御 精装两室 南北通透 门前即地铁 出行方便看房方便",
+    "price_wan": 135.0,
+    "layout": "2室2厅",
+    "size": 97.25,
+    "image": "https://cdnsfb.soufunimg.com/sfb/houseverfiy/2025_11/1/M14/52/0e7f37ea-6bc4-4fb0-b954-b075a771f8b8.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_297818961.htm"
+   },
+   {
+    "title": "华润昆仑御 3室2厅 124.09平",
+    "price_wan": 169.0,
+    "layout": "3室2厅",
+    "size": 124.09,
+    "image": "https://cdnsfb.soufunimg.com/sfb/houseverfiy/2026_1/19/M9/48/81a26dd7-5828-4aaa-a2f9-3e2c02a1cc2e.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_297901084.htm"
+   },
+   {
+    "title": "华润昆仑御 稀缺三室两卫 地铁出门即是 采光好 看房可约",
+    "price_wan": 168.0,
+    "layout": "3室2厅",
+    "size": 123.38,
+    "image": "https://cdnsfb.soufunimg.com/sfb/houseverfiy/2025_11/1/M14/52/a4c6bfcb-e250-46df-a3ed-5bd2c0f31dfb.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_297818960.htm"
+   },
+   {
+    "title": "华润昆仑御 125平三室 一楼带花园 近地铁 看房方便",
+    "price_wan": 165.0,
+    "layout": "3室1厅",
+    "size": 125.0,
+    "image": "https://cdnsfb.soufunimg.com/sfb/houseverfiy/2025_11/1/M14/51/07df2848-e704-46cb-ac89-cccf77cc23d4.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_297818959.htm"
+   }
+  ],
+  "id": "1617155265"
+ },
+ {
+  "name": "长堤湾",
+  "house_type": "住宅",
+  "district": "苏家屯",
+  "biz_circle": "苏家屯站",
+  "address": "南京南街1066号-36号(327路公交恒大名都站下车即是)",
+  "avg_price": 5044.0,
+  "mom": "0.84%",
+  "yoy": "2.79%",
+  "biz_avg_price": 4622.0,
+  "district_avg_price": 4910.0,
+  "开发公司": "沈阳润汇房地产开发有限公司",
+  "建筑类别": "板楼",
+  "物业公司": "沈阳润汇物业有限公司",
+  "产权结构": "长堤湾普通住宅产权为50年,洋房产权为50年",
+  "sale_listings": [
+   {
+    "title": "长堤湾2室1厅1卫南北朝向40.00万元出售",
+    "price_wan": 40.0,
+    "layout": "2室1厅",
+    "size": 84.0,
+    "image": "https://imgwcs1.soufunimg.com/album/2025_10/28/5a9fd0bf-84c7-4a7a-8604-27ce0c468dff.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_5444345.htm"
+   }
+  ],
+  "id": "1617713381"
+ },
+ {
+  "name": "青城",
+  "house_type": "住宅",
+  "district": "铁西",
+  "biz_circle": "经济开发区",
+  "address": "经济技术开发区七号街21号",
+  "avg_price": 5102.0,
+  "mom": "0.30%",
+  "yoy": "5.14%",
+  "biz_avg_price": 6027.0,
+  "district_avg_price": 7327.0,
+  "开发公司": "沈阳润置房地产有限公司",
+  "建筑类别": "板楼",
+  "物业公司": "沈阳友谊城物业管理有限公司",
+  "产权结构": "50年",
+  "sale_listings": [
+   {
+    "title": "青城小区好楼层精装两室业主诚心出看房方便",
+    "price_wan": 38.0,
+    "layout": "2室1厅",
+    "size": 84.97,
+    "image": "https://imgs.soufunimg.com/house/2013_04/17/shenyang/1366169385143_000.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1019837142.htm"
+   },
+   {
+    "title": "青城1室1厅南",
+    "price_wan": 21.8,
+    "layout": "1室1厅",
+    "size": 38.49,
+    "image": "https://img.soufunimg.com/house/2011_06/21/shenyang/1308638458824_000.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1025152319.htm"
+   },
+   {
+    "title": "商品房,房屋格局好,地理位置好,视野开阔,交通便利",
+    "price_wan": 29.8,
+    "layout": "2室1厅",
+    "size": 73.6,
+    "image": "https://imgs.soufunimg.com/house/2016_01/15/shenyang/1452847786247_000.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1001898412.htm"
+   },
+   {
+    "title": "房子位置好看房方便位置好出行购物方便",
+    "price_wan": 24.8,
+    "layout": "1室1厅",
+    "size": 39.57,
+    "image": "https://imgs.soufunimg.com/house/2013_04/17/shenyang/1366169386549_000.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1001898307.htm"
+   }
+  ],
+  "id": "1617119743"
+ },
+ {
+  "name": "沈新园一期",
+  "house_type": "住宅",
+  "district": "于洪",
+  "biz_circle": "于洪广场",
+  "address": "于洪区沈新路18号",
+  "avg_price": 6027.0,
+  "mom": "1.86%",
+  "yoy": "8.05%",
+  "biz_avg_price": 6905.0,
+  "district_avg_price": 7008.0,
+  "开发公司": "沈阳盛泰房地产开发有限公司",
+  "建筑类别": "板楼",
+  "物业公司": "沈阳广厦物业有限公司",
+  "产权结构": "70年产权",
+  "sale_listings": [
+   {
+    "title": "此房满五沈新园视野开阔采光充足配套设施.",
+    "price_wan": 52.0,
+    "layout": "3室1厅",
+    "size": 83.0,
+    "image": "https://imgs.soufunimg.com/house/2014_10/24/shenyang/1414137176225_000.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1001879190.htm"
+   },
+   {
+    "title": "沈新园2室2厅南北",
+    "price_wan": 50.0,
+    "layout": "2室2厅",
+    "size": 70.28,
+    "image": "https://imgwcs2.soufunimg.com/house/2020_01/13/7fb184a7-2a4e-4f36-b8fc-7e318177e95a.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1001879153.htm"
+   },
+   {
+    "title": "沈新园2室1厅南北",
+    "price_wan": 80.0,
+    "layout": "2室1厅",
+    "size": 95.55,
+    "image": "https://img.soufunimg.com/house/2006_03/09/1141894390011.jpeg",
+    "url": "https://sy.esf.fang.com/chushou/8_1024237412.htm"
+   },
+   {
+    "title": "此房出就是地站.有大型菜市场购物方便",
+    "price_wan": 72.0,
+    "layout": "2室2厅",
+    "size": 91.04,
+    "image": "https://imgwcs2.soufunimg.com/house/2020_01/13/aaf0c4bd-6bd9-4bf7-938d-82c5dd720330.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1001879209.htm"
+   }
+  ],
+  "id": "1617091275"
+ },
+ {
+  "name": "金豪公寓",
+  "house_type": "住宅",
+  "district": "和平",
+  "biz_circle": "南市场",
+  "address": "南三经街2号",
+  "avg_price": 6836.0,
+  "mom": "8.87%",
+  "yoy": "1.81%",
+  "biz_avg_price": 10817.0,
+  "district_avg_price": 10538.0,
+  "开发公司": "沈阳金豪房地产开发有限公司",
+  "建筑类别": "板楼",
+  "物业公司": "沈阳金豪物业有限公司",
+  "产权结构": null,
+  "sale_listings": [
+   {
+    "title": "近地铁好出租交通便利业主诚心卖",
+    "price_wan": 150.0,
+    "layout": "4室1厅",
+    "size": 251.21,
+    "image": "https://imgwcs3.soufunimg.com/news/2021_12/16/99cb9c4d-7c2f-45d4-8708-3e0612cf6207.png",
+    "url": "https://sy.esf.fang.com/chushou/8_1001948644.htm"
+   },
+   {
+    "title": "金豪公寓1室1厅东南",
+    "price_wan": 135.0,
+    "layout": "1室1厅",
+    "size": 251.0,
+    "image": "https://imgwcs3.soufunimg.com/news/2021_12/16/99cb9c4d-7c2f-45d4-8708-3e0612cf6207.png",
+    "url": "https://sy.esf.fang.com/chushou/8_1018921630.htm"
+   },
+   {
+    "title": "126八经总电梯房大平层中间楼层视野好采光好",
+    "price_wan": 145.0,
+    "layout": "4室1厅",
+    "size": 202.97,
+    "image": "https://imgwcs3.soufunimg.com/news/2021_12/16/99cb9c4d-7c2f-45d4-8708-3e0612cf6207.png",
+    "url": "https://sy.esf.fang.com/chushou/8_1024908848.htm"
+   },
+   {
+    "title": "126总一环内电梯房平层大户型,视野好,采光充足",
+    "price_wan": 179.0,
+    "layout": "3室2厅",
+    "size": 212.17,
+    "image": "https://imgwcs3.soufunimg.com/news/2021_12/16/99cb9c4d-7c2f-45d4-8708-3e0612cf6207.png",
+    "url": "https://sy.esf.fang.com/chushou/8_1001948643.htm"
+   }
+  ],
+  "id": "1617166717"
+ },
+ {
+  "name": "旭升社区",
+  "house_type": "住宅",
+  "district": "大东",
+  "biz_circle": "洮昌",
+  "address": "大东区联合路电台东巷",
+  "avg_price": 6523.0,
+  "mom": "0.96%",
+  "yoy": "7.33%",
+  "biz_avg_price": 6562.0,
+  "district_avg_price": 7057.0,
+  "开发公司": null,
+  "建筑类别": "板楼",
+  "物业公司": "小区自主物业",
+  "产权结构": "70年",
+  "sale_listings": [
+   {
+    "title": "旭升社区1室1厅南北西",
+    "price_wan": 26.8,
+    "layout": "1室1厅",
+    "size": 38.4,
+    "image": "https://img1n.soufunimg.com/agents/2011_05/24/17/98/64/shengyang/houseinfo/403047378600.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1013234240.htm"
+   },
+   {
+    "title": "一环内双地铁多层四楼南北通透两室简装价钱可议",
+    "price_wan": 32.8,
+    "layout": "2室1厅",
+    "size": 47.3,
+    "image": "https://img1n.soufunimg.com/agents1/2011_05/25/09/68/69/shengyang/houseinfo/408545761000.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1019839169.htm"
+   },
+   {
+    "title": "新上房源旭升社区多层不顶南北通透采光好诚心出售",
+    "price_wan": 22.0,
+    "layout": "2室1厅",
+    "size": 63.16,
+    "image": "https://img1n.soufunimg.com/agents1/2011_04/22/26/30/shengyang/houseinfo/406377862900.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1019839170.htm"
+   },
+   {
+    "title": "旭升社区2室1厅南北",
+    "price_wan": 19.8,
+    "layout": "2室1厅",
+    "size": 49.7,
+    "image": "https://img1n.soufunimg.com/agents/2011_04/22/65/36/shengyang/houseinfo/405070066100.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1024447756.htm"
+   }
+  ],
+  "id": "1617669445"
+ },
+ {
+  "name": "保利康桥",
+  "house_type": "住宅",
+  "district": "沈河",
+  "biz_circle": "长青",
+  "address": "浑河北岸五里河公园内(长青桥西侧)",
+  "avg_price": 15045.0,
+  "mom": "0.22%",
+  "yoy": "12.01%",
+  "biz_avg_price": 10049.0,
+  "district_avg_price": 8208.0,
+  "开发公司": "辽宁保利房地产开发有限公司",
+  "建筑类别": "塔楼",
+  "物业公司": "保利物业管理沈阳有限公司",
+  "产权结构": "保利·康桥普通住宅产权为50年",
+  "sale_listings": [],
+  "id": "1617679987"
+ },
+ {
+  "name": "溪谷兰庭",
+  "house_type": "住宅",
+  "district": "浑南",
+  "biz_circle": "棋盘山地区",
+  "address": "芳草路27号",
+  "avg_price": 4421.0,
+  "mom": "1.13%",
+  "yoy": "3.61%",
+  "biz_avg_price": 6353.0,
+  "district_avg_price": 8289.0,
+  "开发公司": null,
+  "建筑类别": "板楼",
+  "物业公司": null,
+  "产权结构": "70年",
+  "sale_listings": [
+   {
+    "title": "溪谷兰庭3室1厅南北",
+    "price_wan": 56.8,
+    "layout": "3室1厅",
+    "size": 110.64,
+    "image": "https://imgs.soufunimg.com/house/2013_08/01/shenyang/1375346502231_000.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1018988615.htm"
+   },
+   {
+    "title": "溪谷兰庭二楼位置好全明户型",
+    "price_wan": 55.0,
+    "layout": "3室1厅",
+    "size": 110.64,
+    "image": "https://imgs.soufunimg.com/house/2013_08/01/shenyang/1375346496655_000.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1025877770.htm"
+   },
+   {
+    "title": "溪谷兰庭精装好房采光好南北通透",
+    "price_wan": 55.0,
+    "layout": "3室2厅",
+    "size": 127.47,
+    "image": "https://imgs.soufunimg.com/house/2013_08/01/shenyang/1375346496655_000.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1002167204.htm"
+   },
+   {
+    "title": "此房户型手续齐全,格局好,采光好,无遮挡,出行方便",
+    "price_wan": 45.5,
+    "layout": "3室2厅",
+    "size": 127.47,
+    "image": "https://imgs.soufunimg.com/house/2013_08/01/shenyang/1375346484783_000.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1002167208.htm"
+   }
+  ],
+  "id": "1617743803"
+ },
+ {
+  "name": "克莱斯特国际花园",
+  "house_type": "住宅",
+  "district": "皇姑",
+  "biz_circle": "公安厅地区",
+  "address": "嘉陵江街79号-1门",
+  "avg_price": 8315.0,
+  "mom": "1.78%",
+  "yoy": "7.48%",
+  "biz_avg_price": 8679.0,
+  "district_avg_price": 7995.0,
+  "开发公司": "沈阳克莱斯特国际置业有限公司",
+  "建筑类别": "板楼,塔楼",
+  "物业公司": "沈阳德信邦嘉物业有限公司",
+  "产权结构": "40年产权",
+  "sale_listings": [],
+  "id": "1617101604"
+ },
+ {
+  "name": "金辉尚璟",
+  "house_type": "住宅",
+  "district": "铁西",
+  "biz_circle": "经济开发区",
+  "address": "经济技术开发区浑河六街4号",
+  "avg_price": 6093.0,
+  "mom": "暂无",
+  "yoy": "12.45%",
+  "biz_avg_price": 6027.0,
+  "district_avg_price": 7327.0,
+  "开发公司": "沈阳金辉居业房地产有限公司",
+  "建筑类别": "板楼",
+  "物业公司": "重庆金辉锦江物业服务有限公司沈阳分公司",
+  "产权结构": "金辉·尚璟普通住宅产权为70年,洋房产权为70年",
+  "sale_listings": [
+   {
+    "title": "铁西 金辉尚璟 2室一厅一卫",
+    "price_wan": 43.0,
+    "layout": "2室1厅",
+    "size": 74.11,
+    "image": "https://yzwthouse.soufunimg.com/fangapp-android/2024_7/24/M12/0/a972ffe4-0b33-4336-be76-7cc9689757ea.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_5343117.htm"
+   },
+   {
+    "title": "适合居住采光好大开发商商圈成熟财富广场",
+    "price_wan": 29.8,
+    "layout": "2室1厅",
+    "size": 66.29,
+    "image": "https://imgs.soufunimg.com/house/2013_01/29/1359422144504_000.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1024371853.htm"
+   },
+   {
+    "title": "适合居住采光好大开发商商圈成熟财富广场",
+    "price_wan": 49.0,
+    "layout": "2室1厅",
+    "size": 81.2,
+    "image": "https://imgs.soufunimg.com/house/2013_01/29/1359422144504_000.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1010748865.htm"
+   },
+   {
+    "title": "适合居住采光好大开发商商圈成熟财富广场",
+    "price_wan": 60.0,
+    "layout": "3室1厅",
+    "size": 102.26,
+    "image": "https://imgs.soufunimg.com/house/2013_01/29/1359422145959_000.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1002133869.htm"
+   }
+  ],
+  "id": "1617715203"
+ },
+ {
+  "name": "国奥现代城三期",
+  "house_type": "住宅",
+  "district": "于洪",
+  "biz_circle": "北于洪",
+  "address": "沈阳市于洪区赤山路10-8号",
+  "avg_price": 5971.0,
+  "mom": "0.79%",
+  "yoy": "7.17%",
+  "biz_avg_price": 6313.0,
+  "district_avg_price": 7008.0,
+  "开发公司": "辽宁筑成地产发展有限公司",
+  "建筑类别": "板楼",
+  "物业公司": "沈阳诚大新生活物业服务有限公司",
+  "产权结构": "70年",
+  "sale_listings": [
+   {
+    "title": "国奥现代城三期2室2厅南北",
+    "price_wan": 42.0,
+    "layout": "1室1厅",
+    "size": 73.87,
+    "image": "https://imgwcs2.soufunimg.com/house/2019_07/29/75fc7d27-87b2-4c0c-9ffd-7f7fe3854082.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1022888349.htm"
+   },
+   {
+    "title": "此房满五唯一,南北通透格局,无抵押,精装修保持好",
+    "price_wan": 46.0,
+    "layout": "2室2厅",
+    "size": 85.46,
+    "image": "https://imgwcs2.soufunimg.com/house/2019_07/29/e7a8f384-982f-44c2-8b50-cc0f136514ca.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1002034435.htm"
+   },
+   {
+    "title": "国奥现代城三期2室1厅南北",
+    "price_wan": 42.0,
+    "layout": "2室1厅",
+    "size": 75.65,
+    "image": "https://img1n.soufunimg.com/agents/2011_04/28/51/65/shengyang/houseinfo/407325887300.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1023989876.htm"
+   },
+   {
+    "title": "国奥现代城三期2室1厅南北",
+    "price_wan": 47.0,
+    "layout": "2室1厅",
+    "size": 76.4,
+    "image": "https://imgs.soufunimg.com/house/2015_02/16/shenyang/1424070893640_000.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1022780107.htm"
+   }
+  ],
+  "id": "1617656677"
+ },
+ {
+  "name": "龙湖紫都城二期",
+  "house_type": "住宅",
+  "district": "大东",
+  "biz_circle": "望花",
+  "address": "东北大马路与二环桥交汇处北行300米陶瓷城旁",
+  "avg_price": 7555.0,
+  "mom": "2.14%",
+  "yoy": "3.10%",
+  "biz_avg_price": 7657.0,
+  "district_avg_price": 7057.0,
+  "开发公司": "沈阳恒睿置业有限公司",
+  "建筑类别": "板塔结合",
+  "物业公司": "沈阳龙湖物业服务有限公司",
+  "产权结构": "龙湖紫都城普通住宅产权为70年",
+  "sale_listings": [],
+  "id": "1617792319"
+ },
+ {
+  "name": "向善家园",
+  "house_type": "住宅",
+  "district": "沈河",
+  "biz_circle": "科学宫",
+  "address": "文萃路31-5号",
+  "avg_price": 10997.0,
+  "mom": "0.16%",
+  "yoy": "12.33%",
+  "biz_avg_price": 8330.0,
+  "district_avg_price": 8208.0,
+  "开发公司": "辽宁中科房地产开发有限公司",
+  "建筑类别": "板楼",
+  "物业公司": "街道办事处（委员会）代管物业",
+  "产权结构": null,
+  "sale_listings": [
+   {
+    "title": "向善家园3室2厅南北",
+    "price_wan": 108.0,
+    "layout": "3室2厅",
+    "size": 120.45,
+    "image": "https://imgwcs2.soufunimg.com/house/2019_07/29/5dfc64ab-45ea-4af1-9d0e-1451b9a84c49.png",
+    "url": "https://sy.esf.fang.com/chushou/8_1024590686.htm"
+   },
+   {
+    "title": "出门科普公园向善家园带园区有门禁看房方便",
+    "price_wan": 75.0,
+    "layout": "2室1厅",
+    "size": 67.22,
+    "image": "https://imgwcs2.soufunimg.com/house/2019_07/29/5dfc64ab-45ea-4af1-9d0e-1451b9a84c49.png",
+    "url": "https://sy.esf.fang.com/chushou/8_1001937205.htm"
+   },
+   {
+    "title": "青年大街向善家园带园区精装两室低楼层采光好",
+    "price_wan": 97.0,
+    "layout": "2室1厅",
+    "size": 80.0,
+    "image": "https://imgwcs2.soufunimg.com/house/2019_07/29/5dfc64ab-45ea-4af1-9d0e-1451b9a84c49.png",
+    "url": "https://sy.esf.fang.com/chushou/8_1001937222.htm"
+   },
+   {
+    "title": "向善家园前排看科普公园中间楼层满五年",
+    "price_wan": 160.0,
+    "layout": "4室2厅",
+    "size": 173.32,
+    "image": "https://imgwcs2.soufunimg.com/house/2019_07/29/5dfc64ab-45ea-4af1-9d0e-1451b9a84c49.png",
+    "url": "https://sy.esf.fang.com/chushou/8_1014703561.htm"
+   }
+  ],
+  "id": "1617155963"
+ },
+ {
+  "name": "崇山公务员住宅区",
+  "house_type": "住宅",
+  "district": "皇姑",
+  "biz_circle": "北行",
+  "address": "崇山中路48号",
+  "avg_price": 11474.0,
+  "mom": "0.18%",
+  "yoy": "5.61%",
+  "biz_avg_price": 9872.0,
+  "district_avg_price": 7995.0,
+  "开发公司": null,
+  "建筑类别": "板楼",
+  "物业公司": "辽宁政兴物业管理有限公司",
+  "产权结构": "70年产权",
+  "sale_listings": [
+   {
+    "title": "崇山公务员岐一四十三交通便利配套完善拎包即住",
+    "price_wan": 105.0,
+    "layout": "3室2厅",
+    "size": 116.0,
+    "image": "https://img1n.soufunimg.com/agents2/2011_09/15/17/71/80/shengyang/houseinfo/407826816300.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1002098174.htm"
+   },
+   {
+    "title": "崇山公务员小区两室南北,采光好.近地铁",
+    "price_wan": 125.0,
+    "layout": "2室2厅",
+    "size": 95.0,
+    "image": "https://imgs.soufunimg.com/house/2015_12/16/shenyang/1450251343329_000.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1017777243.htm"
+   },
+   {
+    "title": "岐山一校43双总!南北两室不把山不临街不..",
+    "price_wan": 81.0,
+    "layout": "2室2厅",
+    "size": 105.62,
+    "image": "https://img1n.soufunimg.com/agents2/2011_09/15/17/71/80/shengyang/houseinfo/407826816300.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1010745938.htm"
+   },
+   {
+    "title": "崇山公务员社区2室2厅东",
+    "price_wan": 99.0,
+    "layout": "2室2厅",
+    "size": 114.03,
+    "image": "https://img.soufunimg.com/house/2013_03/03/shenyang/1362290399214_000.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1021887704.htm"
+   }
+  ],
+  "id": "1617675159"
+ },
+ {
+  "name": "澳海澜庭",
+  "house_type": "住宅",
+  "district": "铁西",
+  "biz_circle": "经济开发区",
+  "address": "中央大街25号",
+  "avg_price": 6997.0,
+  "mom": "1.49%",
+  "yoy": "6.33%",
+  "biz_avg_price": 6027.0,
+  "district_avg_price": 7327.0,
+  "开发公司": "沈阳澳海澜庭房地产开发有限公司",
+  "建筑类别": "板楼",
+  "物业公司": "沈阳澳海物业管理有限公司抚顺分公司",
+  "产权结构": "澳海澜庭项目普通住宅产权为70年",
+  "sale_listings": [
+   {
+    "title": "南北通透,两室标户,采光巨好,近财富,小书包",
+    "price_wan": 59.0,
+    "layout": "2室2厅",
+    "size": 82.49,
+    "image": "https://imgwcs2.soufunimg.com/house/2019_03/21/7954d5a6-786c-40ce-9668-2a9a126eb0ab.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1002158985.htm"
+   },
+   {
+    "title": "南向户型,精装修,交通便利,配套齐全。",
+    "price_wan": 36.0,
+    "layout": "2室1厅",
+    "size": 64.36,
+    "image": "https://imgwcs2.soufunimg.com/house/2019_03/21/6f1189b2-f0c7-4370-a5e0-cdd58e33a2d6.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1002158928.htm"
+   },
+   {
+    "title": "多层三楼,格局好,出行便利,商圈配套设施齐全",
+    "price_wan": 69.8,
+    "layout": "2室1厅",
+    "size": 81.4,
+    "image": "https://imgwcs2.soufunimg.com/house/2019_03/21/f157e5bd-01d4-4de7-adef-8062f0e5ef68.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1011237676.htm"
+   },
+   {
+    "title": "房子视野宽阔,采光充足,配套齐全交通便利小区环境好",
+    "price_wan": 24.0,
+    "layout": "1室1厅",
+    "size": 44.55,
+    "image": "https://imgwcs2.soufunimg.com/house/2019_03/21/00e9979d-c6d9-425f-b2af-b519c12d5362.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1002158875.htm"
+   }
+  ],
+  "id": "1617737513"
+ },
+ {
+  "name": "永盛水调歌城",
+  "house_type": "住宅",
+  "district": "于洪",
+  "biz_circle": "于洪新城",
+  "address": "吉力湖街25-3号",
+  "avg_price": 6445.0,
+  "mom": "0.64%",
+  "yoy": "6.97%",
+  "biz_avg_price": 7893.0,
+  "district_avg_price": 7008.0,
+  "开发公司": "沈阳永盛房屋开发有限公司",
+  "建筑类别": "板楼",
+  "物业公司": "沈阳永盛水调歌城物业管理有限公司",
+  "产权结构": "永盛·水调歌城普通住宅产权为50年",
+  "sale_listings": [
+   {
+    "title": "于洪 永盛水调歌城 2室1厅",
+    "price_wan": 41.5,
+    "layout": "2室1厅",
+    "size": 71.33,
+    "image": "https://yzwthouse.soufunimg.com/fangapp-ios/2025_3/8/M18/21/af4f8f29-d091-4dd5-977d-6148efee7972.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_5393084.htm"
+   },
+   {
+    "title": "于洪 永盛水调歌城 3室1厅 82.49㎡ 36万",
+    "price_wan": 34.0,
+    "layout": "3室1厅",
+    "size": 82.49,
+    "image": "https://yzwthouse.soufunimg.com/fangapp-android/2026_5/8/M14/52/3aa46f4c-c7fe-429f-b825-3cb5168d7fa6.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_5472964.htm"
+   },
+   {
+    "title": "水调歌城4室3厅2卫南北朝向98.00万元出售",
+    "price_wan": 98.0,
+    "layout": "4室3厅",
+    "size": 134.5,
+    "image": "https://yzwthouse.soufunimg.com/c-pc-yzwt/2025_2/21/M15/27/a1c9e0c1-0398-4fbc-bd9a-4818c6c52e17.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_5388069.htm"
+   },
+   {
+    "title": "于洪 永盛水调歌城 2室1厅 81.88㎡ 49万",
+    "price_wan": 46.8,
+    "layout": "2室1厅",
+    "size": 81.88,
+    "image": "https://yzwthouse.soufunimg.com/fangapp-ios/2026_11/29/M10/9/7d538b31-054a-4bf5-b33d-1117bbead15c.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_5506173.htm"
+   }
+  ],
+  "id": "1617199453"
+ },
+ {
+  "name": "龙湖唐宁ONE",
+  "house_type": "住宅",
+  "district": "和平",
+  "biz_circle": "长白",
+  "address": "兴岛路100-1号",
+  "avg_price": 13808.0,
+  "mom": "1.01%",
+  "yoy": "15.43%",
+  "biz_avg_price": 13446.0,
+  "district_avg_price": 10538.0,
+  "开发公司": null,
+  "建筑类别": "板楼",
+  "物业公司": "沈阳龙湖物业服务有限公司",
+  "产权结构": "龙湖唐宁ONE普通住宅产权为70年",
+  "sale_listings": [
+   {
+    "title": "龙湖唐宁ONE洋房采光好",
+    "price_wan": 320.0,
+    "layout": "3室1厅",
+    "size": 146.45,
+    "image": "https://imgwcs2.soufunimg.com/house/2019_08/20/44cff423-0b03-4d72-9cdc-ddf4441e8036.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1002165014.htm"
+   },
+   {
+    "title": "龙湖唐宁2室河景高区装修保持新拎包即住看房方便",
+    "price_wan": 87.0,
+    "layout": "2室2厅",
+    "size": 84.31,
+    "image": "https://img.soufunimg.com/house/2015_05/07/shenyang/1430993913809_000.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1019542688.htm"
+   },
+   {
+    "title": "龙湖唐宁ONE2室2厅南北",
+    "price_wan": 95.0,
+    "layout": "2室2厅",
+    "size": 81.47,
+    "image": "https://img.soufunimg.com/house/2015_05/07/shenyang/1430993913038_000.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1022258167.htm"
+   },
+   {
+    "title": "龙湖新上大两室边户精装修采光无影响满五年",
+    "price_wan": 124.0,
+    "layout": "2室2厅",
+    "size": 96.29,
+    "image": "https://imgwcs2.soufunimg.com/house/2019_08/20/9989d1b8-6b43-4d03-b9d9-dbfbb8c3dde8.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1010752093.htm"
+   }
+  ],
+  "id": "1617741913"
+ },
+ {
+  "name": "雷明锦程",
+  "house_type": "住宅",
+  "district": "沈北新区",
+  "biz_circle": "正良",
+  "address": "沈北路23号",
+  "avg_price": 6594.0,
+  "mom": "0.60%",
+  "yoy": "8.54%",
+  "biz_avg_price": 6467.0,
+  "district_avg_price": 5829.0,
+  "开发公司": "沈阳雷明置业有限公司",
+  "建筑类别": "板楼",
+  "物业公司": "雷明万事好物业",
+  "产权结构": "50年产权",
+  "sale_listings": [
+   {
+    "title": "沈北雷明锦程1期一楼花园带地下室95万价格能研究痛快的送车位",
+    "price_wan": 88.0,
+    "layout": "3室2厅",
+    "size": 89.03,
+    "image": "https://yzwthouse.soufunimg.com/fangapp-ios/2026_4/11/M20/50/ad7c784c-ca3d-44b6-b5c0-1b25464735fd.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_5468539.htm"
+   },
+   {
+    "title": "沈北新区 雷明锦程 2室1厅",
+    "price_wan": 49.0,
+    "layout": "2室1厅",
+    "size": 76.92,
+    "image": "https://yzwthouse.soufunimg.com/fangapp-android/2024_2/3/M23/27/446b1fd9-b1e9-4f54-84d7-251026e66a7c.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_5288892.htm"
+   },
+   {
+    "title": "【雷明锦程】| 沈北新区沈北路206-14号152房屋",
+    "price_wan": 33.63,
+    "layout": "0室0厅",
+    "size": 0.0,
+    "image": "https://imgwcs2.soufunimg.com/house/2019_07/25/f02c902c-88f8-433e-9b48-bc51eaba783b.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_13165195.htm"
+   },
+   {
+    "title": "【雷明锦程】| 沈阳市沈北新区沈北路16-15号4-3-1(建筑面积85.53平方米)房产",
+    "price_wan": 46.76,
+    "layout": "0室0厅",
+    "size": 85.53,
+    "image": "https://imgwcs2.soufunimg.com/house/2019_07/25/f02c902c-88f8-433e-9b48-bc51eaba783b.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_13044514.htm"
+   }
+  ],
+  "id": "1617721525"
+ },
+ {
+  "name": "盛华苑",
+  "house_type": "住宅",
+  "district": "沈河",
+  "biz_circle": "电视台",
+  "address": "文化路81号",
+  "avg_price": 13812.0,
+  "mom": "0.52%",
+  "yoy": "8.56%",
+  "biz_avg_price": 10814.0,
+  "district_avg_price": 8208.0,
+  "开发公司": "辽宁一方地产有限公司",
+  "建筑类别": "板楼",
+  "物业公司": "辽宁一方物业管理有限公司",
+  "产权结构": "70年产权",
+  "sale_listings": [
+   {
+    "title": "盛华苑3室2厅南北",
+    "price_wan": 186.0,
+    "layout": "3室2厅",
+    "size": 142.38,
+    "image": "https://img.soufunimg.com/house/2006_03/10/1141970483942.jpeg",
+    "url": "https://sy.esf.fang.com/chushou/8_1001880425.htm"
+   },
+   {
+    "title": "盛华苑小高层120户型好楼层价格可议",
+    "price_wan": 200.0,
+    "layout": "2室2厅",
+    "size": 120.0,
+    "image": "https://imgs.soufunimg.com/house/2014_10/16/shenyang/1413446948729_000.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1013230752.htm"
+   },
+   {
+    "title": "盛华苑两室精装好楼层满五年保持好",
+    "price_wan": 210.0,
+    "layout": "2室1厅",
+    "size": 108.0,
+    "image": "https://imgwcs2.soufunimg.com/house/2020_01/18/b7f2abc9-0df4-483c-a4fe-30b25a042da2.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1001880347.htm"
+   },
+   {
+    "title": "盛华苑3室2厅南北",
+    "price_wan": 168.0,
+    "layout": "3室2厅",
+    "size": 141.59,
+    "image": "https://imgwcs2.soufunimg.com/house/2020_01/18/b7f2abc9-0df4-483c-a4fe-30b25a042da2.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1019542162.htm"
+   }
+  ],
+  "id": "1617092504"
+ },
+ {
+  "name": "龙湖·锦璘原著",
+  "house_type": "住宅",
+  "district": "皇姑",
+  "biz_circle": "三台子地区",
+  "address": "黄河北大街与文大路交汇处西行800米",
+  "avg_price": 13047.0,
+  "mom": "0.04%",
+  "yoy": "5.05%",
+  "biz_avg_price": 6822.0,
+  "district_avg_price": 7995.0,
+  "开发公司": "沈阳鼎新置业有限公司",
+  "建筑类别": "板楼",
+  "物业公司": "沈阳龙湖物业服务有限公司",
+  "产权结构": "龙湖·锦璘原著普通住宅产权为70年,商业产权为40年,LOFT产权为40年,洋房产权为70年",
+  "sale_listings": [
+   {
+    "title": "皇姑次新房 精装拎包住 楼层好 采光佳 龙湖大开 珠五虹桥",
+    "price_wan": 140.0,
+    "layout": "3室2厅",
+    "size": 119.5,
+    "image": "https://cdnsfb.soufunimg.com/sfb/houseverfiy/2025_7/4/M14/1/6a55a2c9-9787-478a-ae3f-fb9a12de13bc.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_297873237.htm"
+   },
+   {
+    "title": "龙湖锦璘原著 2室2厅 40平可以做两层 共80平",
+    "price_wan": 15.9,
+    "layout": "2室2厅",
+    "size": 40.42,
+    "image": "https://cdnsfb.soufunimg.com/sfb/houseverfiy/2025_12/24/M10/59/f819c84d-c9fe-4527-8ffd-b837159f29ea.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_297873244.htm"
+   },
+   {
+    "title": "龙湖锦麟原著 三室精装修 次新小区保持好 珠五/虹桥 三叶草",
+    "price_wan": 118.0,
+    "layout": "3室2厅",
+    "size": 102.58,
+    "image": "https://cdnsfb.soufunimg.com/sfb/houseverfiy/2026_10/30/M10/42/1dd4ee7d-5055-4807-a531-5219264c83e9.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_512621532.htm"
+   },
+   {
+    "title": "皇姑 龙湖·锦璘原著 2室1厅 88.60㎡ 90万",
+    "price_wan": 90.0,
+    "layout": "2室1厅",
+    "size": 88.6,
+    "image": "https://yzwthouse.soufunimg.com/fangapp-android/2026_7/5/M18/9/9104e180-49ea-40c4-bab9-5184cf745771.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_5482998.htm"
+   }
+  ],
+  "id": "1617156355"
+ },
+ {
+  "name": "华府丹郡",
+  "house_type": "住宅",
+  "district": "苏家屯",
+  "biz_circle": "会展中心",
+  "address": "南京南街1009号",
+  "avg_price": 5761.0,
+  "mom": "0.22%",
+  "yoy": "1.38%",
+  "biz_avg_price": 6826.0,
+  "district_avg_price": 4910.0,
+  "开发公司": "沈阳华苏置业有限公司",
+  "建筑类别": "板塔结合",
+  "物业公司": "深圳市金地物业管理有限公司",
+  "产权结构": "华府丹郡【悦湖】普通住宅产权为70年",
+  "sale_listings": [
+   {
+    "title": "苏家屯 华府丹郡 2室2厅",
+    "price_wan": 48.0,
+    "layout": "2室2厅",
+    "size": 91.0,
+    "image": "https://yzwthouse.soufunimg.com/fangapp-ios/2024_9/19/M7/2/af7050ed-bbd2-4c1d-b96f-9249a9b8b940.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_5357700.htm"
+   },
+   {
+    "title": "苏家屯 华府丹郡 2室2厅 91.67㎡ 51万",
+    "price_wan": 51.0,
+    "layout": "2室2厅",
+    "size": 91.67,
+    "image": "https://yzwthouse.soufunimg.com/fangapp-ios/2026_8/2/M15/10/d147a650-259d-435c-b2f8-5468ef8137e0.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_5487387.htm"
+   },
+   {
+    "title": "华府丹郡 高楼层视野好 南北通透双卫双阳台 急售价格可议",
+    "price_wan": 90.0,
+    "layout": "3室2厅",
+    "size": 151.57,
+    "image": "https://yzwthouse.soufunimg.com/fangapp-android/2024_7/24/M16/41/3004e12d-5a38-4140-8991-6f0a38576ad5.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_5319046.htm"
+   },
+   {
+    "title": "华府丹郡2室1厅1卫南北朝向45.00万出售",
+    "price_wan": 45.0,
+    "layout": "2室1厅",
+    "size": 81.09,
+    "image": "https://imgwcs3.soufunimg.com/news/2021_12/16/99cb9c4d-7c2f-45d4-8708-3e0612cf6207.png",
+    "url": "https://sy.esf.fang.com/chushou/3_5428235.htm"
+   }
+  ],
+  "id": "1617689921"
+ },
+ {
+  "name": "龙湖花千树",
+  "house_type": "住宅",
+  "district": "铁西",
+  "biz_circle": "铁西体育场",
+  "address": "沈阳市铁西区重工街北四路",
+  "avg_price": 10363.0,
+  "mom": "1.23%",
+  "yoy": "0.76%",
+  "biz_avg_price": 7012.0,
+  "district_avg_price": 7327.0,
+  "开发公司": "沈阳恒弘置业有限公司",
+  "建筑类别": "板楼",
+  "物业公司": "沈阳龙湖物业服务有限公司",
+  "产权结构": "龙湖·花千树普通住宅产权为70年,洋房产权为70年,标准写字楼产权为70年",
+  "sale_listings": [
+   {
+    "title": "重工地铁三室两厅 精装修 家具家电全送 拎包入住随时看问我我",
+    "price_wan": 73.0,
+    "layout": "3室1厅",
+    "size": 95.0,
+    "image": "https://cdnsfb.soufunimg.com/sfb/houseverfiy/2025_10/18/M11/27/1b356809-7469-417f-b4d7-76f9b1796552.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_297801367.htm"
+   },
+   {
+    "title": "重工地铁口 两室南北通透随时看房 有钥匙 问问我 急售",
+    "price_wan": 66.0,
+    "layout": "2室1厅",
+    "size": 85.0,
+    "image": "https://cdnsfb.soufunimg.com/sfb/houseverfiy/2025_10/18/M10/59/4dbd55ba-6965-4f25-9154-c6c9f778cea4.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_297801327.htm"
+   },
+   {
+    "title": "独一家 有钥匙 新上 急售 地铁口旁 随时看房 问我问我",
+    "price_wan": 67.0,
+    "layout": "2室1厅",
+    "size": 88.0,
+    "image": "https://cdnsfb.soufunimg.com/sfb/houseverfiy/2024_4/17/M19/47/301503f9-ff7a-4220-b52b-cb81d1187fa9.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_296810598.htm"
+   },
+   {
+    "title": "独一家 有钥匙 新上 急售 地铁口旁 随时看房 问我问我",
+    "price_wan": 75.0,
+    "layout": "3室1厅",
+    "size": 110.0,
+    "image": "https://cdnsfb.soufunimg.com/sfb/houseverfiy/2024_4/17/M19/22/ac65f52b-654e-440f-8788-dde454973238.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_296810557.htm"
+   }
+  ],
+  "id": "1617736801"
+ },
+ {
+  "name": "荣盛盛京绿洲",
+  "house_type": "住宅",
+  "district": "沈北新区",
+  "biz_circle": "蒲河",
+  "address": "蒲丰路38号",
+  "avg_price": 7444.0,
+  "mom": "暂无",
+  "yoy": "0.71%",
+  "biz_avg_price": 6186.0,
+  "district_avg_price": 5829.0,
+  "开发公司": "沈阳幸福筑家房地产开发有限公司",
+  "建筑类别": "板楼",
+  "物业公司": null,
+  "产权结构": "50年",
+  "sale_listings": [
+   {
+    "title": "急售盛京绿洲小区,次新位置好",
+    "price_wan": 27.0,
+    "layout": "1室1厅",
+    "size": 60.48,
+    "image": "https://imgwcs3.soufunimg.com/agents1/2021_10/26/wap/newcertificate/c6ddb000-b8e3-4c54-8859-f81a581e3c5d.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_4932047.htm"
+   },
+   {
+    "title": "沈北荣盛盛京绿洲 南向精装1居室",
+    "price_wan": 23.0,
+    "layout": "1室0厅",
+    "size": 39.47,
+    "image": "https://yzwthouse.soufunimg.com/fangapp-android/2024_5/29/M14/3/830709fc-af74-412c-acfb-351d00ffd41c.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_5327054.htm"
+   },
+   {
+    "title": "荣盛盛京绿洲 5期 南北通透 2室2厅",
+    "price_wan": 46.0,
+    "layout": "2室2厅",
+    "size": 81.77,
+    "image": "https://yzwthouse.soufunimg.com/fangapp-android/2024_9/3/M23/27/61fb97b0-b289-44ea-a015-bd7ea939da48.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_5353888.htm"
+   },
+   {
+    "title": "荣盛盛京绿洲3室1厅1卫南北朝向43.50万元/套出售",
+    "price_wan": 43.5,
+    "layout": "3室1厅",
+    "size": 88.12,
+    "image": "https://imgwcs3.soufunimg.com/news/2021_12/16/99cb9c4d-7c2f-45d4-8708-3e0612cf6207.png",
+    "url": "https://sy.esf.fang.com/chushou/3_5453239.htm"
+   }
+  ],
+  "id": "1617784399"
+ },
+ {
+  "name": "顶盛国际花园",
+  "house_type": "住宅",
+  "district": "苏家屯",
+  "biz_circle": "苏家屯站",
+  "address": "南京南街1028号(长白岛南行5分钟)",
+  "avg_price": 6348.0,
+  "mom": "0.47%",
+  "yoy": "1.42%",
+  "biz_avg_price": 4622.0,
+  "district_avg_price": 4910.0,
+  "开发公司": "沈阳港联房地产开发有限公司",
+  "建筑类别": "板楼",
+  "物业公司": "辽宁君临物业管理有限公司",
+  "产权结构": "顶盛国际花园普通住宅产权为70年,洋房产权为70年,住宅底商产权为40年",
+  "sale_listings": [
+   {
+    "title": "苏家屯 顶盛国际花园 3室2厅 96.70㎡ 47万",
+    "price_wan": 47.0,
+    "layout": "3室2厅",
+    "size": 96.7,
+    "image": "https://yzwthouse.soufunimg.com/fangapp-android/2025_9/20/M5/44/857b0d52-33d0-4e44-8818-f207da8e4b4e.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_5437156.htm"
+   },
+   {
+    "title": "一期近地铁三室精装修好楼层视野开阔全天采光",
+    "price_wan": 64.5,
+    "layout": "3室2厅",
+    "size": 97.0,
+    "image": "https://imgs.soufunimg.com/house/2013_01/16/1358304962963_000.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1002051795.htm"
+   },
+   {
+    "title": "顶盛国际花园3室2厅南北",
+    "price_wan": 58.0,
+    "layout": "3室2厅",
+    "size": 95.16,
+    "image": "https://imgs.soufunimg.com/house/2013_01/16/1358304551813_000.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1018499194.htm"
+   },
+   {
+    "title": "一期电梯洋房一梯一户三室两卫前排洋房采光好",
+    "price_wan": 75.0,
+    "layout": "3室2厅",
+    "size": 126.1,
+    "image": "https://imgs.soufunimg.com/house/2013_01/16/1358304546585_000.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1022421632.htm"
+   }
+  ],
+  "id": "1617663993"
+ },
+ {
+  "name": "保利大都会",
+  "house_type": "住宅",
+  "district": "皇姑",
+  "biz_circle": "公安厅地区",
+  "address": "北陵大街17号",
+  "avg_price": 15142.0,
+  "mom": "1.14%",
+  "yoy": "3.63%",
+  "biz_avg_price": 8679.0,
+  "district_avg_price": 7995.0,
+  "开发公司": "沈阳中汇达房地产有限公司",
+  "建筑类别": "板楼",
+  "物业公司": "保利物业管理沈阳有限公司",
+  "产权结构": "沈阳保利大都会普通住宅产权为50年,大平层产权为40年",
+  "sale_listings": [
+   {
+    "title": "沈阳新地标 1.2万近地铁 精装修 送车位 富力盈泽苑 七中",
+    "price_wan": 170.0,
+    "layout": "3室2厅",
+    "size": 146.0,
+    "image": "https://cdnsfb.soufunimg.com/sfb/houseverfiy/2026_11/9/M10/1/55614090-4809-4654-8162-6ab25c0ef6b1.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_512773744.htm"
+   },
+   {
+    "title": "保利大都会 3室2厅 131.09平",
+    "price_wan": 213.0,
+    "layout": "3室2厅",
+    "size": 131.09,
+    "image": "https://cdnsfb.soufunimg.com/sfb/houseverfiy/2026_7/17/M19/21/32ba7a55-dfba-444e-bb63-db2dbdfeb34e.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_512874168.htm"
+   },
+   {
+    "title": "皇姑 保利大都会 2室2厅 74.50㎡ 108万",
+    "price_wan": 108.0,
+    "layout": "2室2厅",
+    "size": 74.5,
+    "image": "https://yzwthouse.soufunimg.com/fangapp-ios/2026_11/13/M10/40/d8a13b3c-439c-4dc5-87e0-866ea813205d.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_5503888.htm"
+   },
+   {
+    "title": "保利二期精装未住过中楼层南北大两室拎包住",
+    "price_wan": 172.0,
+    "layout": "2室2厅",
+    "size": 99.64,
+    "image": "https://img11.soufunimg.com/house/2018_02/12/M0B/1A/90/ChCE4FqBSIyIewdVAATqC9aotvAAA_HXwNlp48ABOoj260.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1002201190.htm"
+   }
+  ],
+  "id": "1617790109"
+ },
+ {
+  "name": "启明新村",
+  "house_type": "住宅",
+  "district": "铁西",
+  "biz_circle": "劳动公园",
+  "address": "南十一西路14号",
+  "avg_price": 6226.0,
+  "mom": "1.60%",
+  "yoy": "7.97%",
+  "biz_avg_price": 7785.0,
+  "district_avg_price": 7327.0,
+  "开发公司": "辽宁富元房地产开发有限公司",
+  "建筑类别": "板楼",
+  "物业公司": "沈阳物业总公司",
+  "产权结构": "70年",
+  "sale_listings": [
+   {
+    "title": "启明新村4楼南北劳动公园",
+    "price_wan": 37.5,
+    "layout": "2室1厅",
+    "size": 73.89,
+    "image": "https://imgs.soufunimg.com/house/2013_04/25/shenyang/1366860347117_000.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1002065790.htm"
+   },
+   {
+    "title": "劳动公园物业园区南北通透明厅双南卧",
+    "price_wan": 45.0,
+    "layout": "2室1厅",
+    "size": 87.7,
+    "image": "https://img.soufunimg.com/house/2011_07/22/shenyang/1311322012170_000.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1021743215.htm"
+   },
+   {
+    "title": "劳动公园多层4楼南北通透东明厅",
+    "price_wan": 42.0,
+    "layout": "2室1厅",
+    "size": 85.0,
+    "image": "https://imgwcs2.soufunimg.com/house/2019_03/20/ea025367-d732-41ef-93b9-416274eb927a.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1025026726.htm"
+   },
+   {
+    "title": "出入方便八院启明新村地铁劳动公园南北",
+    "price_wan": 78.9,
+    "layout": "3室2厅",
+    "size": 126.0,
+    "image": "https://imgs.soufunimg.com/house/2013_04/25/shenyang/1366860347117_000.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1002065742.htm"
+   }
+  ],
+  "id": "1617666423"
+ },
+ {
+  "name": "富力尚悦居",
+  "house_type": "住宅",
+  "district": "大东",
+  "biz_circle": "望花",
+  "address": "金山路与望花北街交汇处(望花立交桥北700米)",
+  "avg_price": 9106.0,
+  "mom": "0.42%",
+  "yoy": "4.65%",
+  "biz_avg_price": 7657.0,
+  "district_avg_price": 7057.0,
+  "开发公司": "富力(沈阳)房地产开发有限公司",
+  "建筑类别": "板楼",
+  "物业公司": "北京恒富物业服务有限公司",
+  "产权结构": "富力·尚悦居普通住宅产权为70年,住宅底商产权为40年",
+  "sale_listings": [
+   {
+    "title": "大东 富力尚悦居 2室1厅 74.30㎡ 60万",
+    "price_wan": 60.0,
+    "layout": "2室1厅",
+    "size": 76.13,
+    "image": "https://yzwthouse.soufunimg.com/fangapp-android/2025_10/10/M13/0/2dbca54b-aa36-41e7-8ecf-dae9b8c71bfe.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_5435364.htm"
+   },
+   {
+    "title": "大东 富力尚悦居 3室2厅 88.88㎡ 85万",
+    "price_wan": 85.0,
+    "layout": "3室2厅",
+    "size": 88.88,
+    "image": "https://imgwcs3.soufunimg.com/news/2021_12/16/99cb9c4d-7c2f-45d4-8708-3e0612cf6207.png",
+    "url": "https://sy.esf.fang.com/chushou/3_5416643.htm"
+   },
+   {
+    "title": "富力尚悦居精装南北通透,急售。",
+    "price_wan": 79.0,
+    "layout": "3室1厅",
+    "size": 88.23,
+    "image": "https://img11.soufunimg.com/house/2018_12/14/M00/11/28/ChCE4lwTqpeIScceAALQ57FiujcABIWnQCdhFYAAtD_439.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1014703979.htm"
+   },
+   {
+    "title": "富力尚悦居地铁尚品总楼龄新",
+    "price_wan": 56.0,
+    "layout": "2室1厅",
+    "size": 63.24,
+    "image": "https://img11.soufunimg.com/house/2018_02/05/M06/1A/64/ChCE4lp4Zv2IP2iqAAIghGQR_XcAA-19gOYFOMAAiCc346.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1022750502.htm"
+   }
+  ],
+  "id": "1617758019"
+ },
+ {
+  "name": "万科城二期",
+  "house_type": "住宅",
+  "district": "和平",
+  "biz_circle": "长白",
+  "address": "长白西路50号",
+  "avg_price": 11554.0,
+  "mom": "1.09%",
+  "yoy": "14.04%",
+  "biz_avg_price": 13446.0,
+  "district_avg_price": 10538.0,
+  "开发公司": "沈阳万科永达房地产开发有限公司",
+  "建筑类别": "塔板结合",
+  "物业公司": "沈阳中原物业代理有限公司",
+  "产权结构": "70年",
+  "sale_listings": [
+   {
+    "title": "铁五,南昌。万科城河景房,满五,品质园区,",
+    "price_wan": 236.0,
+    "layout": "3室2厅",
+    "size": 162.1,
+    "image": "https://img3.soufunimg.com/agents/2013_09/08/M02/03/0C/wKgFqVIsNAeIOLBjAAKDH2FRWsAAAEw1AM94QoAAoM3481.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1002106475.htm"
+   },
+   {
+    "title": "万科城二期峰汇,空中别墅,一线河景",
+    "price_wan": 560.0,
+    "layout": "4室4厅",
+    "size": 320.0,
+    "image": "https://img3.soufunimg.com/agents/2013_09/08/M02/03/0C/wKgFqVIsNAeIOLBjAAKDH2FRWsAAAEw1AM94QoAAoM3481.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1002106527.htm"
+   },
+   {
+    "title": "万科新上房源满五年,拎包入住,精装修,诚心卖",
+    "price_wan": 168.0,
+    "layout": "3室1厅",
+    "size": 167.17,
+    "image": "https://img3.soufunimg.com/agents/2013_09/08/M02/03/0C/wKgFqVIsNAeIOLBjAAKDH2FRWsAAAEw1AM94QoAAoM3481.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1025282043.htm"
+   },
+   {
+    "title": "万科城峰汇一线河景房东边户远离胜利街高区好楼层",
+    "price_wan": 222.0,
+    "layout": "3室1厅",
+    "size": 190.91,
+    "image": "https://img1n.soufunimg.com/agents/2011_08/12/10/45/41/shengyang/houseinfo/401577882300.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1002106500.htm"
+   }
+  ],
+  "id": "1617677491"
+ },
+ {
+  "name": "富中大厦",
+  "house_type": "住宅",
+  "district": "沈河",
+  "biz_circle": "大西菜行",
+  "address": "十一纬路169号",
+  "avg_price": 8723.0,
+  "mom": "1.87%",
+  "yoy": "3.47%",
+  "biz_avg_price": 8222.0,
+  "district_avg_price": 8208.0,
+  "开发公司": "沈阳亿光年房地产开发有限公司",
+  "建筑类别": "板楼",
+  "物业公司": "沈阳智英行物业服务管理有限公司",
+  "产权结构": "50年",
+  "sale_listings": [
+   {
+    "title": "富中大厦1室1厅北",
+    "price_wan": 36.0,
+    "layout": "1室1厅",
+    "size": 53.92,
+    "image": "https://imgs.soufunimg.com/house/2013_10/12/shenyang/1381566538059_000.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1014434417.htm"
+   },
+   {
+    "title": "富中大厦1室1厅南",
+    "price_wan": 30.0,
+    "layout": "1室1厅",
+    "size": 32.0,
+    "image": "https://imgs.soufunimg.com/house/2013_10/12/shenyang/1381566538059_000.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1024427350.htm"
+   },
+   {
+    "title": "青年大街地铁口电梯房采光好配套齐全交通便利",
+    "price_wan": 34.0,
+    "layout": "1室0厅",
+    "size": 34.0,
+    "image": "https://imgs.soufunimg.com/house/2013_10/12/shenyang/1381566538059_000.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1002100963.htm"
+   },
+   {
+    "title": "青年大街地铁口,电梯房,生活便利",
+    "price_wan": 36.0,
+    "layout": "1室1厅",
+    "size": 43.0,
+    "image": "https://imgs.soufunimg.com/house/2013_10/12/shenyang/1381566538059_000.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1022348882.htm"
+   }
+  ],
+  "id": "1617675853"
+ },
+ {
+  "name": "旭辉东樾城",
+  "house_type": "住宅",
+  "district": "大东",
+  "biz_circle": "望花",
+  "address": "劳动路(沈阳职业技术学院南)",
+  "avg_price": 11041.0,
+  "mom": "1.07%",
+  "yoy": "1.51%",
+  "biz_avg_price": 7657.0,
+  "district_avg_price": 7057.0,
+  "开发公司": "沈阳辉明置业有限公司",
+  "建筑类别": "板楼",
+  "物业公司": "上海永升物业管理有限公司沈阳分公司",
+  "产权结构": "旭辉东樾城普通住宅产权为70年,联排产权为70年",
+  "sale_listings": [
+   {
+    "title": "大东 旭辉东樾城 2室1厅",
+    "price_wan": 70.0,
+    "layout": "2室1厅",
+    "size": 69.58,
+    "image": "https://yzwthouse.soufunimg.com/fangapp-ios/2024_8/13/M12/43/fd29f537-d0e9-4f12-8d3e-fc03bb3bfe01.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_5348195.htm"
+   },
+   {
+    "title": "大东旭辉东樾城3室2厅 125W 格局好全天采光",
+    "price_wan": 125.0,
+    "layout": "3室2厅",
+    "size": 101.8,
+    "image": "https://yzwthouse.soufunimg.com/fangapp-ios/2025_7/18/M0/15/c893066e-706b-4514-aa38-635448503236.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_5423978.htm"
+   },
+   {
+    "title": "大东 旭辉东樾城 2室1厅 71.00㎡ 70万",
+    "price_wan": 70.0,
+    "layout": "2室1厅",
+    "size": 71.0,
+    "image": "https://yzwthouse.soufunimg.com/fangapp-android/2025_8/6/M14/0/3fa661e1-ac4e-4dd9-bb58-ece2f6e36c45.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_5427972.htm"
+   },
+   {
+    "title": "此房源为优质房源,欢迎多多关注",
+    "price_wan": 122.0,
+    "layout": "3室1厅",
+    "size": 98.02,
+    "image": "https://img11.soufunimg.com/house/2017_08/11/M16/0D/1C/ChCE4lmNW6KILvcQAASasC73OzgAAqGaQALGYcABJrI746.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1001912162.htm"
+   }
+  ],
+  "id": "1617155295"
+ },
+ {
+  "name": "东亚翰林世家",
+  "house_type": "住宅",
+  "district": "皇姑",
+  "biz_circle": "陵东",
+  "address": "陵园街39号(银山路与鸭绿江西街交汇处)",
+  "avg_price": 9254.0,
+  "mom": "2.12%",
+  "yoy": "5.26%",
+  "biz_avg_price": 10701.0,
+  "district_avg_price": 7995.0,
+  "开发公司": "沈阳信和嘉业房地产开发有限公司",
+  "建筑类别": "板楼",
+  "物业公司": "北京东亚时代物业管理有限公司",
+  "产权结构": "东亚·翰林世家普通住宅产权为40年",
+  "sale_listings": [
+   {
+    "title": "东亚翰林世家3室2厅1卫南北朝向93.00万出售",
+    "price_wan": 93.0,
+    "layout": "3室2厅",
+    "size": 98.8,
+    "image": "https://imgwcs3.soufunimg.com/news/2021_12/16/99cb9c4d-7c2f-45d4-8708-3e0612cf6207.png",
+    "url": "https://sy.esf.fang.com/chushou/3_5468935.htm"
+   }
+  ],
+  "id": "1617772251"
+ },
+ {
+  "name": "保利中粮堂悦",
+  "house_type": "住宅",
+  "district": "大东",
+  "biz_circle": "望花",
+  "address": "生产路和柳林一街交汇处职业学院南行50米",
+  "avg_price": 12570.0,
+  "mom": "0.03%",
+  "yoy": "5.33%",
+  "biz_avg_price": 7657.0,
+  "district_avg_price": 7057.0,
+  "开发公司": "沈阳和悦投资有限公司",
+  "建筑类别": "板楼",
+  "物业公司": "保利物业服务股份有限公司",
+  "产权结构": "保利中粮·堂悦普通住宅产权为70年,洋房产权为70年",
+  "sale_listings": [
+   {
+    "title": "大东 保利中粮堂悦 2室1厅",
+    "price_wan": 89.0,
+    "layout": "2室1厅",
+    "size": 84.46,
+    "image": "https://yzwthouse.soufunimg.com/fangapp-android/2025_5/16/M17/14/d9845a3b-7d79-49f4-9c12-99586b633ae4.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_5410695.htm"
+   },
+   {
+    "title": "大东724板块尚品东樾校区邻近4号线品质园区",
+    "price_wan": 240.0,
+    "layout": "4室2厅",
+    "size": 134.0,
+    "image": "https://img11.soufunimg.com/house/2019_02/14/M0E/11/C0/ChCE4FxlL8CIb5YDAAV3NzzdaEEABJSAQN560UABXdP271.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1001923348.htm"
+   },
+   {
+    "title": "保利中粮堂悦3室2厅南北",
+    "price_wan": 132.0,
+    "layout": "3室2厅",
+    "size": 104.86,
+    "image": "https://imgwcs2.soufunimg.com/house/2019_03/06/d95e2ca2-2fbf-4944-8609-08a787ac8978.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1021813562.htm"
+   },
+   {
+    "title": "保利中粮堂悦3室1厅南北",
+    "price_wan": 110.0,
+    "layout": "3室1厅",
+    "size": 104.38,
+    "image": "https://img11.soufunimg.com/house/2019_02/14/M07/11/C0/ChCE4lxlL7mIG7ZTAAffOfhxnigABJSEQL7-AAAB99R014.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1025576856.htm"
+   }
+  ],
+  "id": "1617155517"
+ },
+ {
+  "name": "阔业路住宅",
+  "house_type": "住宅",
+  "district": "铁西",
+  "biz_circle": "铁西体育场",
+  "address": "阔业路",
+  "avg_price": 5691.0,
+  "mom": "0.56%",
+  "yoy": "0.12%",
+  "biz_avg_price": 7012.0,
+  "district_avg_price": 7327.0,
+  "开发公司": null,
+  "建筑类别": null,
+  "物业公司": "自主物业",
+  "产权结构": null,
+  "sale_listings": [
+   {
+    "title": "阔业路2室2厅南北",
+    "price_wan": 65.0,
+    "layout": "2室2厅",
+    "size": 102.29,
+    "image": "https://imgwcs3.soufunimg.com/news/2021_12/16/99cb9c4d-7c2f-45d4-8708-3e0612cf6207.png",
+    "url": "https://sy.esf.fang.com/chushou/8_1018988315.htm"
+   },
+   {
+    "title": "此房格局好采光好二环内地铁口价格美丽",
+    "price_wan": 25.0,
+    "layout": "1室1厅",
+    "size": 41.2,
+    "image": "https://imgwcs3.soufunimg.com/news/2021_12/16/99cb9c4d-7c2f-45d4-8708-3e0612cf6207.png",
+    "url": "https://sy.esf.fang.com/chushou/8_1012786945.htm"
+   },
+   {
+    "title": "阔业路2室2厅南北南",
+    "price_wan": 25.0,
+    "layout": "2室2厅",
+    "size": 72.68,
+    "image": "https://imgwcs3.soufunimg.com/news/2021_12/16/99cb9c4d-7c2f-45d4-8708-3e0612cf6207.png",
+    "url": "https://sy.esf.fang.com/chushou/8_1011212399.htm"
+   },
+   {
+    "title": "阔业路2室2厅南北",
+    "price_wan": 45.0,
+    "layout": "2室2厅",
+    "size": 80.86,
+    "image": "https://imgwcs3.soufunimg.com/news/2021_12/16/99cb9c4d-7c2f-45d4-8708-3e0612cf6207.png",
+    "url": "https://sy.esf.fang.com/chushou/8_1023630513.htm"
+   }
+  ],
+  "id": "1617167553"
+ },
+ {
+  "name": "建设公寓",
+  "house_type": "住宅",
+  "district": "铁西",
+  "biz_circle": "云峰",
+  "address": "建设东路59号",
+  "avg_price": 7042.0,
+  "mom": "1.61%",
+  "yoy": "5.02%",
+  "biz_avg_price": 7556.0,
+  "district_avg_price": 7327.0,
+  "开发公司": "沈阳城建房地产开发有限公司",
+  "建筑类别": "板楼",
+  "物业公司": "自主物业",
+  "产权结构": "50年",
+  "sale_listings": [
+   {
+    "title": "建设公寓2室1厅南北",
+    "price_wan": 55.0,
+    "layout": "2室1厅",
+    "size": 85.0,
+    "image": "https://imgs.soufunimg.com/house/2014_06/04/shenyang/1401876226509_000.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1019507337.htm"
+   },
+   {
+    "title": "两室一厅一厨一卫交通便利配套齐全",
+    "price_wan": 70.0,
+    "layout": "2室1厅",
+    "size": 85.89,
+    "image": "https://imgs.soufunimg.com/house/2014_06/04/shenyang/1401876226509_000.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1026381961.htm"
+   },
+   {
+    "title": "住宅手续!铁西区建设大路云峰街建设公寓电梯高层",
+    "price_wan": 45.0,
+    "layout": "2室1厅",
+    "size": 68.7,
+    "image": "https://imgs.soufunimg.com/house/2014_06/04/shenyang/1401876226509_000.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1016592110.htm"
+   },
+   {
+    "title": "建设公寓2室1厅北西",
+    "price_wan": 50.0,
+    "layout": "2室1厅",
+    "size": 70.0,
+    "image": "https://imgs.soufunimg.com/house/2014_06/04/shenyang/1401876226509_000.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1026611371.htm"
+   }
+  ],
+  "id": "1617764871"
+ },
+ {
+  "name": "Smart地铁公寓",
+  "house_type": "商业",
+  "district": "和平",
+  "biz_circle": "南市场",
+  "address": "和平区十一纬路五经街交汇处",
+  "avg_price": 11461.0,
+  "mom": "4.48%",
+  "yoy": "10.96%",
+  "biz_avg_price": 10817.0,
+  "district_avg_price": 10538.0,
+  "开发公司": "沈阳恒通置业有限公司",
+  "建筑类别": "板楼",
+  "物业公司": "沈阳万科物业管理有限公司",
+  "产权结构": "Smart地铁公寓商住公寓产权为40年",
+  "sale_listings": [],
+  "id": "1617155253"
+ },
+ {
+  "name": "第一城",
+  "house_type": "住宅",
+  "district": "铁西",
+  "biz_circle": "启工街",
+  "address": "建设西路18号",
+  "avg_price": 8469.0,
+  "mom": "0.11%",
+  "yoy": "2.53%",
+  "biz_avg_price": 8059.0,
+  "district_avg_price": 7327.0,
+  "开发公司": "新恒基(沈阳)置业有限公司",
+  "建筑类别": "板楼",
+  "物业公司": "北京新恒基物业管理有限公司沈阳分公司",
+  "产权结构": "第一城普通住宅产权为50年",
+  "sale_listings": [
+   {
+    "title": "启工地铁 两室南北精装修家具家电全送 拎包入住随时看房问我",
+    "price_wan": 73.8,
+    "layout": "2室1厅",
+    "size": 94.0,
+    "image": "https://cdnsfb.soufunimg.com/sfb/houseverfiy/2025_10/18/M10/34/287379e3-1de0-4c54-a8f7-2925e7654955.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_297801288.htm"
+   },
+   {
+    "title": "独一家 有钥匙 新上 急售 启工地铁口 随时看房 问我问我",
+    "price_wan": 64.8,
+    "layout": "2室1厅",
+    "size": 85.0,
+    "image": "https://cdnsfb.soufunimg.com/sfb/houseverfiy/2024_4/15/M17/6/2d18f6fc-9eee-4268-b156-6368543bb228.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_296806012.htm"
+   },
+   {
+    "title": "启工地铁两室南北精装修家具家电全送带花园有钥匙随时看房问我",
+    "price_wan": 54.0,
+    "layout": "2室1厅",
+    "size": 85.0,
+    "image": "https://cdnsfb.soufunimg.com/sfb/houseverfiy/2025_10/19/M13/13/55e6c21e-c595-4cf9-8636-d68cb5c8c4bf.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_297802667.htm"
+   },
+   {
+    "title": "启工地铁 南北通透 拎包入住 随时看房 有钥匙 问我问我",
+    "price_wan": 67.0,
+    "layout": "2室1厅",
+    "size": 100.0,
+    "image": "https://cdnsfb.soufunimg.com/open/0/2025_10/18/M10/28/a35bd6dd-b7be-4cca-8459-4e0abe67aa73.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_297801281.htm"
+   }
+  ],
+  "id": "1617158185"
+ },
+ {
+  "name": "步阳江南甲第",
+  "house_type": "住宅",
+  "district": "沈北新区",
+  "biz_circle": "正良",
+  "address": "道义开发区南大街22号",
+  "avg_price": 7496.0,
+  "mom": "0.14%",
+  "yoy": "3.17%",
+  "biz_avg_price": 6467.0,
+  "district_avg_price": 5829.0,
+  "开发公司": "沈阳步阳置业有限公司",
+  "建筑类别": "板楼",
+  "物业公司": "浙江嘉华物业公司",
+  "产权结构": "步阳江南甲第普通住宅产权为50年,商住公寓产权为50年,洋房产权为50年",
+  "sale_listings": [
+   {
+    "title": "沈北新区 步阳江南甲第三期2室1厅 71.00㎡ 53万",
+    "price_wan": 41.0,
+    "layout": "2室1厅",
+    "size": 71.0,
+    "image": "https://yzwthouse.soufunimg.com/fangapp-ios/2025_9/28/M20/0/4d2db547-0944-4de3-b08e-9c0f81a17108.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_5438924.htm"
+   }
+  ],
+  "id": "1617221951"
+ },
+ {
+  "name": "沈阳雅居乐花园",
+  "house_type": "住宅",
+  "district": "沈北新区",
+  "biz_circle": "道义",
+  "address": "道义南大街蒲南路1号",
+  "avg_price": 6832.0,
+  "mom": "0.73%",
+  "yoy": "2.31%",
+  "biz_avg_price": 5455.0,
+  "district_avg_price": 5829.0,
+  "开发公司": "辽宁雅居乐房地产开发有限公司",
+  "建筑类别": "板楼",
+  "物业公司": "雅居乐物业管理服务有限公司沈阳分公司",
+  "产权结构": "沈阳雅居乐花园沈阳雅居乐洋房产权为50年,普通住宅产权为50年",
+  "sale_listings": [
+   {
+    "title": "沈北新区 沈阳雅居乐花园 1室1厅 46.95㎡ 29万",
+    "price_wan": 29.0,
+    "layout": "1室1厅",
+    "size": 46.95,
+    "image": "https://yzwthouse.soufunimg.com/fangapp-ios/2026_3/9/M13/56/56432d70-49a5-495a-8f1c-f929b167903a.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_5462059.htm"
+   },
+   {
+    "title": "沈北新区 沈阳雅居乐花园 3室1厅 114.00㎡ 68万",
+    "price_wan": 68.0,
+    "layout": "3室1厅",
+    "size": 114.0,
+    "image": "https://yzwthouse.soufunimg.com/fangapp-ios/2025_7/15/M18/27/4a742457-f531-4378-b0ad-bfb74f8d53fe.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_5423515.htm"
+   },
+   {
+    "title": "沈北新区 沈阳雅居乐花园 3室1厅 109.50㎡ 56万",
+    "price_wan": 56.0,
+    "layout": "3室1厅",
+    "size": 109.5,
+    "image": "https://yzwthouse.soufunimg.com/fangapp-android/2026_6/24/M13/54/24297907-4be4-4707-a55c-093c0edf16aa.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_5481235.htm"
+   },
+   {
+    "title": "沈北新区 沈阳雅居乐花园 3室2厅",
+    "price_wan": 72.0,
+    "layout": "3室2厅",
+    "size": 110.0,
+    "image": "https://yzwthouse.soufunimg.com/fangapp-android/2025_5/29/M10/57/ea69863c-dcd5-463f-b6c3-81574e0f6ade.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_5413471.htm"
+   }
+  ],
+  "id": "1617387143"
+ },
+ {
+  "name": "佳园新村",
+  "house_type": "住宅",
+  "district": "浑南",
+  "biz_circle": "泛华广场",
+  "address": "沈营大街22号",
+  "avg_price": 6127.0,
+  "mom": "3.31%",
+  "yoy": "4.33%",
+  "biz_avg_price": 8213.0,
+  "district_avg_price": 8289.0,
+  "开发公司": "沈阳搏隆房屋开发工程有限公司",
+  "建筑类别": "板楼",
+  "物业公司": "自有物业公司",
+  "产权结构": "产权50年",
+  "sale_listings": [
+   {
+    "title": "浑南 佳园新村 3室2厅",
+    "price_wan": 90.0,
+    "layout": "3室2厅",
+    "size": 138.77,
+    "image": "https://yzwthouse.soufunimg.com/fangapp-android/2024_8/13/M13/51/6838151a-78e5-481d-b859-0b96e6740a0d.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_5348209.htm"
+   },
+   {
+    "title": "浑南奥体板块顶楼带阁楼三室两卫",
+    "price_wan": 42.0,
+    "layout": "3室2厅",
+    "size": 108.9,
+    "image": "https://imgwcs2.soufunimg.com/house/2019_11/27/99b03a57-5c87-4a93-8dbc-2d1bc94fdcda.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1002026876.htm"
+   },
+   {
+    "title": "佳园新村1室1厅北",
+    "price_wan": 38.0,
+    "layout": "1室1厅",
+    "size": 60.16,
+    "image": "https://imgwcs2.soufunimg.com/house/2019_11/27/435e7e12-7fc6-4778-8745-9ed1b4e50788.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1026282041.htm"
+   },
+   {
+    "title": "房主19年全新装修新换门窗保持好满五年产权清晰",
+    "price_wan": 48.0,
+    "layout": "2室1厅",
+    "size": 79.45,
+    "image": "https://imgwcs2.soufunimg.com/house/2019_11/27/eae795ca-d701-4c09-baba-7229ff9e103e.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1002026956.htm"
+   }
+  ],
+  "id": "1617629625"
+ },
+ {
+  "name": "金地铁西檀府",
+  "house_type": "住宅",
+  "district": "铁西",
+  "biz_circle": "张士",
+  "address": "沈辽路燕塞湖街30号(三隆春天酒店北行200米)",
+  "avg_price": 9506.0,
+  "mom": "2.35%",
+  "yoy": "11.32%",
+  "biz_avg_price": 8505.0,
+  "district_avg_price": 7327.0,
+  "开发公司": "金地至胜房地产开发有限公司",
+  "建筑类别": "板楼",
+  "物业公司": "沈阳金地物业管理有限公司",
+  "产权结构": "金地铁西檀府普通住宅产权为70年,洋房产权为70年",
+  "sale_listings": [
+   {
+    "title": "铁西 金地铁西檀府 1室1厅 44.00㎡ 29.50万",
+    "price_wan": 29.5,
+    "layout": "1室1厅",
+    "size": 44.0,
+    "image": "https://yzwthouse.soufunimg.com/fangapp-android/2026_3/11/M11/10/c3739a43-65ee-438c-88d1-25b4cb8bb2bb.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_5462508.htm"
+   },
+   {
+    "title": "南向两居好房出售,金地铁西檀府85平仅85万",
+    "price_wan": 85.0,
+    "layout": "2室2厅",
+    "size": 85.99,
+    "image": "https://yzwthouse.soufunimg.com/fangapp-android/2025_7/27/M1/16/95e12205-0d18-4ab7-8c20-6ac2117d5d0a.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_5425813.htm"
+   },
+   {
+    "title": "铁西 金地铁西檀府 2室1厅",
+    "price_wan": 130.0,
+    "layout": "2室1厅",
+    "size": 88.44,
+    "image": "https://yzwthouse.soufunimg.com/fangapp-android/2022_9/27/M21/18/4ac8ae4c-d755-471e-b8cf-e80ddacf77cf.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_5099188.htm"
+   },
+   {
+    "title": "金地铁西檀府3室2厅2卫南北朝向135.00万元/套出售",
+    "price_wan": 135.0,
+    "layout": "3室2厅",
+    "size": 122.2,
+    "image": "https://imgwcs3.soufunimg.com/news/2021_12/16/99cb9c4d-7c2f-45d4-8708-3e0612cf6207.png",
+    "url": "https://sy.esf.fang.com/chushou/3_5446013.htm"
+   }
+  ],
+  "id": "1617794433"
+ },
+ {
+  "name": "北塔小区",
+  "house_type": "住宅",
+  "district": "皇姑",
+  "biz_circle": "五一商店地区",
+  "address": "皇姑区柳条湖街崇山东路",
+  "avg_price": 5726.0,
+  "mom": "2.91%",
+  "yoy": "5.66%",
+  "biz_avg_price": 6677.0,
+  "district_avg_price": 7995.0,
+  "开发公司": null,
+  "建筑类别": "板楼",
+  "物业公司": "小区自主物业",
+  "产权结构": "70年",
+  "sale_listings": [
+   {
+    "title": "北塔小区2室1厅南",
+    "price_wan": 15.0,
+    "layout": "2室1厅",
+    "size": 50.93,
+    "image": "https://img1n.soufunimg.com/agents1/2011_04/26/54/98/shengyang/houseinfo/401234489900.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1019266721.htm"
+   },
+   {
+    "title": "北塔小区两室南北多层顶楼诚心出售看房提前联系",
+    "price_wan": 25.0,
+    "layout": "2室1厅",
+    "size": 65.0,
+    "image": "https://img6n.soufunimg.com/house/2017_03/27/M02/0F/B2/wKgE2VjYtJ-IMo92AAIATfkaUUcAAYh6gLBllAAAgBl477.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1002070860.htm"
+   },
+   {
+    "title": "北塔小区1室1厅西",
+    "price_wan": 25.0,
+    "layout": "1室1厅",
+    "size": 40.0,
+    "image": "https://img1n.soufunimg.com/agents/2011_03/17/26/11/shengyang/houseinfo/402927754400.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1021300799.htm"
+   },
+   {
+    "title": "北塔小区1室1厅南北",
+    "price_wan": 30.0,
+    "layout": "1室1厅",
+    "size": 39.9,
+    "image": "https://imgs.soufunimg.com/house/2013_03/03/shenyang/1362293396556_000.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1020599757.htm"
+   }
+  ],
+  "id": "1617668717"
+ },
+ {
+  "name": "华邑世纪城",
+  "house_type": "住宅",
+  "district": "于洪",
+  "biz_circle": "北于洪",
+  "address": "千山西路58号",
+  "avg_price": 6202.0,
+  "mom": "0.83%",
+  "yoy": "7.43%",
+  "biz_avg_price": 6313.0,
+  "district_avg_price": 7008.0,
+  "开发公司": "沈阳世纪华泰房地产开发有限公司",
+  "建筑类别": "板楼",
+  "物业公司": "深圳市金地物业管理有限公司",
+  "产权结构": "华邑世纪城项目普通住宅产权为50年",
+  "sale_listings": [
+   {
+    "title": "南北通透两居室,华邑世纪城好房出售",
+    "price_wan": 39.0,
+    "layout": "2室1厅",
+    "size": 81.26,
+    "image": "https://yzwthouse.soufunimg.com/fangapp-ios/2024_4/9/M15/11/d83fd480-f79d-461f-ab7a-a90960e07869.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_5311073.htm"
+   },
+   {
+    "title": "于洪 华邑世纪城 2室0厅 88.98㎡ 55万",
+    "price_wan": 55.0,
+    "layout": "2室0厅",
+    "size": 88.98,
+    "image": "https://yzwthouse.soufunimg.com/fangapp-ios/2026_11/13/M11/56/0b7b997a-1f44-4248-b499-b523f732b3f1.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_5503910.htm"
+   }
+  ],
+  "id": "1617680187"
+ },
+ {
+  "name": "oneworld世界城",
+  "house_type": "住宅",
+  "district": "和平",
+  "biz_circle": "皇寺",
+  "address": "市府大路55号",
+  "avg_price": 11370.0,
+  "mom": "暂无",
+  "yoy": "4.16%",
+  "biz_avg_price": 8271.0,
+  "district_avg_price": 10538.0,
+  "开发公司": "辽宁京丰置业有限公司",
+  "建筑类别": "板楼",
+  "物业公司": null,
+  "产权结构": "50年",
+  "sale_listings": [],
+  "id": "1617155233"
+ },
+ {
+  "name": "融创城一期二期",
+  "house_type": "住宅",
+  "district": "铁西",
+  "biz_circle": "经济开发区",
+  "address": "沈辽路183号",
+  "avg_price": 6681.0,
+  "mom": "0.77%",
+  "yoy": "5.74%",
+  "biz_avg_price": 6027.0,
+  "district_avg_price": 7327.0,
+  "开发公司": "沈阳唐轩铂金房产置业有限公司",
+  "建筑类别": "板楼",
+  "物业公司": "融创服务控股有限公司",
+  "产权结构": "融创城普通住宅产权为70年,住宅底商产权为40年,洋房产权为70年",
+  "sale_listings": [
+   {
+    "title": "南北通透两居室 融创城精装好房急售",
+    "price_wan": 57.0,
+    "layout": "2室2厅",
+    "size": 86.0,
+    "image": "https://yzwthouse.soufunimg.com/fangapp-android/2025_4/8/M19/20/c0e84a70-f1c1-4d6d-9eb9-8787a337a15b.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_5402004.htm"
+   },
+   {
+    "title": "铁西融创城103平南北三室两厅,优质舒适家居",
+    "price_wan": 83.0,
+    "layout": "3室2厅",
+    "size": 103.0,
+    "image": "https://yzwthouse.soufunimg.com/fangapp-android/2024_5/8/M8/58/bab3adf1-2f62-4db4-8986-bf6e09516c0d.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_5320066.htm"
+   },
+   {
+    "title": "铁西 融创城一期二期 2室1厅 78.39㎡ 46.80万",
+    "price_wan": 46.8,
+    "layout": "2室1厅",
+    "size": 78.39,
+    "image": "https://yzwthouse.soufunimg.com/fangapp-android/2026_3/7/M23/22/d4079c59-fc05-4cc5-a441-bff9f9f3e50c.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_5461750.htm"
+   },
+   {
+    "title": "铁西 融创城一期二期 2室2厅",
+    "price_wan": 52.0,
+    "layout": "2室2厅",
+    "size": 78.76,
+    "image": "https://yzwthouse.soufunimg.com/fangapp-android/2025_3/1/M16/36/34536ab4-c50a-4341-b710-db06b8780d0f.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_5390694.htm"
+   }
+  ],
+  "id": "1617155409"
+ },
+ {
+  "name": "利生丽园(西区)",
+  "house_type": "住宅",
+  "district": "皇姑",
+  "biz_circle": "三台子地区",
+  "address": "梅江街69-1号",
+  "avg_price": null,
+  "mom": "暂无",
+  "yoy": "暂无",
+  "biz_avg_price": 6822.0,
+  "district_avg_price": 7995.0,
+  "开发公司": "辽宁利生房地产开发有限公司",
+  "建筑类别": null,
+  "物业公司": null,
+  "产权结构": null,
+  "sale_listings": [],
+  "id": "1617171315"
+ },
+ {
+  "name": "霍尔寓所",
+  "house_type": "住宅",
+  "district": "和平",
+  "biz_circle": "三好街",
+  "address": "龙泉路91-4号",
+  "avg_price": 14010.0,
+  "mom": "1.00%",
+  "yoy": "8.91%",
+  "biz_avg_price": 11236.0,
+  "district_avg_price": 10538.0,
+  "开发公司": "沈阳坤和房地产开发有限公司",
+  "建筑类别": "板楼",
+  "物业公司": "北京戴德梁行物业管理有限公司沈阳分公司",
+  "产权结构": "该项目产权50年",
+  "sale_listings": [
+   {
+    "title": "此房地理位置优越工业展览馆拎包入住",
+    "price_wan": 65.0,
+    "layout": "1室1厅",
+    "size": 47.8,
+    "image": "https://imgs.soufunimg.com/house/2013_04/25/shenyang/1366858858162_000.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1017778404.htm"
+   },
+   {
+    "title": "霍尔寓所3室1厅南北",
+    "price_wan": 150.0,
+    "layout": "3室1厅",
+    "size": 128.77,
+    "image": "https://imgs.soufunimg.com/house/2013_04/25/shenyang/1366858858162_000.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1024756789.htm"
+   },
+   {
+    "title": "霍尔寓所2室2厅南北",
+    "price_wan": 152.0,
+    "layout": "2室2厅",
+    "size": 99.76,
+    "image": "https://imgs.soufunimg.com/house/2013_04/25/shenyang/1366858855545_000.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1002137576.htm"
+   },
+   {
+    "title": "霍尔寓所精装修2室展览馆地铁口万象城旁交通方便",
+    "price_wan": 136.0,
+    "layout": "2室2厅",
+    "size": 100.26,
+    "image": "https://cdnsfb.soufunimg.com/commonhouse/2025/9/29/cc09183d-e885-4f9e-9dba-c707e8d39369.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1002137444.htm"
+   }
+  ],
+  "id": "1617720613"
+ },
+ {
+  "name": "万科翡翠新都会",
+  "house_type": "住宅",
+  "district": "铁西",
+  "biz_circle": "北一路",
+  "address": "重工北街与北一西路交汇处",
+  "avg_price": 12968.0,
+  "mom": "2.45%",
+  "yoy": "2.90%",
+  "biz_avg_price": 7592.0,
+  "district_avg_price": 7327.0,
+  "开发公司": "沈阳万科保裕房地产开发有限公司",
+  "建筑类别": "板楼",
+  "物业公司": "沈阳万科物业服务有限公司",
+  "产权结构": "万科翡翠新都会普通住宅产权为70年,洋房产权为70年,商住公寓产权为40年",
+  "sale_listings": [
+   {
+    "title": "独一家 有钥匙 新上 急售 地铁口旁 随时看房 问我问我",
+    "price_wan": 98.0,
+    "layout": "3室1厅",
+    "size": 125.6,
+    "image": "https://cdnsfb.soufunimg.com/sfb/houseverfiy/2025_10/21/M10/44/42bc5155-d589-47c1-8c09-2df84cece2af.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_297805023.htm"
+   },
+   {
+    "title": "铁西 万科翡翠新都会 4室2厅",
+    "price_wan": 255.0,
+    "layout": "4室2厅",
+    "size": 144.22,
+    "image": "https://imgwcs3.soufunimg.com/agents1/2022_07/28/wap/newcertificate/617fcb5b-2a58-4c00-aead-9c624a8e67e8.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_5065655.htm"
+   },
+   {
+    "title": "万科翡翠新都会1室1厅西",
+    "price_wan": 15.5,
+    "layout": "1室1厅",
+    "size": 27.72,
+    "image": "https://img11.soufunimg.com/house/2018_08/30/M1D/0F/2B/ChCE4VuHi3GITXbyAAMWBTfcFDQABFQMAKc-pkAAxYd702.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1020950449.htm"
+   },
+   {
+    "title": "重工北一万科翡翠新都会万科开商3室2厅精装修",
+    "price_wan": 125.0,
+    "layout": "3室2厅",
+    "size": 120.29,
+    "image": "https://img11.soufunimg.com/house/2018_08/30/M1D/0F/2B/ChCE4VuHi3GITXbyAAMWBTfcFDQABFQMAKc-pkAAxYd702.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1017771551.htm"
+   }
+  ],
+  "id": "1617155561"
+ },
+ {
+  "name": "恒大雅苑",
+  "house_type": "住宅",
+  "district": "皇姑",
+  "biz_circle": "三台子地区",
+  "address": "文大路221号",
+  "avg_price": 7363.0,
+  "mom": "0.14%",
+  "yoy": "5.93%",
+  "biz_avg_price": 6822.0,
+  "district_avg_price": 7995.0,
+  "开发公司": "沈阳嘉俊置业有限公司",
+  "建筑类别": "板楼",
+  "物业公司": "沈阳金碧物业有限公司",
+  "产权结构": "恒大雅苑普通住宅产权为70年,商住公寓产权为40年",
+  "sale_listings": [
+   {
+    "title": "皇姑区 恒大雅苑 精装三室 珠五虹桥 急售 可以看房 可议",
+    "price_wan": 75.0,
+    "layout": "3室2厅",
+    "size": 121.0,
+    "image": "https://cdnsfb.soufunimg.com/sfb/houseverfiy/2026_4/13/M15/37/3e933edf-c74b-494b-8862-bf9125f1eaa2.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_297978437.htm"
+   },
+   {
+    "title": "南北通透三居室 恒大雅苑115平诚意出售",
+    "price_wan": 74.5,
+    "layout": "3室2厅",
+    "size": 115.0,
+    "image": "https://yzwthouse.soufunimg.com/fangapp-ios/2026_3/4/M12/7/e216ab08-b6f7-470d-b261-8031b65aeccc.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_5461039.htm"
+   },
+   {
+    "title": "皇姑 恒大雅苑 3室2厅 116.51㎡ 79万 带车位",
+    "price_wan": 79.0,
+    "layout": "3室2厅",
+    "size": 116.51,
+    "image": "https://yzwthouse.soufunimg.com/fangapp-android/2026_5/24/M17/16/65ef319e-7c5e-4573-8e69-3415998a66ad.jpg",
+    "url": "https://sy.esf.fang.com/chushou/3_5475914.htm"
+   },
+   {
+    "title": "恒大雅苑2室精装南北通透白色玻璃无大税",
+    "price_wan": 59.0,
+    "layout": "2室2厅",
+    "size": 82.51,
+    "image": "https://img11.soufunimg.com/house/2017_09/21/M13/10/DC/ChCE4lnDXG2IFg3yAAUB4CSFz-AAAv9QgK39rAABQH4600.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1002150574.htm"
+   }
+  ],
+  "id": "1617730305"
+ },
+ {
+  "name": "恒泰七彩阳光",
+  "house_type": "住宅",
+  "district": "于洪",
+  "biz_circle": "怒江北",
+  "address": "北固山路16号",
+  "avg_price": 6397.0,
+  "mom": "1.85%",
+  "yoy": "6.28%",
+  "biz_avg_price": 6833.0,
+  "district_avg_price": 7008.0,
+  "开发公司": "辽宁恒泰房屋开发有限公司",
+  "建筑类别": "板楼",
+  "物业公司": "安徽省恒泰物业管理有限公司",
+  "产权结构": "50年",
+  "sale_listings": [
+   {
+    "title": "房子保持的很好,南北标户,交通方便,配套成熟",
+    "price_wan": 60.0,
+    "layout": "2室1厅",
+    "size": 101.82,
+    "image": "https://img1n.soufunimg.com/agents2/2011_08/20/18/40/10/shengyang/houseinfo/403797535900.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1002026122.htm"
+   },
+   {
+    "title": "南北标户顶楼带阁楼不临街不把山",
+    "price_wan": 59.9,
+    "layout": "2室2厅",
+    "size": 109.97,
+    "image": "https://imgs.soufunimg.com/house/2012_02/09/1328772247193_000.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1020775940.htm"
+   },
+   {
+    "title": "七彩阳光2室1厅南",
+    "price_wan": 19.0,
+    "layout": "1室1厅",
+    "size": 47.46,
+    "image": "https://imgs.soufunimg.com/house/2014_10/24/shenyang/1414131254475_000.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1024468373.htm"
+   },
+   {
+    "title": "三台子万象汇电梯房南北通透采光好看房方便配套齐全",
+    "price_wan": 56.0,
+    "layout": "2室2厅",
+    "size": 106.19,
+    "image": "https://imgwcs2.soufunimg.com/house/2019_12/18/f3fcdccd-869c-4ea7-9dc1-a62bf6151dec.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1002026148.htm"
+   }
+  ],
+  "id": "1617627035"
+ },
+ {
+  "name": "部队家属楼",
+  "house_type": "住宅",
+  "district": "皇姑",
+  "biz_circle": "辽河",
+  "address": null,
+  "avg_price": null,
+  "mom": null,
+  "yoy": null,
+  "district_avg_price": 7995.0,
+  "开发公司": null,
+  "建筑类别": null,
+  "物业公司": null,
+  "产权结构": null,
+  "sale_listings": [],
+  "id": "1617171641",
+  "biz_avg_price": null
+ },
+ {
+  "name": "宁山学府",
+  "house_type": "住宅",
+  "district": "皇姑",
+  "biz_circle": "华山地区",
+  "address": "宁山西路宁山学府",
+  "avg_price": null,
+  "mom": "暂无",
+  "yoy": "暂无",
+  "biz_avg_price": 7379.0,
+  "district_avg_price": 7995.0,
+  "开发公司": null,
+  "建筑类别": "板楼",
+  "物业公司": null,
+  "产权结构": null,
+  "sale_listings": [],
+  "id": "1617169815"
+ },
+ {
+  "name": "南三八里小区",
+  "house_type": "住宅",
+  "district": "沈河",
+  "biz_circle": "市府地区",
+  "address": "沈河区北一经街九纬路",
+  "avg_price": 7092.0,
+  "mom": "1.31%",
+  "yoy": "3.33%",
+  "biz_avg_price": 7451.0,
+  "district_avg_price": 8208.0,
+  "开发公司": null,
+  "建筑类别": "板楼",
+  "物业公司": "沈阳宏禹轩房屋开发有限公司",
+  "产权结构": "70年",
+  "sale_listings": [
+   {
+    "title": "南三八里小区1室1厅1卫南北朝向50.00万出售",
+    "price_wan": 50.0,
+    "layout": "1室1厅",
+    "size": 60.84,
+    "image": "https://imgwcs3.soufunimg.com/news/2021_12/16/99cb9c4d-7c2f-45d4-8708-3e0612cf6207.png",
+    "url": "https://sy.esf.fang.com/chushou/3_5448434.htm"
+   },
+   {
+    "title": "近地铁交通便利三八南社区2楼不临街不把山",
+    "price_wan": 33.3,
+    "layout": "2室1厅",
+    "size": 56.5,
+    "image": "https://imgwcs2.soufunimg.com/house/2019_06/26/719aabde-5acc-4d42-999d-7a3b3dac03b3.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1021007974.htm"
+   },
+   {
+    "title": "三八南社区2室1厅东南",
+    "price_wan": 37.0,
+    "layout": "2室1厅",
+    "size": 56.0,
+    "image": "https://img.soufunimg.com/house/2013_03/03/shenyang/1362288580255_000.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1025153229.htm"
+   },
+   {
+    "title": "三八南社区1室1厅东",
+    "price_wan": 20.0,
+    "layout": "1室1厅",
+    "size": 36.7,
+    "image": "https://img.soufunimg.com/house/2013_03/03/shenyang/1362288579456_000.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1020747980.htm"
+   }
+  ],
+  "id": "1617675773"
+ },
+ {
+  "name": "鲁美小区",
+  "house_type": "住宅",
+  "district": "和平",
+  "biz_circle": "三好街",
+  "address": "三好街17-2",
+  "avg_price": 8959.0,
+  "mom": "1.00%",
+  "yoy": "9.74%",
+  "biz_avg_price": 11236.0,
+  "district_avg_price": 10538.0,
+  "开发公司": null,
+  "建筑类别": null,
+  "物业公司": null,
+  "产权结构": null,
+  "sale_listings": [],
+  "id": "1617168515"
+ },
+ {
+  "name": "友好小区",
+  "house_type": "住宅",
+  "district": "沈河",
+  "biz_circle": "北站商圈",
+  "address": "惠工街121号",
+  "avg_price": 5361.0,
+  "mom": "0.29%",
+  "yoy": "12.77%",
+  "biz_avg_price": 7291.0,
+  "district_avg_price": 8208.0,
+  "开发公司": null,
+  "建筑类别": "板楼",
+  "物业公司": "小区自主物业",
+  "产权结构": "70年产权",
+  "sale_listings": [
+   {
+    "title": "友好小区3室2厅南北",
+    "price_wan": 70.0,
+    "layout": "3室2厅",
+    "size": 158.0,
+    "image": "https://img1n.soufunimg.com/agents/2010_12/24/17/93/shengyang/houseinfo/407354449700.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1020951522.htm"
+   },
+   {
+    "title": "此房高楼层,视野开阔,采光充足",
+    "price_wan": 44.0,
+    "layout": "2室1厅",
+    "size": 100.0,
+    "image": "https://img1n.soufunimg.com/agents/2010_12/24/37/26/shengyang/houseinfo/407353399000.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1018255994.htm"
+   },
+   {
+    "title": "高楼层,视野开阔,采光充足,南北通透,下楼地铁口",
+    "price_wan": 23.0,
+    "layout": "3室1厅",
+    "size": 76.67,
+    "image": "https://img1n.soufunimg.com/agents/2010_12/24/17/93/shengyang/houseinfo/407354449700.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1019171342.htm"
+   },
+   {
+    "title": "北站金融地铁,南北通透有钥匙随时看",
+    "price_wan": 33.0,
+    "layout": "2室1厅",
+    "size": 73.71,
+    "image": "https://img1n.soufunimg.com/agents/2010_12/24/17/93/shengyang/houseinfo/407354449700.jpg",
+    "url": "https://sy.esf.fang.com/chushou/8_1011227242.htm"
+   }
+  ],
+  "id": "1617668959"
+ }
+]
